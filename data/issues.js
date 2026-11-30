@@ -1,6 +1,468 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-11-29T11:36:32+08:00",
+  "updatedAt": "2026-11-30T12:06:06+08:00",
   "issues": [
+    {
+      "date": "2026-11-30",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新只保留可核验的官方变化：三项近期 AI 动态强调研究能力、平台接入与企业计费规则，资源栏均标注了公开免费入口和未说明限制。",
+        "updates": [
+          {
+            "event": "OpenAI 发布 GPT-6 蛋白质设计研究成果",
+            "summary": "OpenAI 于 2026-11-24 公布 GPT-6 内在蛋白质设计能力：模型可只凭推理和代码设计蛋白质结构与氨基酸序列，不必调用专门蛋白质生成模型；与 Onava 合作的实验中，基于 GPT-6.2 的序列在五个靶点中均观察到结合证据。",
+            "howTo": "阅读官方研究页和公开预印本 PDF，重点复现文中的提示约束、结构评估与候选筛选流程；当前说明的是研究模型和实验，不等于已开放普通用户可用的蛋白质设计功能。",
+            "impact": "生物信息、化学和计算机学生可比较通用模型与专用模型的分工，并讨论实验靶点、筛选标准和结合证据能否直接推断药物候选价值。",
+            "free": "官方公开了研究摘要和论文，但未说明 GPT-6.2 是否面向普通用户开放、价格、地区、配额或研究 API 资格。",
+            "category": "研究 / 蛋白质设计",
+            "source": {
+              "name": "OpenAI",
+              "published": "2026-11-24",
+              "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+            }
+          },
+          {
+            "event": "GitHub Copilot 代码审查计费规则将默认归组织",
+            "summary": "GitHub 于 2026-11-25 公告：从 2026-12-30 起，尚未保存计费选择的 Copilot 付费许可证成员，其代码审查将默认由组织或企业承担；管理员可在此前选择 Member 保持成员额度计费。",
+            "howTo": "企业或组织管理员打开 Copilot policy settings，找到代码审查计费选项，在 2026-12-30 前选择 Member 或 Organization，并确认 AI Credits 与计费锁设置。",
+            "impact": "课程项目和学生团队若加入组织，应提前理解代码审查消费由谁承担，并建立额度告警和成员权限审查，避免公共仓库产生意外组织成本。",
+            "free": "该规则适用于 Copilot Business 或 Copilot Enterprise 的组织与企业；官方未说明个人用户的地区、折扣或付费选项变化。",
+            "category": "开发工具 / 企业计费",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-11-25",
+              "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
+            }
+          },
+          {
+            "event": "Google 将 Gemini 扩展为金州勇士、Valkyries 和 Chase Center 的官方 AI 助手",
+            "summary": "Google 于 2026-11-24 宣布 Gemini 成为金州勇士、WNBA Valkyries 和 Chase Center 的官方生成式 AI 与企业大模型合作伙伴，覆盖球场屏幕、数字渠道和球队内部定制代理。",
+            "howTo": "普通用户可先在 Gemini App 或 Google workspace 中试用聊天、Canvas 和自定义代理；球迷和场馆的具体互动入口要以金州和 Chase Center 的官方发布与现场公告为准。",
+            "impact": "管理、体育传媒和计算机学生可把它看作企业与粉丝场景中的 AI 集成案例，分析用户体验、品牌合作、数据权限和代理质量之间的取舍。",
+            "free": "官方未说明消费者是否能免费使用这些新增体验、定制代理的地区、模型配额或与场馆门票绑定条件。",
+            "category": "产品合作 / 企业应用",
+            "source": {
+              "name": "Google",
+              "published": "2026-11-24",
+              "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub 官方定价页提供 Copilot Free：无需信用卡，可在 GitHub、VS Code、Visual Studio、Xcode、JetBrains、Neovim、Eclipse、Raycast、Zed 等受支持环境使用代码补全、聊天和代理能力。",
+            "howTo": "登录 GitHub Copilot 定价页选择 Free，再在 GitHub 网页或受支持编辑器安装并登录同一账号；已验证学生可另行查验学生计划。",
+            "impact": "适合课程编程、调试和小型自动化；应核对代码安全、许可证和仓库机密，并保留人工测试。",
+            "free": "官方明确 $0、无需信用卡，每月 2,000 次补全；聊天、代理和其他额度是否单独统计以官方页面实时规则为准，地区限制官方未统一说明。",
+            "category": "免费编程助手",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini Developer API 免费层",
+            "summary": "Google AI Studio 为部分 Gemini API 模型提供免费层；开发者可先用免费模型和密钥做小型文本、代码或多模态原型，不需要为免费层的起步使用付费。",
+            "howTo": "登录 Google AI Studio 创建 API key，在官方定价页选择支持 Free tier 的模型，使用官方 SDK 发起小规模请求并在控制台监控用量。",
+            "impact": "适合课程原型、API 调用实验和应用开发；上线前应核对模型选择、数据政策、限流和付费升级成本。",
+            "free": "官方列出有限制访问、免费输入输出令牌和 Google AI Studio；具体 RPM、TPM、每日配额、地区资格和重置规则官方未统一说明。",
+            "category": "免费 API / 原型开发",
+            "source": {
+              "name": "Google Gemini API 官方定价",
+              "published": "官方未说明",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          },
+          {
+            "event": "Notion Education Plan",
+            "summary": "Notion 面向符合条件的高校学生和教育者提供长期免费 Education Plan，可用于笔记、任务、资料库、项目协作和网站发布。",
+            "howTo": "使用被认可的高校教育邮箱登录 Notion，进入 Settings > Upgrade plan，选择 Get free education plan；学校未被系统识别时官方不接受学生证替代认证。",
+            "impact": "适合论文资料库、课程笔记、社团协作和个人作品集；年审时需仍能通过学校邮箱验证。",
+            "free": "官方说明个人学生工作区免费且无固定结束日期，但需每年用学校邮箱重新验证；套餐提供无限页面、文件上传、30 天版本历史，具体地区和机构资格以官方页面为准。",
+            "category": "学生教育 / 知识管理",
+            "source": {
+              "name": "Notion 官方 Education 页面",
+              "published": "官方未说明",
+              "url": "https://www.notion.com/product/notion-for-education"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 面向合格学生提供 Developer Pack，其中包含 GitHub 工具、云资源、课程和合作方优惠等可逐项领取的权益。",
+            "howTo": "登录 GitHub Education 进行学生身份认证，通过后进入 Student Developer Pack 浏览并逐项领取；领取前必须阅读合作方的资格、期限和账号要求。",
+            "impact": "适合课程项目、开源贡献、云部署和个人作品集；学生可集中比较 GitHub Codespaces、代码工具和合作方学习资源。",
+            "free": "官方提供 Pack 入口和资格认证，但未统一说明所有合作方的价格、配额、地区、截止日或续期规则。",
+            "category": "学生教育 / 开发工具",
+            "source": {
+              "name": "GitHub Education",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放权重与蒸馏模型",
+            "summary": "DeepSeek 官方在 Hugging Face 发布 DeepSeek-R1、R1-Zero 和 1.5B 至 70B 的蒸馏权重，适合本地推理、微调和课程实验，官方模型卡标注 MIT License。",
+            "howTo": "在 Hugging Face 模型卡查看 license、配置和下载入口；先选择与显存匹配的蒸馏模型，用官方 Transformers 或兼容推理框架加载并阅读许可证条款。",
+            "impact": "适合数学推理、代码和小型本地部署实验，可比较模型规模、显存、速度和回答质量，而无需购买托管 API。",
+            "free": "权重可下载且官方模型卡标注 MIT License；硬件成本、托管推理、地区限制、下载配额和商业部署条件以各服务条款为准，官方未统一说明。",
+            "category": "开放权重 / 本地部署",
+            "source": {
+              "name": "Hugging Face - deepseek-ai",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          },
+          {
+            "event": "Google Colab 免费 Notebook",
+            "summary": "Google Colab 提供无需本地配置的免费托管 Jupyter Notebook，可保存到 Google Drive 或加载 GitHub 仓库，并按资源可用性提供 CPU、GPU 或 TPU。",
+            "howTo": "访问 Colab，新建 Notebook，选择 Runtime 菜单中的运行时；将代码与数据保存到 Drive 或 GitHub，运行结束后下载或导出 notebook。",
+            "impact": "适合数据分析、机器学习作业、可复现实验和快速演示；应避免高负载后台任务，并为运行时回收和配额波动留出容错。",
+            "free": "官方明确免费，资源不保证且配额会波动；GPU/TPU 资格、运行时上限、地区和付费资源官方未给统一数值。",
+            "category": "免费云端编程",
+            "source": {
+              "name": "Google Colaboratory 官方 FAQ",
+              "published": "官方未说明",
+              "url": "https://research.google.com/colaboratory/faq.html"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Margaret Atwood joins fight against construction of “bird sushi tower” on Canadian island",
+            "source": "The Guardian",
+            "published": "2026-11-29",
+            "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+            "readingTime": 9,
+            "topic": "environment",
+            "summary": "文章围绕加拿大佩利岛拟建 183 米通讯塔展开，揭示金融交易时延收益与迁徙鸟类栖息地保护的冲突。作者先交代塔可让交易数据快几毫秒、前镇长称项目能带来收入，再引用当地居民、鸟类观测站、原住民和鸟类学家的反对理由，包括夜间灯光、钢索和迁徙路径可能造成碰撞与迷失。随后文章用 1970 年以来北美近 30% 迁徙鸟数量下降等数据，把局部工程置于生态危机背景，并指出环境研究未在迁徙高峰期进行。结尾以加拿大若通过项目可能面临“为了少数人富裕而毁掉大量鸟类”的形象问题收束，主张将短期商业利益、公共咨询、原住民族协商和跨国生态责任纳入决策。",
+            "reason": [
+              "主题属于环境保护、地方治理和商业利益冲突，贴近考研英语 II 关于公共资源、生态和政策取舍的命题。",
+              "文章采用事件—利益—证据—反对—决策前景的递进结构，适合训练主旨、态度和例证题。",
+              "可能考查数据与观点的关系、代词指代、让步转折以及“local interest vs. national interest”的比较。",
+              "词汇集中于 migratory、disorient、habitat、conservation strategy 和 environmental assessment 等环境议论文表达。",
+              "写作可借鉴用具体数字、反问和利益双方的对比，论证局部经济收益不能凌驾于长期生态价值之上。"
+            ],
+            "vocabulary": [
+              {
+                "word": "migratory",
+                "phonetic": "/ˈmaɪgrətəri/",
+                "part": "adj.",
+                "translation": "迁徙的"
+              },
+              {
+                "word": "stopover",
+                "phonetic": "/ˈstɒpˌoʊvər/",
+                "part": "n.",
+                "translation": "中途停留地"
+              },
+              {
+                "word": "disorient",
+                "phonetic": "/dɪsˈɔːrient/",
+                "part": "v.",
+                "translation": "使失去方向感"
+              },
+              {
+                "word": "habitat",
+                "phonetic": "/ˈhæbɪtæt/",
+                "part": "n.",
+                "translation": "栖息地"
+              },
+              {
+                "word": "conservation",
+                "phonetic": "/ˌkɒnsəˈveɪʃn/",
+                "part": "n.",
+                "translation": "保护；保存"
+              },
+              {
+                "word": "substantial",
+                "phonetic": "/səbˈstænʃl/",
+                "part": "adj.",
+                "translation": "大量的；实质的"
+              },
+              {
+                "word": "mitigation",
+                "phonetic": "/ˌmɪtɪˈgeɪʃn/",
+                "part": "n.",
+                "translation": "减轻；缓解"
+              },
+              {
+                "word": "consultation",
+                "phonetic": "/ˌkɒnsəlˈteɪʃn/",
+                "part": "n.",
+                "translation": "咨询；协商"
+              },
+              {
+                "word": "assessment",
+                "phonetic": "/əˈsesmənt/",
+                "part": "n.",
+                "translation": "评估；鉴定"
+              },
+              {
+                "word": "outcry",
+                "phonetic": "/ˈaʊtkraɪ/",
+                "part": "n.",
+                "translation": "强烈抗议"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The tower would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits.",
+                "analysis": [
+                  "主干是 the tower would transmit stock market data faster。",
+                  "fractions of a second 是表示微小时间差的程度状语。",
+                  "potentially 是句末修饰，现在分词 generating 引出潜在结果。",
+                  "句式将毫秒级技术优势与“数百万美元收益”因果相连，是典型的利益证据。"
+                ],
+                "translation": "这座塔将使股市数据传输快零点几秒，可能额外创造数百万美元利润。"
+              },
+              {
+                "original": "Pelee Island sits at the intersection of the Atlantic and Mississippi migration routes.",
+                "analysis": [
+                  "主干是 Pelee Island sits at the intersection。",
+                  "介词短语 of the Atlantic and Mississippi migration routes 说明地理交汇点。",
+                  "sits at 可引申为兼具地理位置和生态功能。",
+                  "句子为后文的生态风险与保护必要性提供空间依据。"
+                ],
+                "translation": "佩利岛位于大西洋和密西西比迁徙路线的交汇处。"
+              },
+              {
+                "original": "If somebody wants to make the argument that it is beneficial for us, they should tell us what those benefits are.",
+                "analysis": [
+                  "If 引导条件从句，主句是 they should tell us。",
+                  "make the argument that 引出需要论证的立场。",
+                  "what 引导宾语从句，核心要求是说明具体利益。",
+                  "句式采用反问式逻辑，可用于质疑政策者只说利益而不列证据。"
+                ],
+                "translation": "如果有人想论证该项目对我们有利，就应该告诉我们具体利益是什么。"
+              }
+            ]
+          },
+          {
+            "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+            "source": "BBC News",
+            "published": "2026-11-30",
+            "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
+            "readingTime": 8,
+            "topic": "economics",
+            "summary": "BBC 根据 Resolution Foundation 的研究报道英国毕业生的阶层薪酬差距：来自最贫困五分之一家庭的毕业生毕业十年后，收入比最富裕五分之一家庭毕业生低约 13%，即年均约 6,000 英镑，即使两人拥有相同学位。文章首先用性别薪酬差异作参照，说明差距并非短期求职中的微小偏差，而是职业阶段持续扩大；接着排除行业、地区和高校差异后仍发现 6%的同企业同地区差距，并将原因指向社会文化资本、非正式规则、网络、人际关系和口音偏见。结论并非否定大学的回报，而是强调学历虽能提供入门机会，却未消除结构性障碍；文章因此呼吁雇主披露员工社会经济背景并在招聘、晋升中建立透明机制。",
+            "reason": [
+              "主题属于教育回报、社会流动和劳动力市场，贴近考研英语对不平等与公共政策的常考命题。",
+              "文章先陈述数据，再排除变量、分析机制，最后提出政策建议，适合训练事实—解释—建议结构。",
+              "可能考查主旨、数字推断、原因题、态度题以及代词与比较结构。",
+              "词汇集中于 socio-economic、privilege、disadvantaged、discrimination 和 transparency 等议论文词汇。",
+              "可用于写作中论证教育机会与职业结果并不完全对应，制度透明和社会资本支持同样重要。"
+            ],
+            "vocabulary": [
+              {
+                "word": "advantaged",
+                "phonetic": "/ədˈvæntɪdʒd/",
+                "part": "adj.",
+                "translation": "处境优越的"
+              },
+              {
+                "word": "privilege",
+                "phonetic": "/ˈprɪvəlɪdʒ/",
+                "part": "n.",
+                "translation": "特权；优势"
+              },
+              {
+                "word": "disadvantaged",
+                "phonetic": "/ˌdɪsədˈvæntɪdʒd/",
+                "part": "adj.",
+                "translation": "处境不利的"
+              },
+              {
+                "word": "socio-economic",
+                "phonetic": "/ˌsoʊsioʊˌiːkəˈnɒmɪk/",
+                "part": "adj.",
+                "translation": "社会经济的"
+              },
+              {
+                "word": "discrimination",
+                "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+                "part": "n.",
+                "translation": "歧视；区别对待"
+              },
+              {
+                "word": "transparency",
+                "phonetic": "/trænsˈpærənsi/",
+                "part": "n.",
+                "translation": "透明度"
+              },
+              {
+                "word": "prestigious",
+                "phonetic": "/preˈstɪdʒəs/",
+                "part": "adj.",
+                "translation": "有声望的；声誉好的"
+              },
+              {
+                "word": "obstacles",
+                "phonetic": "/ˈɒbstəklz/",
+                "part": "n.",
+                "translation": "障碍；阻碍"
+              },
+              {
+                "word": "mobility",
+                "phonetic": "/məʊˈbɪləti/",
+                "part": "n.",
+                "translation": "流动性；社会移动"
+              },
+              {
+                "word": "foot in the door",
+                "phonetic": "/fʊt ɪn ðə dɔː(r)/",
+                "part": "phrase",
+                "translation": "获得入门机会"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Even with identical degrees, the gap only widens as their careers progress.",
+                "analysis": [
+                  "主干是 the gap widens as careers progress。",
+                  "Even with identical degrees 是让步状语，承认初始学历相同。",
+                  "as 引导时间从句，强调差距随职业阶段变化而扩大。",
+                  "only 加强对差距持续性的语义，是论证结构性不平等的核心句。"
+                ],
+                "translation": "即使拥有完全相同的学历，随着职业发展，这一差距也会扩大。"
+              },
+              {
+                "original": "Graduates from less privileged socio-economic backgrounds could be drifting into lower-paying industries, regions or firms.",
+                "analysis": [
+                  "主干是 graduates could be drifting into industries, regions or firms。",
+                  "less privileged socio-economic backgrounds 是长定语，修饰毕业生来源。",
+                  "could 表示研究者提出的可能解释而非确定结论。",
+                  "lower-paying 与后文行业和地区选择形成因果解释。"
+                ],
+                "translation": "社会经济背景较不优越的毕业生可能正在流向薪酬较低的行业、地区或公司。"
+              },
+              {
+                "original": "University cannot remove every barrier people face.",
+                "analysis": [
+                  "句子主干是 university cannot remove every barrier。",
+                  "people face 是省略关系词的定语从句，修饰 barrier。",
+                  "cannot 与 every 形成强调式否定，暗示大学能力有限。",
+                  "该句承接前文，体现从个人教育到制度和家庭支持的论证层次。"
+                ],
+                "translation": "大学无法消除人们面临的每一道障碍。"
+              }
+            ]
+          },
+          {
+            "title": "Gov. Gavin Newsom took on homelessness. As he exits, California’s crisis remains",
+            "source": "NPR",
+            "published": "2026-11-29",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+            "readingTime": 10,
+            "topic": "society",
+            "summary": "NPR 与 KFF Health News 回顾加州州长 Gavin Newsom 任内的无家可归政策，核心矛盾是投入大幅增加但危机仍未解决。文章指出自 2019 年以来加州投入约 400 亿美元，新增住宅、庇护床位和支持服务，也使部分人戒除药物、恢复健康或找到工作；但联邦数据显示无家可归人数仍比 2019 年上升约 20%，且约 64% 人口露宿街头。报道比较 housing-first 与 treatment-first 两种政策、审计发现的资金追踪缺口、联邦欺诈调查和地方服务机构的可持续资金问题，并呈现州长、患者、医疗从业者和县级官员的不同评价。结论不是简单否定其成绩，而是强调住房供给、稳定资金、成效追踪和长周期支持必须同时推进。",
+            "reason": [
+              "主题属于公共政策、住房危机和社会福利，贴近考研英语对政府责任与政策成效的常考议题。",
+              "文章采用政策承诺—投入—成效—争议—后续挑战的完整结构，适合主旨、态度和因果题。",
+              "可能考查数据对比、政策术语、间接引语和让步转折关系。",
+              "词汇集中于 homelessness、housing deficit、underserved、sustained funding 和 public health crisis 等社会议论文表达。",
+              "写作可借鉴用投入、短期改善和长期指标构成三段式论证，避免把预算数字直接等同于政策成功。"
+            ],
+            "vocabulary": [
+              {
+                "word": "intensifying",
+                "phonetic": "/ɪnˈtensɪfaɪɪŋ/",
+                "part": "adj.",
+                "translation": "正在加剧的"
+              },
+              {
+                "word": "affordable",
+                "phonetic": "/əˈfɔːrdəbl/",
+                "part": "adj.",
+                "translation": "负担得起的"
+              },
+              {
+                "word": "transitional",
+                "phonetic": "/trænˈzɪʃənl/",
+                "part": "adj.",
+                "translation": "过渡性的"
+              },
+              {
+                "word": "unsheltered",
+                "phonetic": "/ˌʌnˈʃeltəd/",
+                "part": "adj.",
+                "translation": "无庇护的"
+              },
+              {
+                "word": "deficit",
+                "phonetic": "/ˈdefɪsɪt/",
+                "part": "n.",
+                "translation": "短缺；赤字"
+              },
+              {
+                "word": "vulnerability",
+                "phonetic": "/ˌvʌlnərəˈbɪləti/",
+                "part": "n.",
+                "translation": "脆弱性；易损性"
+              },
+              {
+                "word": "oversight",
+                "phonetic": "/ˈoʊvərsaɪt/",
+                "part": "n.",
+                "translation": "监督；疏忽"
+              },
+              {
+                "word": "sustain",
+                "phonetic": "/səˈsteɪn/",
+                "part": "v.",
+                "translation": "维持；支撑"
+              },
+              {
+                "word": "underpin",
+                "phonetic": "/ˌʌndərˈpɪn/",
+                "part": "v.",
+                "translation": "为……提供基础"
+              },
+              {
+                "word": "mission accomplished",
+                "phonetic": "/ˈmɪʃn əˈkɑːmplɪʃt/",
+                "part": "phrase",
+                "translation": "任务完成"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "People were struggling to find stable, affordable housing.",
+                "analysis": [
+                  "主干是 people were struggling to find housing。",
+                  "stable 和 affordable 共同修饰 housing，区分可获得与可负担。",
+                  "was/were struggling 的进行式呈现危机持续而未解决。",
+                  "句子用于引出政策行动的直接背景和核心问题。"
+                ],
+                "translation": "人们难以找到稳定且负担得起的住房。"
+              },
+              {
+                "original": "Yet California’s homelessness crisis has gotten worse.",
+                "analysis": [
+                  "Yet 表示转折，主语是 California 的 homelessness crisis。",
+                  "has gotten worse 使用完成体，强调投入后问题仍恶化。",
+                  "前后形成投入与成效之间的对比，是全文核心张力。",
+                  "句式可用于概括“资源增加但问题仍未解决”的议论文立场。"
+                ],
+                "translation": "然而，加州的无家可归危机仍在恶化。"
+              },
+              {
+                "original": "Housing is healthcare.",
+                "analysis": [
+                  "句子只有主语、系动词和表语，结构简洁而具有政策口号性质。",
+                  "Housing 被直接等同于 healthcare，强调住所对健康的基础作用。",
+                  "句中省略复杂论证，反而适合作为新闻与政策论述中的重申。",
+                  "可用于写作中把住房、公共卫生和社会支持建立为一体化命题。"
+                ],
+                "translation": "住房就是医疗健康。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-11-29",
       "status": "ready",
@@ -2499,358 +2961,6 @@ window.BRIEFING_DATA = {
                   "该句适合用于福利政策写作中的以人为本论证。"
                 ],
                 "translation": "相信残疾人知道自己的需求，并从这一起点出发构建制度。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦 GitHub 仓库协作与桌面认证的新变化，以及可立即用于学生项目和课程练习的免费资源。",
-        "updates": [
-          {
-            "event": "GitHub 安全公告权限正式可用",
-            "summary": "GitHub 于 2026-11-20 正式开放安全公告权限，组织可通过自定义仓库角色精细授权查看、安全公告管理、私有漏洞报告和 CVE 发布等操作，无需将成员设为仓库管理员。",
-            "howTo": "组织所有者在 Enterprise Cloud 等支持自定义仓库角色的组织中创建或编辑角色，在 Security 下勾选所需权限，再只分配给具体仓库中的用户或团队。",
-            "impact": "学生可在课程团队或开源项目中按最小权限分配安全工作，练习漏洞报告、协作修复和 CVE 流程，但合并临时私有分支仍需管理员或安全管理员。",
-            "free": "官方称该能力适用于支持自定义仓库角色的计划（包括 GitHub Enterprise Cloud）；是否可用于个人账户、地区限制、配额和额外费用官方未说明。",
-            "category": "仓库安全 / 权限",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-20",
-              "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
-            }
-          },
-          {
-            "event": "GitHub 仪表盘支持固定常用仓库",
-            "summary": "GitHub 于 2026-11-20 为仪表盘新增 Favorite repositories 区域，可搜索、选择、保存和取消常用仓库，并与 GitHub Mobile 的固定仓库同步。",
-            "howTo": "在启用新版仪表盘的 GitHub 页面中打开 Dashboard，选择 Edit 或 Add repositories，搜索并勾选仓库后保存；修改也会同步到 GitHub Mobile。",
-            "impact": "学生可把课程项目、复现仓库和作业仓库固定在一起，减少在大型组织或多仓库环境中的切换成本；最多可跨页面和移动端固定 25 个仓库。",
-            "free": "官方未说明该功能是否覆盖全部账号类型、地区和计划；保存上限为 25 个仓库，是否产生费用官方未说明。",
-            "category": "协作效率",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-20",
-              "url": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard"
-            }
-          },
-          {
-            "event": "GitHub Desktop 支持同一主机登录多个账户",
-            "summary": "GitHub 于 2026-11-19 发布 GitHub Desktop 3.7.0，允许在同一主机上为 GitHub.com、GitHub Enterprise Server 和 GHE.com 管理多个账户，并将仓库与指定账户关联。",
-            "howTo": "下载 GitHub Desktop 3.7.0，进入 Settings/Options > Accounts 添加账户；克隆、发布或查看仓库时在账户选择器中指定身份，也可在仓库设置或右键菜单中更改关联。",
-            "impact": "学生可将个人学习仓库和学校或组织账户分开，避免提交到错误账户或仓库；应在提交前检查远程地址、作者信息和当前账户关联。",
-            "free": "官方未说明是否存在地区限制、配额或计划限制；桌面端支持无固定账户数量上限，具体托管主机与账号权限以实际登录结果为准。",
-            "category": "开发工具 / 多账户",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-19",
-              "url": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free：每月 2,000 次代码补全",
-            "summary": "GitHub 官方计划页提供 Copilot Free；个人用户无需信用卡，可获得每月 2,000 次代码补全以及有限聊天和代理使用。",
-            "howTo": "打开 GitHub Copilot 计划页选择 Free，再在 GitHub 网页、支持的编辑器或 CLI 中登录并启用 Copilot。",
-            "impact": "可用于课程项目中的代码补全、调试和代理式修改练习；应运行测试并审查生成差异。",
-            "free": "官方列明 $0 月费、无需信用卡、每月 2,000 次代码补全；聊天与代理配额、地区限制和重置规则官方未统一说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方计划页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Codespaces：个人账户每月 60 小时免费运行",
-            "summary": "GitHub 官方提供个人账户免费云端开发环境；免费额度包含每月 120 核心小时和 15 GB 存储，按 2 核环境折算为约 60 小时运行时间。",
-            "howTo": "登录个人 GitHub 账户，在仓库或模板中选择 Code > Codespaces > Create codespace；个人账户默认可用，组织须由管理员启用且可能单独计费。",
-            "impact": "适合在浏览器或本地 VS Code 中完成课程项目、打开拉取请求和准备统一开发环境，避免逐台配置依赖。",
-            "free": "官方列明个人账户每月 120 核心小时、按 2 核折算约 60 小时及 15 GB 存储；地区和其他运行时限制官方未统一说明，超额可能产生组织或个人用量费用。",
-            "category": "免费云端编程",
-            "source": {
-              "name": "GitHub Codespaces 官方页面",
-              "published": "官方未说明",
-              "url": "https://github.com/features/codespaces"
-            }
-          },
-          {
-            "event": "Hugging Face Static/CPU Basic 空间长期免费入口",
-            "summary": "Hugging Face 官方说明 Static Spaces 对所有人免费；默认 CPU Basic 为 2 vCPU、16 GB 内存、50 GB 临时磁盘且标价为 $0，适合部署静态或轻量演示。",
-            "howTo": "登录 Hugging Face，打开 Spaces 页面并创建 Space；Static 项目可直接免费使用，轻量 Gradio 或 Docker 演示需确认当前账号和 ZeroGPU 条款。",
-            "impact": "可用于展示课程模型、论文可视化或翻译和生成工具原型，并能让他人通过公开链接直接试用。",
-            "free": "官方列明 CPU Basic 免费且资源为 2 CPU、16 GB 内存、50 GB 磁盘；Gradio 或 Docker 在不符合 ZeroGPU 免费例外时需付费计划，地区、休眠规则和配额官方未统一说明。",
-            "category": "免费应用 / 模型演示",
-            "source": {
-              "name": "Hugging Face 官方 Spaces 文档",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/docs/hub/spaces-overview"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack：学生工具权益包",
-            "summary": "GitHub Education 面向已验证学生提供工具和合作伙伴权益，包含开发、云资源、课程及 Copilot/Codespaces 等学习入口；具体合作项目会变化。",
-            "howTo": "登录 GitHub，访问 Student Developer Pack 页面提交在校证明并完成验证；通过后逐项领取并阅读合作伙伴资格、地区和到期条款。",
-            "impact": "可用于搭建课程网站、完成开源项目和练习云端部署；领取前应核对实际权益、本人资格和合作方剩余期限。",
-            "free": "官方未统一列出所有权益的价格、配额、地区或截止日；具体资格和限制以各领取页及合作伙伴条款为准。",
-            "category": "学生教育 / 开发工具",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Google Colab：免费托管 Jupyter 运行时",
-            "summary": "Google 官方提供无需本地配置的免费 Colab Notebook，支持 Python、GPU 或 TPU 资源以及与 Google Drive、GitHub 的连接。",
-            "howTo": "在 colab.research.google.com 创建或上传 Notebook，选择所需运行时并保存副本；先用浏览器运行课程代码，再按需挂载 Drive 或导入 GitHub。",
-            "impact": "适合数据分析、机器学习和可复现作业，尤其适合没有高性能本机的学生；应避免长时间占用和不合政策的计算任务。",
-            "free": "官方明确免费提供托管 Notebook 和部分计算资源，但资源不保证、不无限制且配额可能波动；地区、GPU/TPU 可用性和运行时上限官方未统一说明。",
-            "category": "免费云端编程",
-            "source": {
-              "name": "Google Colaboratory 官方 FAQ",
-              "published": "官方未说明",
-              "url": "https://research.google.com/colaboratory/faq.html"
-            }
-          },
-          {
-            "event": "Kaggle Learn：免费课程与实践练习",
-            "summary": "Kaggle 官方课程页面提供面向 Python、数据可视化、Pandas 等主题的免费、交互式课程和即时练习。",
-            "howTo": "登录 Kaggle，进入 Learn 页面选择课程，在浏览器 Notebook 中完成教程和练习；可保存作品并用于课程或竞赛项目。",
-            "impact": "适合补足编程、数据清洗、机器学习和可视化基础，并以可复现案例为作品集。",
-            "free": "官方页面称课程无成本；具体证书、地区、账号要求、配额和截止日官方未说明。",
-            "category": "免费课程 / 练习",
-            "source": {
-              "name": "Kaggle 官方 Learn 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/learn"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "COP31 fails to reach major climate deal as talks expose deep divisions",
-            "source": "BBC News",
-            "published": "2026-11-22",
-            "url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo",
-            "readingTime": 8,
-            "topic": "environment",
-            "summary": "这篇报道以 COP31 谈判未能达成主要气候协议为核心，说明分歧集中在是否明确提及化石燃料，以及富裕国家如何向较贫穷国家提供适应气候变化的资金。文章先交代谈判超时与各方否决，再呈现欧盟、太平洋岛国、石油生产国和联合国秘书长的不同立场，随后分析此前退出化石燃料承诺、资金承诺缺乏具体数字以及全球升温目标可能被突破等背景。它指出，即使主协议破裂，各方仍在公正转型机制和清洁能源目标上取得有限进展，但联合国气候进程因须达成共识而面临改革压力。结论是气候谈判不仅是技术方案问题，也涉及历史排放责任、经济利益和地缘政治博弈。",
-            "reason": [
-              "主题属于环境治理、国际合作与气候经济，贴近考研英语常见的全球挑战和政策协调议题。",
-              "全文采用问题—分歧—证据—影响—展望结构，适合训练主旨、态度和篇章衔接题。",
-              "可能考查化石燃料、气候融资、共识机制及温升目标之间的因果关系，以及代词和转折词的指代。",
-              "文章包含 unconscionable、baseline、overshoot、ambitious ramping up 等抽象词汇，适合积累议论文表达。",
-              "可用于写作中论证国际治理需要共同责任、可核验承诺和更具包容性的利益协调。"
-            ],
-            "vocabulary": [
-              {
-                "word": "division",
-                "phonetic": "/dɪˈvɪʒn/",
-                "part": "n.",
-                "translation": "分歧；分裂"
-              },
-              {
-                "word": "negotiation",
-                "phonetic": "/nɪˌɡoʊʃiˈeɪʃn/",
-                "part": "n.",
-                "translation": "谈判；协商"
-              },
-              {
-                "word": "unacceptable",
-                "phonetic": "/ˌʌnəkˈseptəbl/",
-                "part": "adj.",
-                "translation": "不可接受的"
-              },
-              {
-                "word": "commitment",
-                "phonetic": "/kəˈmɪtmənt/",
-                "part": "n.",
-                "translation": "承诺；保证"
-              },
-              {
-                "word": "ambition",
-                "phonetic": "/æmˈbɪʃn/",
-                "part": "n.",
-                "translation": "雄心；抱负；行动目标"
-              },
-              {
-                "word": "baseline",
-                "phonetic": "/ˈbeɪslaɪn/",
-                "part": "n.",
-                "translation": "基线；参照标准"
-              },
-              {
-                "word": "overshoot",
-                "phonetic": "/ˌoʊvəˈʃuːt/",
-                "part": "v.",
-                "translation": "超过；越过"
-              },
-              {
-                "word": "geopolitical",
-                "phonetic": "/ˌdʒiːoʊpəˈlɪtɪkl/",
-                "part": "adj.",
-                "translation": "地缘政治的"
-              },
-              {
-                "word": "consensus",
-                "phonetic": "/kənˈsensəs/",
-                "part": "n.",
-                "translation": "共识；一致意见"
-              },
-              {
-                "word": "mechanism",
-                "phonetic": "/ˈmekənɪzəm/",
-                "part": "n.",
-                "translation": "机制；装置"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The final deal proved unacceptable to the EU, Pacific island nations and others because it failed to directly mention fossil fuels.",
-                "analysis": [
-                  "句子主干是 The final deal proved unacceptable to the EU, Pacific island nations and others。",
-                  "prove 在此为系动词，表示最终协议被证明是不可接受的。",
-                  "to 引出不接受协议的对象，构成较清晰的态度宾语。",
-                  "because 引导原因从句，核心理由是不直接提及化石燃料。"
-                ],
-                "translation": "最终协议被欧盟、太平洋岛国及其他国家认为不可接受，因为它没有直接提及化石燃料。"
-              },
-              {
-                "original": "Another major sticking point has been money for poorer countries to adapt to the impacts of climate change.",
-                "analysis": [
-                  "句子主干是 another major sticking point has been money。",
-                  "present perfect 表明资金问题在谈判过程中的持续性和当前重要性。",
-                  "for 引出资金所服务的对象，to adapt to 说明资金用途。",
-                  "sticking point 是常用名词短语，可用于概括谈判僵局和争议焦点。"
-                ],
-                "translation": "另一个主要症结一直是向较贫穷国家提供适应气候变化影响的资金。"
-              },
-              {
-                "original": "The UN climate process has suffered setbacks before and come back stronger.",
-                "analysis": [
-                  "主语是 the UN climate process，谓语由 has suffered 和 come back 两部分构成。",
-                  "before 表示过去已有挫折，come back stronger 与 have suffered 形成对比性并列。",
-                  "before and come back 构成先后关系，也可概括机构面临危机后的恢复能力。",
-                  "stronger 为形容词比较级，暗示挫折可能促成制度改进。"
-                ],
-                "translation": "联合国气候进程此前也曾遭遇挫折，并且后来变得更强。"
-              }
-            ]
-          },
-          {
-            "title": "Meet the young authors! A literacy program inspires kids in South Africa",
-            "source": "NPR",
-            "published": "2026-11-22",
-            "url": "https://www.npr.org/2026/11/22/g-s1-154387/books-children-authors-south-africa-literacy",
-            "readingTime": 9,
-            "topic": "education",
-            "summary": "文章报道约翰内斯堡亚历克斯镇的 Read Alex 课外阅读计划如何将儿童从阅读不足引向自主写作和出版。报道首先介绍南非约 81%的 10 岁儿童不能阅读以获取意义这一严峻背景，再描述参与者每周阅读、演讲、拼写和带走图书的活动，随后以 13 岁作者菲奥娜的家庭困境故事说明写作如何提供表达和自我效能。文章还引用儿童、协调员、教师和教育部长，说明社区组织、早期教育投入和政府政策共同构成识字改善的基础。结尾强调，尽管贫困和公共服务不足依然存在，叙事传统、社区支持和可及的阅读空间能够让孩子获得更大的发言权。",
-            "reason": [
-              "主题属于教育公平、儿童识字、社区治理，贴近考研英语 II 对教育资源和社会支持的常见考查。",
-              "文章采用宏观统计、个人案例、专家观点与项目成效的递进结构，适合主旨和例证题。",
-              "可能考查研究数据、计划内容、人物态度、因果关系及社区支持的作用。",
-              "文本含 literacy crisis、functioning library、grassroots program 和 self-published 等实用学术表达。",
-              "可用于写作中论证教育投入、社区参与和个体叙事如何共同减少不平等。"
-            ],
-            "vocabulary": [
-              {
-                "word": "literacy",
-                "phonetic": "/ˈlɪtərəsi/",
-                "part": "n.",
-                "translation": "识字；读写能力"
-              },
-              {
-                "word": "township",
-                "phonetic": "/ˈtaʊnʃɪp/",
-                "part": "n.",
-                "translation": "城镇；（南非）黑人居民区"
-              },
-              {
-                "word": "grassroots",
-                "phonetic": "/ˈgræsruːts/",
-                "part": "adj.",
-                "translation": "基层的；草根的"
-              },
-              {
-                "word": "instill",
-                "phonetic": "/ɪnˈstɪl/",
-                "part": "v.",
-                "translation": "逐渐灌输"
-              },
-              {
-                "word": "anthology",
-                "phonetic": "/ænˈθɑːlədʒi/",
-                "part": "n.",
-                "translation": "选集；文选"
-              },
-              {
-                "word": "palpable",
-                "phonetic": "/ˈpælpəbl/",
-                "part": "adj.",
-                "translation": "明显的；可感知的"
-              },
-              {
-                "word": "maturity",
-                "phonetic": "/məˈtjʊərəti/",
-                "part": "n.",
-                "translation": "成熟；完善"
-              },
-              {
-                "word": "community",
-                "phonetic": "/kəˈmjuːnəti/",
-                "part": "n.",
-                "translation": "社区；共同体"
-              },
-              {
-                "word": "functioning",
-                "phonetic": "/ˈfʌŋkʃənɪŋ/",
-                "part": "adj.",
-                "translation": "正常运作的"
-              },
-              {
-                "word": "foundations",
-                "phonetic": "/faʊnˈdeɪʃnz/",
-                "part": "n.",
-                "translation": "基础；根基"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "South Africa is in the midst of a literacy crisis.",
-                "analysis": [
-                  "主干是 South Africa is in the midst of a literacy crisis。",
-                  "in the midst of 表示正处于某种状态或危机之中。",
-                  "a literacy crisis 是抽象名词短语，可用于概括教育或社会问题。",
-                  "句子位置靠前，起到以宏观问题引出具体项目的作用。"
-                ],
-                "translation": "南非正处于一场识字危机之中。"
-              },
-              {
-                "original": "The grassroots program has been trying to change this, offering a weekend reading club.",
-                "analysis": [
-                  "主干是 the grassroots program has been trying to change this。",
-                  "present perfect progressive 表示基层项目持续开展而未必宣称已经解决问题。",
-                  "offering 引导现在分词补充说明具体干预方式。",
-                  "this 回指前文的识字危机，是典型的代词指代结构。"
-                ],
-                "translation": "这个基层项目一直在努力改变这种状况，并提供了一个周末阅读俱乐部。"
-              },
-              {
-                "original": "They notice a lot more than they think they do.",
-                "analysis": [
-                  "主句是 they notice a lot more；than 引出比较对象。",
-                  "more 与 they think they do 形成隐含比较，强调儿童观察能力被低估。",
-                  "两个 they 的先后指代需结合上下文区分孩子和成人的认知。",
-                  "句式适合改写为“人们常低估……所能观察或理解的程度”。"
-                ],
-                "translation": "他们注意到的东西比他们自己以为的要多得多。"
               }
             ]
           }
