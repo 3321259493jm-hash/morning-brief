@@ -1,6 +1,477 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-11-30T12:06:06+08:00",
+  "updatedAt": "2026-12-01T19:39:42+08:00",
   "issues": [
+    {
+      "date": "2026-12-01",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新聚焦可实际尝试的官方变化：多代理代码审查、动态编排与 AI 能力边界；免费资源均以官方定价、帮助或模型页为准，并保留未说明的限制。",
+        "updates": [
+          {
+            "event": "GitHub Copilot code review 新增 Lite、Balanced 与 Max 三档代理审查",
+            "summary": "GitHub 于 2026-11-30 说明，Copilot code review 可用多个相互独立的 AI 审查者寻找缺陷，再通过投票或代理聚合去重并降低误报；同时重构 Lite、Balanced，并新增面向高风险拉取请求的 Max 档。",
+            "howTo": "在 GitHub 上打开 Pull Request，选择 Copilot code review 或组织已启用的审查档位；不同档位可用的模型、速度和 AI Credits 请以仓库、组织及账号的控制台实时设置为准。",
+            "impact": "学生可用小型课程仓库比较 Lite 与 Balanced 的漏报、误报和耗时，并在人工审核前用多代理结果检查缓存、并发和边界条件。",
+            "free": "该功能是否包含在 Copilot Free 或其他计划中、各档位配额和地区官方未统一说明；官方定价页仅说明 Pro 起提供代码审查，Free 计划不含该功能。",
+            "category": "开发工具 / 代码审查",
+            "source": {
+              "name": "GitHub Blog",
+              "published": "2026-11-30",
+              "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+            }
+          },
+          {
+            "event": "Google Antigravity 在真实代码库中引入 Orchestrator 与 /swarm",
+            "summary": "Google 于 2026-11-30 描述 Antigravity 新工作流：Orchestrator 可在 Gemini 4 Carbon 与 Hydrogen 间动态切换，/swarm 可并行协调多个隔离代理，并配备验证代理运行测试、挑战差异。",
+            "howTo": "访问 antigravity.google 下载桌面应用或安装对应 IDE 扩展；在长任务中由 Orchestrator 自动切换模型，或使用 /swarm 为迁移、重构等并行子任务分派代理。",
+            "impact": "软件工程学生可用迁移或多包项目验证长任务编排、测试反馈和代理隔离，同时保留人工审查提交差异、依赖和安全风险。",
+            "free": "官方未说明个人免费配额、地区、账号要求或远程代理消耗的具体额度；Google 页面给出了性能对比，但未把免费权益或限制数值化。",
+            "category": "开发工具 / 多代理",
+            "source": {
+              "name": "Google",
+              "published": "2026-11-30",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+            }
+          },
+          {
+            "event": "OpenAI 提议为超级智能设定共同能力与安全标准",
+            "summary": "OpenAI 于 2026-11-30 发布立场文章，提出两项标准：不断演进的相对人类智能上限，以及跨能力门槛前必须证明足够的可监控性和安全防护；它同时公开把 perplexity 作为模型能力衡量的一种接近指标。",
+            "howTo": "阅读官方文章并对照 ChatGPT、模型评测或企业 AI 政策中的阈值、可监控性和安全证明；不应把文章中的原则直接当作任何现有模型已满足的认证标准。",
+            "impact": "计算机、公共政策和管理学生可据此分析技术竞赛、共享标准、误用风险与透明度，并讨论企业上线前的第三方审计、告警和停用机制。",
+            "free": "这是公开政策立场，不是产品发布或免费功能；官方未说明任何个人使用配额、地区资格、价格或具体上市规则。",
+            "category": "AI 治理 / 安全标准",
+            "source": {
+              "name": "OpenAI",
+              "published": "2026-11-30",
+              "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub 官方定价页提供免信用卡的 Copilot Free，包括每月 2,000 次代码补全、有限聊天与代理使用，以及在 GitHub、VS Code 等受支持环境使用。",
+            "howTo": "登录 GitHub，打开 github.com/features/copilot/plans，选择 Free；再安装受支持编辑器扩展或在 GitHub 网页登录同一账号。",
+            "impact": "适合课程编程、调试和代码解释；应在提交前审查生成内容、许可证风险和仓库机密。",
+            "free": "官方明确 $0、无需信用卡、每月 2,000 次补全；有限聊天/代理额度、地区资格及重置规则官方未统一说明。",
+            "category": "免费编程助手",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini Developer API 免费层",
+            "summary": "Google AI Studio 为部分 Gemini 模型提供免费层，开发者可获得有限访问、免费输入和输出令牌，用于小型文本、代码或多模态原型。",
+            "howTo": "登录 Google AI Studio，在 api-keys 创建密钥；按官方定价页选择免费层可用模型，使用官方 SDK 发起小规模请求并监控控制台用量。",
+            "impact": "适合课程 API 原型和应用开发，也可用于比较提示、工具调用和多模态输入；上线前要核对模型权限、数据政策和付费升级。",
+            "free": "官方明确提供免费层；具体 RPM、TPM、每日配额、地区资格及模型限制官方未统一说明。",
+            "category": "免费 API / 原型开发",
+            "source": {
+              "name": "Google Gemini API 官方定价",
+              "published": "官方未说明",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          },
+          {
+            "event": "Notion Education Plan",
+            "summary": "Notion 面向符合条件的高校学生和教育者提供 Education Plan，可使用笔记、任务、资料库、项目协作和发布等长期免费工作区权益。",
+            "howTo": "使用认可的学校邮箱登录 Notion，进入 Settings > Upgrade plan，选择 education 入口并完成学生或教育者认证。",
+            "impact": "适合论文资料库、课程笔记、社团协作和作品集管理；需定期关注学校邮箱验证状态。",
+            "free": "官方说明教育工作区长期免费；精确续期日期、地区及机构资格、平台附加配额官方未统一说明。",
+            "category": "学生教育 / 知识管理",
+            "source": {
+              "name": "Notion 官方 Education 页面",
+              "published": "官方未说明",
+              "url": "https://www.notion.com/product/notion-for-education"
+            }
+          },
+          {
+            "event": "Microsoft Copilot 免费网页与应用入口",
+            "summary": "Microsoft 官方页面提供可登录使用的 Copilot 免费入口，覆盖网页、Windows、移动端等场景，用于聊天、问答、文档相关功能和受支持的生成任务。",
+            "howTo": "访问 copilot.microsoft.com，或在受支持的 Windows、macOS 和移动应用中登录 Microsoft 账户；先核对当前界面是否标注免费或高级权益。",
+            "impact": "适合资料整理、英文润色、日程和学习问答；涉及隐私、来源核实或付费高级模型时应查看个人与企业账户策略。",
+            "free": "官方未统一说明免费配额、地区、每模型限额、广告或登录要求；部分高级功能可能需要 Microsoft 365 或付费订阅。",
+            "category": "免费聊天与办公助手",
+            "source": {
+              "name": "Microsoft Copilot",
+              "published": "官方未说明",
+              "url": "https://copilot.microsoft.com/"
+            }
+          },
+          {
+            "event": "Hugging Face 免费服务器无卡推理入口",
+            "summary": "Hugging Face 官方 Inference Providers 文档说明如何通过统一入口选择第三方推理服务商运行开放模型，支持网页操作与 API 调用。",
+            "howTo": "打开 huggingface.co/docs/inference-providers/index，选择文档中的 Inference API 或 Playground 示例；开发者按页面生成或使用 Hugging Face token，并核对所选服务商与模型。",
+            "impact": "适合比较开放模型、做简短文本或多模态实验，并为课程演示准备可复现的模型调用。",
+            "free": "官方未统一说明当前免费配额、地区、每日额度、冷启动、信用卡条件或具体模型可用性；用量和生产部署可能转入按量计费。",
+            "category": "免费模型推理",
+            "source": {
+              "name": "Hugging Face 官方 Inference Providers",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/docs/inference-providers/index"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放权重",
+            "summary": "DeepSeek 在 Hugging Face 发布 R1 系列权重与蒸馏模型，官方模型卡标注 MIT License，可下载用于本地推理、微调和研究。",
+            "howTo": "打开 DeepSeek-R1 模型卡，核对许可证、显存要求和下载入口；选择与硬件匹配的蒸馏模型，用官方 Transformers 或兼容框架加载。",
+            "impact": "适合数学推理、代码和小型本地部署实验，可比较模型规模、显存、速度与答案质量。",
+            "free": "官方模型卡标注 MIT License；硬件、托管推理、下载配额、地区和部署条件官方未统一说明。",
+            "category": "开放权重 / 本地部署",
+            "source": {
+              "name": "Hugging Face - deepseek-ai",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "AI is coming for Santa’s job. How much is a human ho-ho-ho really worth?",
+            "source": "NPR",
+            "published": "2026-12-01",
+            "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+            "readingTime": 12,
+            "topic": "economics",
+            "summary": "这篇 Planet Money 报道通过节日电话服务创业者 Anne Gaskell 的处境，讨论 AI 自动化如何压缩数字化人力服务的定价与就业结构。作者先交代 Gaskell 的真人 Santa 电话业务依靠个性化、情绪和即时互动建立差异，再指出低价 AI Santa 正通过搜索和市场占位抢走客户；真人服务随节日前夕涨价，AI 替代品则便宜得多。报道进而比较电话语音中的“关系价值”：真人演员具备沉默处理、情绪识别和临场对话能力，而聊天机器人可能失误或让孩子质疑体验。结论不是简单预测人类工作消失，而是提出当标准化技能被自动化后，“关系性劳动”是否会成为可持续的溢价领域；其中既包含消费者愿付多少，也涉及企业的定价、工作者技能和社会人际交往可能被外包的后果。",
+            "reason": [
+              "主题属于经济、就业与技术替代，贴近考研英语 II 关于技术变革、劳动价值和消费选择的命题。",
+              "文章采用创业者困境、价格对比、用户价值和经济学解释的递进结构，适合训练主旨、态度和例证题。",
+              "可考查代词所指、price vs. value、human connection 与 automation 的对立、以及作者是否支持自动化的推断。",
+              "词汇集中于 outsource、premium、authentic、relational sector 和 hallucinate 等科技经济表达。",
+              "写作可借鉴用具体价格、个体经历和专家概念形成“实例—机制—判断”的论证链。"
+            ],
+            "vocabulary": [
+              {
+                "word": "outsourcing",
+                "phonetic": "/ˈaʊtsɔːrsɪŋ/",
+                "part": "n.",
+                "translation": "外包；将工作交给外部完成"
+              },
+              {
+                "word": "authentic",
+                "phonetic": "/ɔːˈθentɪk/",
+                "part": "adj.",
+                "translation": "真实的；可信的"
+              },
+              {
+                "word": "premium",
+                "phonetic": "/ˈpriːmiəm/",
+                "part": "n./adj.",
+                "translation": "溢价；额外费用"
+              },
+              {
+                "word": "relational",
+                "phonetic": "/rɪˈleɪʃənl/",
+                "part": "adj.",
+                "translation": "关系性的；人际联系的"
+              },
+              {
+                "word": "dynamic pricing",
+                "phonetic": "/daɪˈnæmɪk ˈpraɪsɪŋ/",
+                "part": "n. phr.",
+                "translation": "动态定价"
+              },
+              {
+                "word": "automate",
+                "phonetic": "/ˈɔːtəmeɪt/",
+                "part": "v.",
+                "translation": "使自动化"
+              },
+              {
+                "word": "disembodied",
+                "phonetic": "/ˌdɪsɪmˈbɑːdid/",
+                "part": "adj.",
+                "translation": "脱离实体的；无形的"
+              },
+              {
+                "word": "nuanced",
+                "phonetic": "/ˈnuːɑːnst/",
+                "part": "adj.",
+                "translation": "细致入微的；有微妙差别的"
+              },
+              {
+                "word": "glitch",
+                "phonetic": "/glɪtʃ/",
+                "part": "n./v.",
+                "translation": "小故障；系统故障"
+              },
+              {
+                "word": "hallucinate",
+                "phonetic": "/həˈluːsɪneɪt/",
+                "part": "v.",
+                "translation": "产生虚构回答；模型幻觉"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "If AI Santa can call a kid for a fraction of the price, how much more will parents pay for a human to play Santa?",
+                "analysis": [
+                  "主句用 how much more 会考查读者对价格溢价的估量。",
+                  "if 引导条件从句，形成“低成本替代品—支付意愿”的因果比较。",
+                  "fraction of the price 用分数表达大幅降低的成本。",
+                  "human to play Santa 将真实演员定义为可被比较的服务，而不是角色本身。",
+                  "句子含反问色彩，推动读者思考人类互动的经济价值。"
+                ],
+                "translation": "如果 AI 圣诞老人能以低得多的价格给孩子打电话，家长愿意为真人扮演者多付多少？"
+              },
+              {
+                "original": "It gives kids a whole new, much weirder reason to ask an age-old question: Is Santa real?",
+                "analysis": [
+                  "主句是 it gives kids a reason，宾语包含修饰语 whole new 和 much weirder。",
+                  "age-old question 是插入式修饰，强调经典问题获得新语境。",
+                  "冒号引出直接疑问句，形成话题聚焦和修辞转折。",
+                  "whole new 与 age-old 构成时间上的反差。",
+                  "该句可用于讨论技术对童年想象和社会信任的影响。"
+                ],
+                "translation": "这给孩子们一个全新且奇怪得多的理由去问一个古老的问题：圣诞老人是真的吗？"
+              },
+              {
+                "original": "As AI proves capable of doing more and more work, a bigger share of human jobs could be in the relational sector.",
+                "analysis": [
+                  "as 引导时间和发展关系从句，表示 AI 能力扩展。",
+                  "主句用 could 表示作者转述经济学家的可能性，而非确定结论。",
+                  "a bigger share of human jobs 在结构上是可能增长的对象。",
+                  "relational sector 用抽象名词概括依赖人际关系的服务领域。",
+                  "句式适合表达技术替代后的就业结构转移。"
+                ],
+                "translation": "随着 AI 被证明能完成越来越多的工作，更多人类工作可能集中于关系性领域。"
+              }
+            ]
+          },
+          {
+            "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
+            "source": "The Guardian",
+            "published": "2026-11-27",
+            "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+            "readingTime": 11,
+            "topic": "culture",
+            "summary": "文章通过尼日利亚 Lagos 青年自创舞曲 mara，描写草根文化如何在有限资源、低迷就业和制度支持缺失中形成共同体。作者先由 DJ Khalipha 的音乐视频被剪掉引出 DIY 创作，再说明 mara 如何把高速“cruise beats”、TikTok 传播、街舞编排和线下聚会结合成跨平台文化。文章随后呈现讽刺的反差：主流音乐家借用 mara 热度，而原创制作人与舞者常缺少署名、机构支持和稳定收入；版权警告还迫使他们从零制作伴奏。结尾用法国大使馆、地方艺术学院和同伴互助等有限支持说明，草根文化既依赖个体韧性，也需要外部资源；作者的结论是，不应把低收入青年只看作统计问题，而应承认其创造力与文化身份。",
+            "reason": [
+              "主题属于文化创新、青年身份和社会流动，贴近考研英语 II 关于青年、经济和城市文化的命题。",
+              "文章采用个人经历、文化起源、传播机制、结构困难与希望展望的递进结构。",
+              "可考查因果关系、allusion、主语指代、institutional backing 与 underground scene 的比较。",
+              "词汇覆盖 DIY、underground、stereotype、institutional、creative control 和 trajectory 等文化议论文表达。",
+              "写作可借鉴用个案和具体场景说明草根创新，同时避免把贫困浪漫化。"
+            ],
+            "vocabulary": [
+              {
+                "word": "DIY",
+                "phonetic": "/ˌdiː aɪ ˈwaɪ/",
+                "part": "abbr.",
+                "translation": "自己动手制作的；DIY"
+              },
+              {
+                "word": "underground",
+                "phonetic": "/ˈʌndərgraʊnd/",
+                "part": "adj./n.",
+                "translation": "地下的；非主流的文化圈"
+              },
+              {
+                "word": "stereotype",
+                "phonetic": "/ˈsteriətaɪp/",
+                "part": "n.",
+                "translation": "刻板印象"
+              },
+              {
+                "word": "trajectory",
+                "phonetic": "/trəˈdʒektəri/",
+                "part": "n.",
+                "translation": "发展轨迹；行动路径"
+              },
+              {
+                "word": "galvanise",
+                "phonetic": "/ˈgælvənaɪz/",
+                "part": "v.",
+                "translation": "激励；促使行动"
+              },
+              {
+                "word": "institutional backing",
+                "phonetic": "/ˌɪnstɪˈtjuːʃənl ˈbækɪŋ/",
+                "part": "n. phr.",
+                "translation": "机构支持"
+              },
+              {
+                "word": "exploit",
+                "phonetic": "/ɪkˈsplɔɪt/",
+                "part": "v./n.",
+                "translation": "剥削；利用"
+              },
+              {
+                "word": "honing",
+                "phonetic": "/ˈhoʊnɪŋ/",
+                "part": "n./v.",
+                "translation": "磨练；提高技巧"
+              },
+              {
+                "word": "disadvantaged",
+                "phonetic": "/ˌdɪsədˈvæntɪdʒd/",
+                "part": "adj.",
+                "translation": "处于不利地位的"
+              },
+              {
+                "word": "traction",
+                "phonetic": "/ˈtrækʃn/",
+                "part": "n.",
+                "translation": "关注度；发展动力"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "It became a trend that every producer and DJ was hopping on.",
+                "analysis": [
+                  "主句是 it became a trend，表示该音乐风格扩张为一种潮流。",
+                  "that 引导表语从句，说明谁加入这一趋势。",
+                  "every producer and DJ 以夸张并列强调传播范围。",
+                  "was hopping on 是进行时，表现快速模仿和持续扩散。",
+                  "句式可用于讨论文化流行何时脱离原创者控制。"
+                ],
+                "translation": "它变成一种每个制作人和 DJ 都在追随的潮流。"
+              },
+              {
+                "original": "Their work is often restricted to the thriving underground “TrenchTok” scene.",
+                "analysis": [
+                  "主语 work 指原创者的作品，谓语 is restricted 表示受限状态。",
+                  "thriving 与 restricted 构成活跃但边缘化的反差。",
+                  "underground scene 表明作品处于主流之外。",
+                  "引号中的 TrenchTok 是网络文化专名。",
+                  "该句适合分析流行文化中的可见性与收益分配。"
+                ],
+                "translation": "他们的作品常局限于蓬勃发展的地下“TrenchTok”圈。"
+              },
+              {
+                "original": "We were taught to fight through tough times.",
+                "analysis": [
+                  "主语从句省略了 they? 句意是自传式群体经历。",
+                  "were taught to 说明克服困难是一种后天习得能力。",
+                  "through tough times 是方向和过程状语，强调持续性。",
+                  "fight 是隐喻化动词，把困难描写为长期对抗。",
+                  "该句适合写作中的韧性与社区支持论证。"
+                ],
+                "translation": "我认为我们被教会了如何在艰难时期坚持斗争。"
+              }
+            ]
+          },
+          {
+            "title": "New GCSEs and reduced exam time - key takeaways from England’s curriculum changes",
+            "source": "BBC News",
+            "published": "2026-11-30",
+            "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro",
+            "readingTime": 9,
+            "topic": "education",
+            "summary": "文章报道英格兰政府公布的 GCSE 与中小学课程改革，主张用技术、语言、人文和职业方向提供更宽的选择，同时削减考试时长并增强实践能力评估。作者首先说明改革由英格兰教育部负责，并列出工程、农业、游戏设计等拟新增课程；随后用约三小时考试缩减、Year 8 阅读测试和 Year 6 持续口语评估展示评价方式变化。文章还报道新政策将取消三分之一的科目自动选择压力、改变英语数学重考制，却引发关于弱势学生可能被引向职业路线、优势学校继续精英取向的争议。结论是改革意在兼顾课程丰富、实用技能和学业标准，但公共预算、教师准备、学校问责和公平分流仍决定它能否实现承诺。",
+            "reason": [
+              "主题属于教育公平、考试制度与课程改革，贴近考研英语 II 的教育议题。",
+              "文章采用政策措施、具体数字、实施细节、批评意见和政策争议的多层结构。",
+              "可考查 reform、stream、assessment、accountability 和 vocational pathway 等概念及主谓从句。",
+              "词汇集中于 curriculum、practical、attainment、disadvantaged 和 funnel 等教育表达。",
+              "写作可借鉴用措施—证据—反方意见—结论的结构讨论教育政策。"
+            ],
+            "vocabulary": [
+              {
+                "word": "curriculum",
+                "phonetic": "/kəˈrɪkjələm/",
+                "part": "n.",
+                "translation": "课程；课程体系"
+              },
+              {
+                "word": "assessment",
+                "phonetic": "/əˈsesmənt/",
+                "part": "n.",
+                "translation": "评估；考核"
+              },
+              {
+                "word": "attainment",
+                "phonetic": "/əˈteɪnmənt/",
+                "part": "n.",
+                "translation": "学业成就；达到水平"
+              },
+              {
+                "word": "disadvantaged",
+                "phonetic": "/ˌdɪsədˈvæntɪdʒd/",
+                "part": "adj.",
+                "translation": "处于不利地位的"
+              },
+              {
+                "word": "vocational",
+                "phonetic": "/voʊˈkeɪʃənl/",
+                "part": "adj.",
+                "translation": "职业的；职业教育的"
+              },
+              {
+                "word": "accountability",
+                "phonetic": "/əˌkaʊntəˈbɪləti/",
+                "part": "n.",
+                "translation": "问责制；责任制度"
+              },
+              {
+                "word": "devolved",
+                "phonetic": "/dɪˈvɑːlvd/",
+                "part": "adj.",
+                "translation": "已下放权力的"
+              },
+              {
+                "word": "funnel",
+                "phonetic": "/ˈfʌnl/",
+                "part": "v.",
+                "translation": "集中引导；使流向"
+              },
+              {
+                "word": "practical",
+                "phonetic": "/ˈpræktɪkl/",
+                "part": "adj.",
+                "translation": "实践的；实用的"
+              },
+              {
+                "word": "resit",
+                "phonetic": "/ˈriːsɪt/",
+                "part": "n./v.",
+                "translation": "补考；重考"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The government is now proposing to address that, by cutting the amount of hours pupils spend sitting GCSE exams by about 10%.",
+                "analysis": [
+                  "主句是 the government is proposing to address that，说明政策目标。",
+                  "by cutting 引导实现目标的具体方式。",
+                  "amount of hours 说明总体考试时长而非科目数量。",
+                  "about 10% 是不确定但有限度的量化表达。",
+                  "句式适合概括教育改革措施及其幅度。"
+                ],
+                "translation": "政府现在正提议通过将学生参加 GCSE 考试的总时长减少约 10% 来解决这一问题。"
+              },
+              {
+                "original": "Schools in advantaged areas will continue with academic GCSEs, children in disadvantaged areas will be driven down vocational routes.",
+                "analysis": [
+                  "句子使用两个并列分句，比较优势地区与弱势地区的结果。",
+                  "will continue 与 will be driven 形成主动保持和被动引导的对比。",
+                  "advantaged areas 与 disadvantaged areas 是地理与阶层分组。",
+                  "vocational routes 表示职业教育通道，暗含分流担忧。",
+                  "该句适合讨论教育政策的公平性和阶层再生产。"
+                ],
+                "translation": "优势地区的学校将继续开设学术性 GCSE，弱势地区的孩子则会被引向职业教育路线。"
+              },
+              {
+                "original": "It means they could just go for creative and technical options - avoiding subjects like history or languages altogether.",
+                "analysis": [
+                  "it means 引出政策解释，破折号后补充实际后果。",
+                  "could 表示这是一种可能的学生选择，不是必然。",
+                  "creative and technical options 与 history or languages 构成选科对比。",
+                  "avoiding ... altogether 强调完全避开传统学科的可能性。",
+                  "句式可用于分析改革机会与学科窄化的张力。"
+                ],
+                "translation": "这意味着他们可能只选择创意和技术类课程，从而完全避开历史或语言等科目。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-11-30",
       "status": "ready",
@@ -2603,364 +3074,6 @@ window.BRIEFING_DATA = {
                   "该句适合归纳作者或人物的观点，并指出多因素立场。"
                 ],
                 "translation": "泰德罗斯将卫生状况与制裁联系起来，但也提到了内部问题。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦 GitHub 仓库协作、代码质量与安全扫描的新变化，以及可立即用于学生项目和课程练习的免费资源。",
-        "updates": [
-          {
-            "event": "GitHub 仓库看板支持细化 Issue 状态",
-            "summary": "GitHub 于 2026-11-23 推出 Issue 状态和仓库看板公共预览：用户可为 Issue 设置 Backlog、Todo、In progress、In review、Done 等状态，并在看板中筛选和拖动进度。",
-            "howTo": "在启用的仓库中创建或打开 Issue，在 Issue 标题旁选择状态；仓库 Saved views 中切换到 board layout，再按状态分组并拖动 Issue。",
-            "impact": "学生团队可在课程项目中区分待办、审核和完成阶段，结合项目看板向老师或队友说明当前阻塞点；仍需自行确认预览功能是否对组织和账户开放。",
-            "free": "官方称功能处于公共预览。是否包含在个人账号、地区和具体计划中，以及是否产生额外费用，官方未说明。",
-            "category": "协作效率",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-23",
-              "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview"
-            }
-          },
-          {
-            "event": "GitHub Secret Scanning 降低 Slack 告警误报",
-            "summary": "GitHub 于 2026-11-23 改进 Slack 密钥扫描：Slack incoming webhook 检测会排除不符合 Slack 入站 Webhook URL 格式的地址，减少误报。",
-            "howTo": "在仓库 Settings > Security 中启用 Secret scanning 和对应安全提醒；收到 Slack incoming webhook 告警时，核对秘密类型、仓库位置和是否为真实密钥。",
-            "impact": "学生维护课程项目或协作仓库时，可减少无效 Slack URL 提醒，把时间用于轮换真正泄露的 Webhook；泄露密钥仍应立即撤销并检查提交历史。",
-            "free": "官方未说明该扫描改进适用于哪些计划、地区或仓库类型，也未说明是否可能产生额外费用。",
-            "category": "仓库安全",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-23",
-              "url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack"
-            }
-          },
-          {
-            "event": "GitHub 代码覆盖上传会拒绝错误报告格式",
-            "summary": "GitHub 于 2026-11-23 更新 upload-code-coverage Action：上传内容必须是 Cobertura XML；若格式不符，Actions 日志会明确报错并停止上传，而不是让错误报告看似上传成功。",
-            "howTo": "配置测试框架生成 Cobertura XML，并在 Actions 工作流中传给 upload-code-coverage；若上传失败，按日志提示修正报告格式后重新运行工作流。",
-            "impact": "课程项目可更早发现覆盖率报告未被处理的问题，避免合并请求和代码质量页面出现虚假的零覆盖或成功状态；仍需检查覆盖率阈值是否合理。",
-            "free": "官方说明该变化适用于 GitHub Enterprise Cloud 和 GitHub Team，包括数据驻留实例，不适用于 Enterprise Server；个人账号、地区和配额官方未说明。",
-            "category": "代码质量 / CI",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-23",
-              "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free：每月 2,000 次代码补全",
-            "summary": "GitHub 官方计划页提供 Copilot Free；个人用户无需信用卡，可获得每月 2,000 次代码补全以及有限聊天和代理使用。",
-            "howTo": "打开 GitHub Copilot 计划页选择 Free，再在 GitHub 网页、支持的编辑器或 CLI 中登录并启用 Copilot。",
-            "impact": "可用于课程项目中的代码补全、调试和代理式修改练习；应运行测试并审查生成差异。",
-            "free": "官方列明 $0 月费、无需信用卡、每月 2,000 次代码补全；聊天与代理配额、地区限制和重置规则官方未统一说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方计划页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack：学生工具权益包",
-            "summary": "GitHub Education 面向已验证学生提供开发工具、云资源、课程和合作伙伴权益；具体合作项目会变化。",
-            "howTo": "登录 GitHub，访问 Student Developer Pack 页面提交在校证明并完成验证；逐项领取并阅读合作伙伴资格、地区和到期条款。",
-            "impact": "可用于搭建课程网站、完成开源项目和练习云端部署；领取前应核对实际权益、本人资格和合作方剩余期限。",
-            "free": "官方未统一列出所有权益的价格、配额、地区或截止日；具体资格和限制以各领取页及合作伙伴条款为准。",
-            "category": "学生教育 / 开发工具",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Google Colab：免费托管 Jupyter 运行时",
-            "summary": "Google 官方提供无需本地配置的免费 Colab Notebook，支持 Python、GPU 或 TPU 资源以及与 Google Drive、GitHub 的连接。",
-            "howTo": "在 colab.research.google.com 创建或上传 Notebook，选择所需运行时并保存副本；先用浏览器运行课程代码，再按需挂载 Drive 或导入 GitHub。",
-            "impact": "适合数据分析、机器学习和可复现作业，尤其适合没有高性能本机的学生；应避免长时间占用和不合政策的计算任务。",
-            "free": "官方明确免费提供托管 Notebook 和部分计算资源，但资源不保证、不无限制且配额可能波动；地区、GPU/TPU 可用性和运行时上限官方未统一说明。",
-            "category": "免费云端编程",
-            "source": {
-              "name": "Google Colaboratory 官方 FAQ",
-              "published": "官方未说明",
-              "url": "https://research.google.com/colaboratory/faq.html"
-            }
-          },
-          {
-            "event": "Kaggle Learn：免费课程与实践练习",
-            "summary": "Kaggle 官方课程页面提供面向 Python、数据可视化、Pandas 等主题的免费、交互式课程和即时练习。",
-            "howTo": "登录 Kaggle，进入 Learn 页面选择课程，在浏览器 Notebook 中完成教程和练习；可保存作品并用于课程或竞赛项目。",
-            "impact": "适合补足编程、数据清洗、机器学习和可视化基础，并以可复现案例为作品集。",
-            "free": "官方页面称课程无成本；具体证书、地区、账号要求、配额和截止日官方未说明。",
-            "category": "免费课程 / 练习",
-            "source": {
-              "name": "Kaggle 官方 Learn 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/learn"
-            }
-          },
-          {
-            "event": "Gemini API Free Tier：可用免费额度调用 Gemini 模型",
-            "summary": "Google AI Studio 官方定价页列出部分 Gemini 模型和服务的 Free Tier，部分生产级或高阶模型不提供免费层。",
-            "howTo": "在 Google AI Studio 登录并获取 API Key，先从定价页确认所选模型是否标记 Free Tier，再在课程原型中测试最小请求并监控配额。",
-            "impact": "可用于制作文本、图像或自动化的课程原型，而不必先购买 API 额度；仍需检查所用模型、地区、调用限制和数据用途。",
-            "free": "官方列出 Free Tier，但具体每个模型的 RPM、TPM、RPD 和地区资格因模型而异，部分 Gemini 4 模型明确不在免费层；该页面未统一给出所有账户的固定配额。",
-            "category": "免费 API / 学习原型",
-            "source": {
-              "name": "Google AI Studio 官方定价页",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/pricing"
-            }
-          },
-          {
-            "event": "DeepSeek-R1-Distill-Qwen-7B：MIT 协议开源权重",
-            "summary": "DeepSeek 官方组织在 Hugging Face 发布 7B 蒸馏模型权重，并在模型卡中明确模型权重和代码仓库使用 MIT License，基础分发权重仍需遵守原始许可证说明。",
-            "howTo": "在 Hugging Face 模型页查看许可证与运行要求，再使用支持 Transformers 的环境下载权重；先用小规模推理测试并保存对输入、输出和许可证的记录。",
-            "impact": "适合学生在本机或自建服务器中实验推理模型、微调流程和作业可复现性；部署时应核对衍生权重与底座模型的许可证义务及硬件要求。",
-            "free": "官方模型卡列明 MIT License，并提供公开下载；可用地区、运行配额、商业用途限制和硬件成本官方未统一说明。",
-            "category": "开源模型权重",
-            "source": {
-              "name": "Hugging Face — DeepSeek 官方组织",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Ebikes, screens and failing manners pose challenge for Dutch cycling culture",
-            "source": "The Guardian",
-            "published": "2026-11-24",
-            "url": "https://www.theguardian.com/world/2026/nov/24/ebikes-screens-and-failing-manners-pose-challenge-for-dutch-cycling-culture",
-            "readingTime": 8,
-            "topic": "culture",
-            "summary": "文章以荷兰自行车文化面临电动自行车、手机使用和骑行礼让下降为核心，说明快速变化的交通结构正在压缩历史悠久的自行车通道。作者先提供荷兰 2.3 万英里自行车道、骑行死亡人数上升以及各类电动车涌入的背景，再介绍海牙、莱顿等地的新规和公共宣传。文章在呈现冲突时没有将责任完全归于骑行者：一方面，居民和研究者认为不同车辆、药物使用、手机分心和个人主义使“交通团队精神”变弱；另一方面，专家指出汽车和卡车仍占用公共空间并造成更严重伤害。结论是安全需由基础设施、行为规范、公共教育和对不同车辆的区分共同承担，而不能只用刻板标签处理问题。",
-            "reason": [
-              "主题属于文化变迁、城市治理与公共健康，贴近考研英语常见的社会结构和生活方式议题。",
-              "文章采用问题背景、地方政策、证人意见、反方证据和政策结论的完整论证结构，适合主旨和例证题。",
-              "可考查交通事故数据、骑行文化变化、因果关系以及“交通是团队运动”这一隐喻，避免把个案误作全体结论。",
-              "civility、infrastructure、stereotype、micromobility 和 empathy 等词汇适合积累抽象讨论与城市治理表达。",
-              "写作可借鉴先列数据，再平衡多方责任，最后提出兼顾安全、健康和公平的综合方案。"
-            ],
-            "vocabulary": [
-              {
-                "word": "civility",
-                "phonetic": "/sɪˈvɪləti/",
-                "part": "n.",
-                "translation": "礼貌；文明；公共生活中的相互尊重"
-              },
-              {
-                "word": "infrastructure",
-                "phonetic": "/ˈɪnfrəˌstrʌktʃər/",
-                "part": "n.",
-                "translation": "基础设施"
-              },
-              {
-                "word": "distraction",
-                "phonetic": "/dɪˈstrækʃn/",
-                "part": "n.",
-                "translation": "分心；干扰"
-              },
-              {
-                "word": "empathy",
-                "phonetic": "/ˈempəθi/",
-                "part": "n.",
-                "translation": "共情；移情"
-              },
-              {
-                "word": "micromobility",
-                "phonetic": "/ˌmaɪkroʊmoʊˈbɪləti/",
-                "part": "n.",
-                "translation": "微型出行；轻型可移动交通方式"
-              },
-              {
-                "word": "collision",
-                "phonetic": "/kəˈlɪʒn/",
-                "part": "n.",
-                "translation": "碰撞；冲突"
-              },
-              {
-                "word": "stereotype",
-                "phonetic": "/ˈsteriətaɪp/",
-                "part": "n.",
-                "translation": "刻板印象"
-              },
-              {
-                "word": "scapegoat",
-                "phonetic": "/ˈskeɪpɡoʊt/",
-                "part": "n.",
-                "translation": "替罪羊"
-              },
-              {
-                "word": "ageing population",
-                "phonetic": "/ˈeɪdʒɪŋ ˌpɒpjəˈleɪʃn/",
-                "part": "n. phr.",
-                "translation": "人口老龄化"
-              },
-              {
-                "word": "public space",
-                "phonetic": "/ˈpʌblɪk speɪs/",
-                "part": "n. phr.",
-                "translation": "公共空间"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Less space, more conflict, less civility and more collisions.",
-                "analysis": [
-                  "句子由四个名词短语构成，省略谓语形成高度概括的列举。",
-                  "Less space 与 more conflict 构成因果暗示：拥挤资源可能引发冲突。",
-                  "less civility 和 more collisions 将社会行为与交通安全并列。",
-                  "parallelism through repeated “less/more” creates a concise, forceful judgment.",
-                  "该句可用于概括复杂问题，适合写作中的破题或小结。"
-                ],
-                "translation": "空间更少，冲突更多，文明礼让更少，碰撞事故更多。"
-              },
-              {
-                "original": "Traffic is a team sport, and everyone has to look out for one another.",
-                "analysis": [
-                  "句子主干是 traffic is a team sport，借用团队运动隐喻交通共享。",
-                  "team sport 将道路参与者定义为互相依赖的共同体，而非孤立用户。",
-                  "and 引出第二个分句，进一步将隐喻转化为具体行为。",
-                  "look out for one another 表达相互关照，是本句的修辞落点。",
-                  "该句适合用于公共规则、社会责任和公共健康类写作。"
-                ],
-                "translation": "交通是一项团队运动，每个人都必须照顾彼此。"
-              },
-              {
-                "original": "Cars and trucks are still taking up the majority of public space and causing the most harm.",
-                "analysis": [
-                  "主语 cars and trucks 由 and 并列，谓语包含 taking up 和 causing 两个主动动作。",
-                  "taking up the majority of public space 是相对程度的事实判断。",
-                  "and 连接占用空间和造成伤害两个结果，强调汽车交通仍是主要风险来源。",
-                  "this statement balances the criticism of cyclists with evidence about larger vehicles.",
-                  "该句可用于让步后反驳，说明不能把责任只归于一种交通参与者。"
-                ],
-                "translation": "汽车和卡车仍占用大部分公共空间，并造成最大程度的伤害。"
-              }
-            ]
-          },
-          {
-            "title": "Timms report to suggest faster Pip payments for some disabled people",
-            "source": "BBC News",
-            "published": "2026-11-24",
-            "url": "https://www.bbc.co.uk/news/articles/cvx2xjed2r3ro",
-            "readingTime": 9,
-            "topic": "society",
-            "summary": "文章报道英国 Timms Review 即将建议改革个人独立支付（Pip），让病情最严重和患绝症的申请人获得更快付款，同时减少不必要的再评估。报道指出政府本年度拟支出 321 亿英镑，预测至 2030—31 年将升至 415 亿英镑，因此改革既涉及公平，也涉及财政可持续性。残疾人组织原则上欢迎更少评估和更可靠的现金支持，但部分智库认为仍需控制长期支出并更准确理解申请人的额外成本。文章还引用残疾申请人的经历说明，当前评估过程令她感到陌生、紧张和被审查，改革应以真实需求和信任为起点。结论是提速和简化评估可能改善处境，但具体标准、持续复核与财政约束仍需透明设计。",
-            "reason": [
-              "主题涉及福利公平、残疾权益、公共财政和社会治理，贴近考研英语社会政策和公共服务议题。",
-              "文章采用政策建议、支出数据、利益相关方意见和个案经历的递进结构，适合主旨和态度题。",
-              "可考查 claims、costs、means-testing、reassessment 和 support 之间的逻辑关系，以及专家与当事人引语的区分。",
-              "burdensome、persistent、means-tested、devolve 和 sustainable 等词汇适合积累福利与财政表达。",
-              "写作可借鉴提出改革后用数据限定、用个案补充并用反方顾虑平衡论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "benefit",
-                "phonetic": "/ˈbenɪfɪt/",
-                "part": "n.",
-                "translation": "福利；救济金"
-              },
-              {
-                "word": "assessment",
-                "phonetic": "/əˈsesmənt/",
-                "part": "n.",
-                "translation": "评估；鉴定"
-              },
-              {
-                "word": "persistent",
-                "phonetic": "/pərˈsɪstənt/",
-                "part": "adj.",
-                "translation": "持续存在的；持久的"
-              },
-              {
-                "word": "burdensome",
-                "phonetic": "/ˈbɜːrdnsəm/",
-                "part": "adj.",
-                "translation": "繁重的；有负担的"
-              },
-              {
-                "word": "means-tested",
-                "phonetic": "/miːnz ˈtestɪd/",
-                "part": "adj.",
-                "translation": "按经济状况调查资格的"
-              },
-              {
-                "word": "reassessment",
-                "phonetic": "/ˌriːəˈsesmənt/",
-                "part": "n.",
-                "translation": "重新评估"
-              },
-              {
-                "word": "devolve",
-                "phonetic": "/dɪˈvɑːlv/",
-                "part": "v.",
-                "translation": "（权力、责任）下放；移交"
-              },
-              {
-                "word": "sustainable",
-                "phonetic": "/səˈsteɪnəbl/",
-                "part": "adj.",
-                "translation": "可持续的"
-              },
-              {
-                "word": "eligible",
-                "phonetic": "/ˈelɪdʒəbl/",
-                "part": "adj.",
-                "translation": "有资格的"
-              },
-              {
-                "word": "incur",
-                "phonetic": "/ɪnˈkɜːr/",
-                "part": "v.",
-                "translation": "招致；承担（费用）"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Those with the most severe and persistent conditions would be fast-tracked with no further assessments involved.",
-                "analysis": [
-                  "主语 those with ... conditions 指病情最严重且持续的申请人。",
-                  "would be fast-tracked 是被动语态，说明提速是政策建议而非已生效事实。",
-                  "with no further assessments involved 使用介词结构补充取消重复评估的结果。",
-                  "severe and persistent are coordinated modifiers defining eligibility clearly.",
-                  "该句适合练习政策设计中的资格限定和被动表达。"
-                ],
-                "translation": "病情最严重且持续的人将被快速处理，不再需要进一步评估。"
-              },
-              {
-                "original": "It is understood not to suggest major savings, despite the benefit cost being projected to more than double.",
-                "analysis": [
-                  "it is understood 为被动引述，表示记者依据相关人士的信息进行报道。",
-                  "not to suggest major savings 是真实主语从句的核心否定内容。",
-                  "despite 引出让步：福利支出预计翻倍，却未提出大幅节省。",
-                  "the benefit cost being projected to more than double is a participial clause.",
-                  "该句可用于读懂政策改革与财政压力之间的张力。"
-                ],
-                "translation": "据了解，该方案并不建议大幅削减支出，尽管福利成本预计将翻倍以上。"
-              },
-              {
-                "original": "Trust disabled people to know what their needs are, and build the system from that starting point.",
-                "analysis": [
-                  "两个祈使动词 trust 和 build 并列，构成清晰的政策呼吁。",
-                  "disabled people are the agent whose knowledge and needs should guide policy.",
-                  "what 引导 know 的宾语从句，强调申请人的需求识别。",
-                  "from that starting point indicates a value-based reform sequence.",
-                  "该句适合用于福利政策写作中的以人为本论证。"
-                ],
-                "translation": "相信残疾人知道自己的需求，并从这一起点出发构建制度。"
               }
             ]
           }
