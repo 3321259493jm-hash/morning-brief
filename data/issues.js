@@ -1,6 +1,490 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-01T19:39:42+08:00",
+  "updatedAt": "2026-12-03T02:06:03+08:00",
   "issues": [
+    {
+      "date": "2026-12-03",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦可直接尝试的助手、代理与审查变化；每项免费额度、地区和账户限制均以官方页面为准。",
+        "updates": [
+          {
+            "event": "OpenAI 将 dots 扩展至 ChatGPT Plus 与更多地区和计划",
+            "summary": "OpenAI 于 2026-12-02 宣布 dots 正向 Plus 全球开放，并扩展到欧洲经济区、英国和瑞士；官方称 dots 可主动跟踪任务、跨应用执行经用户批准的操作，并更新移动端入口与活动视图。",
+            "howTo": "登录 chatgpt.com 或 ChatGPT 应用，在 Plus、Pro、Business 或 Enterprise 工作区查看 dots；从活动视图选择任务，连接邮箱、日历和文件时逐项授权，并在重要操作前确认。",
+            "impact": "学生可让 dots 持续整理课程截止日、检查订阅涨价、汇总小组更新或跟进论文资料，但仍应人工核对引用、付款和提交内容。",
+            "free": "官方未说明 Plus 是否有具体 dots 配额或地区细节；页面说明 Enterprise 可在 2027-01-13 前无额外费用试用，Plus、Pro 和 Business 包含 dots 的试用用量，具体额度官方未说明。",
+            "category": "聊天助手 / 代理",
+            "source": {
+              "name": "OpenAI",
+              "published": "2026-12-02",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            }
+          },
+          {
+            "event": "GitHub Copilot for JetBrains 新增定时自动化与更多模型选择",
+            "summary": "GitHub 于 2026-11-30 将自动化任务以预览版带入 JetBrains：用户可定期运行任务，可在 Copilot agent 中配置 Microsoft Foundry 和 Azure OpenAI 模型，并按需要调整思考强度。",
+            "howTo": "更新至最新 GitHub Copilot JetBrains 插件，在 Copilot agent 的任务或自动化入口创建周期任务，配置组织允许的模型；插件最低支持 JetBrains IDEs 2025.3。",
+            "impact": "学生可定时运行依赖检查、测试摘要或待办整理，适合课程作业和开源项目；应限制仓库权限并审核自动提交、外部调用和敏感数据。",
+            "free": "官方未说明自动化预览版是否包含在 Copilot 免费层、具体运行次数、地区或到期时间；插件需登录受支持的 Copilot 账户，企业控制可能更严格。",
+            "category": "开发工具 / IDE 自动化",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-11-30",
+              "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+            }
+          },
+          {
+            "event": "GitHub Copilot code review 新增 Lite、Balanced 与 Max 三档",
+            "summary": "GitHub 于 2026-11-30 重建 Copilot code review：Lite 使用投票去重，Balanced 用代理聚合更强检查，Max 混合多个模型并由高能力代理汇总，目标是在拉取请求中提高真实缺陷召回并降低噪声。",
+            "howTo": "打开 GitHub Pull Request，选择组织已启用的 Copilot code review，按仓库策略选择 Lite、Balanced 或 Max；先人工确认疑似问题，再决定是否修改或合并。",
+            "impact": "学生可用课程仓库比较三档漏报、误报和审查速度，练习识别缓存错误、并发竞态和未覆盖分支，而不是直接接受模型结论。",
+            "free": "官方定价页说明 Free 不含代码审查；Pro、Pro+ 和 Max 是否按此页面提供代码审查及具体费用官方未统一说明，组织管理员可控制模型规则和账单归属。",
+            "category": "开发工具 / 代码审查",
+            "source": {
+              "name": "GitHub Blog",
+              "published": "2026-11-30",
+              "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub 官方定价页提供免信用卡的 Copilot Free，每月可使用 2,000 次代码补全，并提供有限聊天、代理、CLI 和 Copilot Fusion Standard。",
+            "howTo": "登录 GitHub，打开 github.com/features/copilot/plans，选择 Free，再在 VS Code、JetBrains、Visual Studio 等受支持环境安装 Copilot；同一账号可在网页、编辑器和 CLI 登录。",
+            "impact": "适合课程代码补全、调试和小型代理实验；应在合并前审查模型改动、依赖和仓库机密。",
+            "free": "$0、无需信用卡、每月 2,000 次补全；聊天与代理的精确额度、地区资格和重置规则官方未说明。",
+            "category": "免费编程助手",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Google Gemini API 免费层",
+            "summary": "Google AI Studio 的免费层允许有限访问部分 Gemini 模型，提供免费的输入与输出令牌用于原型开发；免费内容可能用于改进产品。",
+            "howTo": "登录 AI Studio，在 API keys 创建密钥，选择官方定价页标记为 Free 的模型，用官方 SDK 发起请求并在控制台监控用量。",
+            "impact": "适合课程中的提示工程、文本与代码原型；上线前需核对付费模型、速率限制、数据政策和地区可用性。",
+            "free": "官方说明免费且提供免费令牌；具体 RPM、TPM、每日配额、可用模型、地区和重置规则官方未统一说明。",
+            "category": "免费 API / 原型开发",
+            "source": {
+              "name": "Google AI Studio 官方定价",
+              "published": "官方未说明",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          },
+          {
+            "event": "Notion Education Plan",
+            "summary": "Notion 为通过 WHED 认证的高校学生和教育者提供免费 Education Plan，可使用无限页面、文件上传、站点发布和 30 天版本历史。",
+            "howTo": "使用学校邮箱注册并登录 Notion；进入 Settings、Upgrade plan、Get free education plan，由学校身份系统自动认证。",
+            "impact": "适合论文资料库、课程笔记、社团协作和作品集；可一次性建立跨学期任务与文献索引。",
+            "free": "单人工作区免费；需高等教育机构及学校邮箱，页面未说明具体持续期限或地区例外，官方明确不接受个人邮箱或学生证替代。",
+            "category": "学生教育 / 知识管理",
+            "source": {
+              "name": "Notion 官方 Education 页面",
+              "published": "官方未说明",
+              "url": "https://www.notion.com/product/notion-for-education"
+            }
+          },
+          {
+            "event": "Hugging Face Inference Providers 免费可试用入口",
+            "summary": "Hugging Face Inference Providers 提供统一入口，通过一个 Hugging Face token 调用文本、图像、视频、语音等开放模型；官方将账单路由给所选上游 provider。",
+            "howTo": "打开 Playground 或 Inference Providers 文档，生成带 Inference 权限的 fine-grained token，选择模型运行并用官方 SDK 或兼容 API 接入。",
+            "impact": "适合比较开放模型、做论文演示和小型文本、检索或多模态实验；上游 provider 与用量会影响可用性和成本。",
+            "free": "官方提供 Playground/文档入口，但服务是按上游 provider 用量计费，PRO、Team 和 Enterprise 每月有 compute/inference credits；免费配额、地区和重置官方未统一说明。",
+            "category": "免费模型推理入口",
+            "source": {
+              "name": "Hugging Face 官方文档",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/docs/inference-providers/index"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放权重与多档蒸馏模型",
+            "summary": "DeepSeek 在 Hugging Face 发布 DeepSeek-R1、R1-Zero及蒸馏模型；官方模型卡显示 R1 系列权重许可证为 MIT，可下载用于研究、本地推理和微调。",
+            "howTo": "打开 DeepSeek-R1 模型卡并核对 LICENSE 与硬件要求；选择 1.5B 到 70B 蒸馏版本，用 Transformers、Ollama 或兼容框架加载。",
+            "impact": "适合数学推理、代码和本地部署实验；可比较显存、速度、推理质量和是否需要云端托管。",
+            "free": "官方明确模型权重采用 MIT License；硬件、托管推理、下载配额、地区和商业部署限制官方未统一说明。",
+            "category": "开放权重 / 本地部署",
+            "source": {
+              "name": "Hugging Face - deepseek-ai",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          },
+          {
+            "event": "Qwen3-235B-A22B 开放权重",
+            "summary": "Qwen 官方在 Hugging Face 发布 Qwen3-235B-A22B，包括开关思考模式、32K 原生上下文、支持 131K YaRN 及 100 多种语言的能力说明。",
+            "howTo": "打开官方模型卡下载权重，用兼容 Transformers、SGLang 或 vLLM 部署；按硬件选择完整权重或量化版本，并切换 /think 与 /no_think。",
+            "impact": "适合研究多语言翻译、复杂推理、智能体工具调用和创意写作；可在本地或自建云端比较推理模式。",
+            "free": "官方未在模型卡中统一说明免费推理配额、地区、下载限额或托管费用；权重是否可用于特定商业场景需核对 LICENSE 文件，官方未说明。",
+            "category": "开放权重 / 多语言",
+            "source": {
+              "name": "Hugging Face - Qwen",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 为通过学生身份验证的高校学生提供 Student Developer Pack，官方聚合包括开发工具、云资源、学习与证书优惠等合作资源。",
+            "howTo": "使用 GitHub 登录 education.github.com/pack，选择 Sign up，按页面完成学生身份和学校邮箱或在校证明验证；各合作资源需在 Pack 中单独领取。",
+            "impact": "适合学生低成本搭建课程项目、部署演示、学习云端开发与认证，并集中查看 GitHub Copilot 等官方教育资源。",
+            "free": "官方说明面向学生；单项权益的数量、地区、到期日、续期资格和是否仍可领取官方未统一说明，领取前需逐项核对合作方页面。",
+            "category": "学生教育 / 开发者工具",
+            "source": {
+              "name": "GitHub Education 官方 Student Developer Pack",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "SpaceX’s newly approved plan for one million satellites could fundamentally change the heavens and Earth",
+            "source": "Scientific American",
+            "published": "2026-12-02",
+            "url": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
+            "readingTime": 5,
+            "topic": "technology and environment",
+            "summary": "文章围绕 SpaceX 提交的“Starmind”百万颗轨道数据中心卫星计划与 FCC 批准展开。作者先交代该计划规模约为历史总发射卫星量的 30 倍，再用天文学家的反应说明其对暗夜、射电和红外观测的威胁。文章引入 Kessler syndrome、五年寿命、再入大气、碎片和污染等机制，强调卫星碰撞和规模化发射可能带来链式风险；部分专家则认为技术进步最终可能改善太空可及性和观测能力。结尾指出批准并不等于技术可行，且当前国际条约缺乏有效执行机制。作者整体立场并非否定太空发展，而是质疑监管机构是否在规模远超既有经验、对地球环境与公共利益影响尚未充分验证时过早批准。",
+            "reason": [
+              "主题属于技术治理、环境风险与公共利益，贴近考研英语 II 对创新边界和监管责任的命题。",
+              "文章采用“规模与批准—专家担忧—机制解释—支持方意见—监管问题”的递进结构，适合训练主旨和态度题。",
+              "可能考查代词所指、canary in the coal mine、Kessler syndrome 与 regulatory approval 的逻辑关系。",
+              "词汇覆盖 megaconstellation、contaminating、executable、disposal 和 due regard 等科技政策表达。",
+              "写作可借鉴用具体数字、专家不同立场和两难机制组织“创新—风险—治理”的论证。"
+            ],
+            "vocabulary": [
+              {
+                "word": "megaconstellation",
+                "phonetic": "/ˌmeɡəkɒnstəˈleɪʃn/",
+                "part": "n.",
+                "translation": "巨型卫星星座；大规模卫星群"
+              },
+              {
+                "word": "uproar",
+                "phonetic": "/ˈʌprɔːr/",
+                "part": "n.",
+                "translation": "强烈抗议；骚动"
+              },
+              {
+                "word": "canary in the coal mine",
+                "phonetic": "/kəˈneəri/",
+                "part": "n. phr.",
+                "translation": "煤矿金丝雀；早期警示事物"
+              },
+              {
+                "word": "existential threat",
+                "phonetic": "/ˌeɡzɪˈstenʃl/",
+                "part": "n. phr.",
+                "translation": "根本性威胁；生存威胁"
+              },
+              {
+                "word": "dispose",
+                "phonetic": "/dɪˈspəʊz/",
+                "part": "v.",
+                "translation": "处置；清除"
+              },
+              {
+                "word": "contaminating",
+                "phonetic": "/kənˈtæmɪneɪtɪŋ/",
+                "part": "adj.",
+                "translation": "造成污染的；干扰性的"
+              },
+              {
+                "word": "scope",
+                "phonetic": "/skəʊp/",
+                "part": "n.",
+                "translation": "范围；职权范围"
+              },
+              {
+                "word": "nascent",
+                "phonetic": "/ˈneɪsnt/",
+                "part": "adj.",
+                "translation": "初生的；刚开始发展的"
+              },
+              {
+                "word": "due regard",
+                "phonetic": "/djuː rɪˈgɑːrd/",
+                "part": "n. phr.",
+                "translation": "应有考虑；适当重视"
+              },
+              {
+                "word": "viability",
+                "phonetic": "/ˌvaɪəˈbɪləti/",
+                "part": "n.",
+                "translation": "可行性；可持续性"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "If astronomers were the canaries in the coal mine, says Samantha Lawler, now “the canaries are dead” as the risks of SpaceX’s plans endanger far more than research.",
+                "analysis": [
+                  "句首 if 引导虚拟或假设结构，以天文学家比作煤矿中的预警者。",
+                  "says Samantha Lawler 是插入语，表明此处为直接引述专家观点。",
+                  "主句 now “the canaries are dead” 使用比喻强调预警已经失效或忽视。",
+                  "as 引导原因从句，解释风险已经扩大到研究之外。",
+                  "so that through far more than research 可体现从科学利益到公共环境利益的递进。"
+                ],
+                "translation": "天文学家萨曼莎·劳勒说，如果天文学家是煤矿中的金丝雀，那么现在“金丝雀已经死了”，因为 SpaceX 计划的风险已危及远不止科研本身。"
+              },
+              {
+                "original": "The FCC made the approval amid more than 1,500 public comments about the application and several petitions to deny SpaceX’s proposal.",
+                "analysis": [
+                  "主句主体是 The FCC made the approval。",
+                  "amid 引出批准时存在的公共意见和反对请愿，形成背景让步关系。",
+                  "more than 1,500 public comments 与 several petitions 同时说明公众参与规模。",
+                  "petition to deny 表示正式法律或行政请求，而不是普通媒体批评。",
+                  "句中未直接评价批准是否正当，为后文多方论证留下空间。"
+                ],
+                "translation": "FCC 在收到该申请的逾 1,500 条公众意见以及多份要求否决 SpaceX 提案的请愿后作出了批准。"
+              },
+              {
+                "original": "Just because SpaceX now has the regulatory approval doesn’t mean the path to a million data centers will be smooth—or even technically feasible.",
+                "analysis": [
+                  "Just because ... doesn’t mean 是典型的否定因果关系结构。",
+                  "名词 regulatory approval 指行政许可，而不是技术或商业成功。",
+                  "the path to a million data centers 是目的宾语，强调规模化实施的过程。",
+                  "em dash 后 smooth—or even technically feasible 从常规可行降至技术可行，递进增强否定。",
+                  "该句可用于区分“获得许可”和“具备实际能力”。"
+                ],
+                "translation": "仅仅因为 SpaceX 已获得监管批准，并不意味着通往百万个数据中心的道路会顺利，甚至不意味着它在技术上可行。"
+              }
+            ]
+          },
+          {
+            "title": "Dengue fever is spiking dangerously—the reason is our warming world",
+            "source": "Scientific American",
+            "published": "2026-12-01",
+            "url": "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/",
+            "readingTime": 2,
+            "topic": "health and environment",
+            "summary": "文章以登革热成为唯一发病率和死亡残疾负担自 2000 年持续上升的主要传染病切入，说明气候变暖如何改变蚊媒传播。作者援引研究指出，1990—2023 年感染人数增长约 12 倍，而 2024 年另一项初步估计甚至为 34 倍，但也区分了检测和报告改善带来的统计贡献。文章重点解释高温缩短病毒在蚊体内的传播所需时间，使较短寿命的蚊子更快具有传染性；登革热原本集中于赤道附近，如今正在向巴西南部、美国和欧洲部分地区扩散。结尾作者介绍疫苗、Wolbachia 菌和公平共享工具，并强调若干预手段分配不均，仍可能继续恶化，构成气候、公共卫生与全球公平的交叉问题。",
+            "reason": [
+              "主题涉及公共卫生、气候变化和全球健康公平，贴近考研英语 II 常见的社会问题主题。",
+              "文章采用“现象与数据—病毒机制—地理扩散—干预展望”的递进结构，适合事实细节、因果和结论题。",
+              "可能考查 outlier、infections 和 prevalence 等词义，以及 better reporting 是否完全解释发病增长。",
+              "词汇覆盖 infectious、mortality、temperate、outbreak 和 equitable 等健康议论文表达。",
+              "写作可借鉴先用数据建立问题，再用机制解释因果，最后提出有条件的解决方案。"
+            ],
+            "vocabulary": [
+              {
+                "word": "infectious",
+                "phonetic": "/ɪnˈfekʃəs/",
+                "part": "adj.",
+                "translation": "传染性的；感染性的"
+              },
+              {
+                "word": "disability",
+                "phonetic": "/ˌdɪsəˈbɪləti/",
+                "part": "n.",
+                "translation": "残疾；功能障碍"
+              },
+              {
+                "word": "outlier",
+                "phonetic": "/ˈaʊtlaɪər/",
+                "part": "n.",
+                "translation": "异类；异常值"
+              },
+              {
+                "word": "preliminary",
+                "phonetic": "/prɪˈlɪmɪneri/",
+                "part": "adj.",
+                "translation": "初步的；预备性的"
+              },
+              {
+                "word": "peer-reviewed",
+                "phonetic": "/ˈpɪə rɪvjuːd/",
+                "part": "adj.",
+                "translation": "经过同行评议的"
+              },
+              {
+                "word": "temperate",
+                "phonetic": "/ˈtempərət/",
+                "part": "adj.",
+                "translation": "温带的；温和的"
+              },
+              {
+                "word": "subside",
+                "phonetic": "/səbˈsaɪd/",
+                "part": "v.",
+                "translation": "消退；减弱"
+              },
+              {
+                "word": "vulnerable",
+                "phonetic": "/ˈvʌlnərəbl/",
+                "part": "adj.",
+                "translation": "脆弱的；易受伤害的"
+              },
+              {
+                "word": "equitable",
+                "phonetic": "/ˈekwɪtəbl/",
+                "part": "adj.",
+                "translation": "公平的；公正的"
+              },
+              {
+                "word": "stem",
+                "phonetic": "/stem/",
+                "part": "v.",
+                "translation": "遏制；阻止"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Dengue is the only major infectious disease that has seen rates of death and disability rise since 2000.",
+                "analysis": [
+                  "句首 Dengue 是表语之外的主语，后接 that 定语从句限定疾病范围。",
+                  "only major infectious disease 是限定比较，强调登革热的异常地位。",
+                  "rates of death and disability rise 为同形并列宾语成分。",
+                  "since 2000 把变化限定在时间区间内。",
+                  "该句为文章的核心论断，可用于概括主旨和 data-led structure。"
+                ],
+                "translation": "登革热是唯一一种自 2000 年以来死亡和残疾发生率持续上升的主要传染病。"
+              },
+              {
+                "original": "In warm weather, a mosquito carrying the dengue virus becomes infectious to humans within about five days; in cooler weather, it takes closer to 14.",
+                "analysis": [
+                  "分号连接两个对比分句，强调温度对传播速度的影响。",
+                  "前一分句用 becomes infectious 表示蚊子进入有传播能力状态。",
+                  "within about five days 是时间状语，说明条件和阈值。",
+                  "后一分句省略了 becomes infectious to humans 的后半部分，属于结构省略。",
+                  "分号前后形成 warm/cool 对比，体现天气—蚊媒—传播的因果链。"
+                ],
+                "translation": "在温暖天气中，携带登革病毒的蚊子大约五天内就会具备对人的传染能力；在较凉爽的天气中，这一过程接近 14 天。"
+              },
+              {
+                "original": "The rise in dengue and its spread to new areas are a cause for concern, says Derek Cummings.",
+                "analysis": [
+                  "主句由 The rise in dengue and its spread to new areas 作复合主语。",
+                  "are a cause for concern 是复合主语后的系表结构，表达被关注的程度。",
+                  "says Derek Cummings 是倒装式引述插入语。",
+                  "rise 和 spread 分别对应发病规模与地理扩散两个方面。",
+                  "句中用专家引述强调事实判断，也为后文干预措施留出讨论空间。"
+                ],
+                "translation": "约翰·霍普金斯大学的德里克·卡明斯说，登革热病例上升及其向新地区扩散令人担忧。"
+              }
+            ]
+          },
+          {
+            "title": "A bigger Parliament, redrawn districts: What Modi’s plan could mean for India",
+            "source": "NPR",
+            "published": "2026-12-02",
+            "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+            "readingTime": 7,
+            "topic": "society and politics",
+            "summary": "NPR 转载的报道介绍印度下院通过扩大议会规模至 850席并为女性保留三分之一席位的立法，同时说明选区将依据人口重新划分。作者首先交代现有 543席、人口与选区冻结的制度背景，再呈现不同党派的争论：支持者强调增加女性代表、降低每名议员面对的选民数量，反对者则担心重新划分选区被执政党利用以强化优势。文章重点解释“定额在州之间大致保持、公有多少席位却随人口变化”的张力：人口增长较快的北方州可能获得相对更多影响力，而人口控制较成功的南方州可能相对弱化。结论并未直接断定选区操纵已经发生，而是指出程序是否公平、人口均等与地区公平如何平衡，将决定扩大会改善还是扭曲代表性。",
+            "reason": [
+              "主题涉及民主制度、人口结构、性别代表和地区公平，贴近考研英语 II 社会与政治议题。",
+              "文章采用背景—立法内容—争议—潜在影响的说明结构，适合事实细节和作者态度题。",
+              "可能考查 delimitation、gerrymandering、constituency 和 representation 等制度词汇及其逻辑关系。",
+              "词汇覆盖 legislature、bipartisan、disparity、freeze 和 redistrict 等政治表达。",
+              "写作可借鉴用支持和反对意见共同分析改革，避免把复杂制度问题二元化。"
+            ],
+            "vocabulary": [
+              {
+                "word": "delimitation",
+                "phonetic": "/diːˌlɪmɪˈteɪʃn/",
+                "part": "n.",
+                "translation": "划定选区；划定边界"
+              },
+              {
+                "word": "gerrymandering",
+                "phonetic": "/ˈdʒerimændərɪŋ/",
+                "part": "n.",
+                "translation": "不公正划分选区以谋取政治利益"
+              },
+              {
+                "word": "constituency",
+                "phonetic": "/kənˈstɪtʃuənsi/",
+                "part": "n.",
+                "translation": "选区；选民群体"
+              },
+              {
+                "word": "legislature",
+                "phonetic": "/ˈledʒɪsleɪtʃər/",
+                "part": "n.",
+                "translation": "立法机关；立法机构"
+              },
+              {
+                "word": "bipartisan",
+                "phonetic": "/ˌbaɪpɑːrˈtɪzən/",
+                "part": "adj.",
+                "translation": "两党共同支持的"
+              },
+              {
+                "word": "underrepresentation",
+                "phonetic": "/ˌʌndəreprɪzenˈteɪʃn/",
+                "part": "n.",
+                "translation": "代表不足；代表人数过低"
+              },
+              {
+                "word": "disparity",
+                "phonetic": "/dɪˈspærəti/",
+                "part": "n.",
+                "translation": "差距；不平等"
+              },
+              {
+                "word": "allocate",
+                "phonetic": "/ˈæləkeɪt/",
+                "part": "v.",
+                "translation": "分配；配置"
+              },
+              {
+                "word": "alleviate",
+                "phonetic": "/əˈliːvieɪt/",
+                "part": "v.",
+                "translation": "减轻；缓解"
+              },
+              {
+                "word": "reshape",
+                "phonetic": "/ˌriːˈʃeɪp/",
+                "part": "v.",
+                "translation": "重塑；改变形态"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The expansion would be carried out by redrawing parliamentary voting boundaries to accommodate more seats, using population figures from the 2011 census.",
+                "analysis": [
+                  "主句 use The expansion would be carried out 为被动语态，强调扩充议会的实施方式。",
+                  "by redrawing parliamentary voting boundaries 表示程序手段。",
+                  "to accommodate more seats 是目的状语，说明划区与席位扩容的关系。",
+                  "using population figures from the 2011 census 是独立分词补充数据来源。",
+                  "would 表示报道中的计划性或可能性，而非已完成事实。"
+                ],
+                "translation": "扩容将通过重新划分议会选区来容纳更多席位，并使用 2011 年人口普查数据。"
+              },
+              {
+                "original": "Opposition parties say redrawing voting boundaries strictly according to population will benefit the faster-growing northern states while reducing the relative influence of southern states.",
+                "analysis": [
+                  "says 后接一个直接宾语从句，表明这是反对党的主张而非确定事实。",
+                  "strictly according to population 是方式状语，限定划区依据。",
+                  "while 引导并列对比，突显北方受益与南方影响力下降。",
+                  "benefit 和 reduce 是平行结构，形成地区利益分配的双向变化。",
+                  "句中 should 对应 population allocation 与 region representation 两种原则之间的张力。"
+                ],
+                "translation": "反对党表示，严格按照人口重新划分选区将使人口增长更快的北方邦受益，同时削弱南方邦的相对影响力。"
+              },
+              {
+                "original": "Increasing the size of Parliament could ease that burden, but would not necessarily address the differences in representation between states.",
+                "analysis": [
+                  "主句中两个 could 与 would 通过并列结构形成可能性对比。",
+                  "but 引导转折，区分“缓解议员负担”和“解决州际代表差异”。",
+                  "that burden 指前文提到的每位议员 270万选民的压力。",
+                  "not necessarily 表示否定程度有限，保留其他改革可能。",
+                  "句式适合讨论政策只解决部分问题而不是全部问题。"
+                ],
+                "translation": "扩大议会规模可能减轻这一负担，但不一定能解决各邦之间代表性差异的问题。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-01",
       "status": "ready",
@@ -2716,364 +3200,6 @@ window.BRIEFING_DATA = {
                   "该句适合引用式改写邻里关系和公共生活的价值。"
                 ],
                 "translation": "我们围在一起拥抱、欢笑或落泪，分享彼此的恐惧，这让社区多了一个聚集地点。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦可实际操作的 AI 研究、学习工具与通知协作变化，并补充学生可领取或长期使用的官方免费资源。",
-        "updates": [
-          {
-            "event": "OpenAI 公布 GPT-6 蛋白质设计能力",
-            "summary": "OpenAI 于 2026-11-24 发布研究，称 GPT-6 系列可直接推理并编写代码来设计蛋白质结构和氨基酸序列，不必依赖专用结构生成模型；在部分计算任务和实验中有初步证据。",
-            "howTo": "打开 OpenAI 文章或下载公开 PDF，查看设计流程和实验方法；普通用户可先阅读模型边界与局限，不应假设蛋素设计功能已开放或可在 ChatGPT 中直接使用。",
-            "impact": "生物、化学或人工智能学生可用案例分析通用模型与专用模型协作、复现研究结论，并讨论实验设计、命中率和安全边界。",
-            "free": "官方未说明该能力是否面向普通用户开放、是否免费、有哪些地区或配额限制。",
-            "category": "科研 / 蛋白质设计",
-            "source": {
-              "name": "OpenAI",
-              "published": "2026-11-24",
-              "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
-            }
-          },
-          {
-            "event": "Gemini Canvas 新增更多可交互学习用法",
-            "summary": "Google 于 2026-11-23 宣布 Gemini Canvas 可生成网页和小游戏、把笔记或 PDF 转成测验和闪卡、制作办公工具，并可在画布上逐段重构文字。",
-            "howTo": "登录 gemini.google.com，开启或选择 Canvas，把课程笔记、PDF 或写作需求作为提示提交；分别生成小测验、闪卡、网页和并排修改稿后逐项核对。",
-            "impact": "适合为论文和课程制作交互式复习卡、研究展示页或写作草稿；生成的答案、公式和事实仍需对照教材与一手资料。",
-            "free": "官方未说明 Canvas 的免费配额、地区可用性、账户要求或每日使用上限。",
-            "category": "学习工具",
-            "source": {
-              "name": "Google Gemini 官方博客",
-              "published": "2026-11-23",
-              "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/"
-            }
-          },
-          {
-            "event": "GitHub 调整通知订阅与原因优先级",
-            "summary": "GitHub 于 2026-11-24 宣布自 2026-12-01 起分阶段迁移通知：手动取消订阅后部分活动不再重新订阅，订阅页只列出明确订阅的线程，邮件与收件箱会用统一优先级标明原因。",
-            "howTo": "从 12 月起在 GitHub 通知收件箱和 Subscriptions 页面检查关注线程；若依赖自动化读取通知原因，先按 mention、team mention、assign 等新优先级顺序重测规则。",
-            "impact": "课程团队可减少无关邮件，并更可靠地区分提及、指派、审查请求和手动订阅；但迁移期间不同用户可能短期行为不一致。",
-            "free": "官方未说明各计划、地区或配额限制；明确表示该变化不适用于 GitHub Enterprise Server。",
-            "category": "协作效率",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-24",
-              "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "GitHub 官方提供 Copilot Free 计划，个人用户无需信用卡，可获得每月代码补全和有限聊天、Agent 使用。",
-            "howTo": "打开 github.com/features/copilot/plans，选择 Free并登录；可在 VS Code、GitHub、CLI 或支持的编辑器中启用，先查看每月补全用量。",
-            "impact": "适合课程编程、代码解释和调试练习；生成代码仍需运行测试并审查依赖与安全问题。",
-            "free": "官方列明 $0、无信用卡、每月 2,000 次代码补全；聊天和 Agent 配额、地区限制与重置规则官方未说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方计划页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Notion Education Plan",
-            "summary": "Notion 面向经认证的高校学生和教师提供 Education Plan，个人工作区可免费使用并放宽页面、文件和发布等额度。",
-            "howTo": "用学校邮箱注册或登录 Notion，进入 Settings > Upgrade plan，选择 Get free education plan；不符合的用户仍可使用基础 Free Plan。",
-            "impact": "可用于论文资料库、课程任务日历、项目协作和个人知识库；认证需学校邮箱并按年重新验证。",
-            "free": "官方列明符合认证即可长期使用，无设置期限，但需每年重新验证；地区、细分价格和剩余配额官方未统一说明。",
-            "category": "学生教育 / 知识管理",
-            "source": {
-              "name": "Notion 官方 Education 页面",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/product/notion-for-education"
-            }
-          },
-          {
-            "event": "Zotero 免费云端存储",
-            "summary": "Zotero 官方提供 300 MB 免费同步存储，可在 Zotero 在线库和各设备间保存 PDF、图片、网页快照及附件。",
-            "howTo": "安装 Zotero 桌面版并注册账号，在文件同步设置中使用免费 300 MB；超出容量后可分组管理附件或购买官方付费容量。",
-            "impact": "适合文献综述、目录分组、PDF 标注和跨设备引用管理，学生可把主附件库先控制在免费额度内。",
-            "free": "官方明确 300 MB 免费；付费额度为 2 GB/$20/年、6 GB/$60/年、无限/$120/年，地区限制与到期日官方未说明。",
-            "category": "论文工具 / 长期免费",
-            "source": {
-              "name": "Zotero 官方存储页面",
-              "published": "官方未说明",
-              "url": "https://www.zotero.org/support/storage"
-            }
-          },
-          {
-            "event": "Overleaf Free 与每日 AI 额度",
-            "summary": "Overleaf 官方提供无需付费的 Free 计划，支持无限项目、每项目 1 名协作者，并提供基本 AI 工具每天 5 次用量。",
-            "howTo": "在 Overleaf 注册账号选择 Free 计划，创建 LaTeX 项目并邀请一名协作者；需要研究写作或公式时可按页面规则使用基本 AI。",
-            "impact": "适合本科和研究生论文、课程报告、毕业设计与多人版本协作；仍需检查编译与语法，不可将生成文本直接当作原创成果。",
-            "free": "官方列明免费计划、无限项目、每项目 1 位协作者、基本 AI 每天 5 次；地区限制和具体到期日官方未说明。",
-            "category": "论文工具 / 免费编程",
-            "source": {
-              "name": "Overleaf 官方定价页",
-              "published": "官方未说明",
-              "url": "https://www.overleaf.com/user/subscription/plans"
-            }
-          },
-          {
-            "event": "Google Colab 免费托管 Notebook",
-            "summary": "Google 官方提供无需本地配置的免费 Colab Jupyter Notebook，可连接 Google Drive、GitHub，并提供受限的 GPU 或 TPU 计算资源。",
-            "howTo": "访问 colab.research.google.com 新建 Notebook，运行 Python 代码并可在 Runtime 菜单选择 GPU 或 TPU；保存到 Drive 或 GitHub。",
-            "impact": "适合数据分析、机器学习和可复现作业，尤其适合没有高性能本机的学生。",
-            "free": "官方明确免费，但资源不保证、不无限制且配额会波动；地区、硬件可用性、运行时上限官方未统一说明。",
-            "category": "免费云端编程",
-            "source": {
-              "name": "Google Colaboratory 官方 FAQ",
-              "published": "官方未说明",
-              "url": "https://research.google.com/colaboratory/faq.html"
-            }
-          },
-          {
-            "event": "Kaggle Learn 无成本课程",
-            "summary": "Kaggle 官方提供 Python、Pandas、数据可视化和机器学习等免费交互课程，课程可在浏览器内完成。",
-            "howTo": "登录 Kaggle，进入 Learn 页面选择课程，在在线 Notebook 完成练习并保存作品。",
-            "impact": "适合补足编程、数据清洗、机器学习和可视化基础，并形成可复现的课程项目。",
-            "free": "官方称课程无成本；证书、配额、地区和截止日官方未统一说明。",
-            "category": "免费课程 / 练习",
-            "source": {
-              "name": "Kaggle 官方 Learn 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/learn"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "How tariffs, fuel and fertilizer costs are squeezing the U.S.'s biggest apple region",
-            "source": "NPR",
-            "published": "2026-11-24",
-            "url": "https://www.npr.org/sections/the-picture-show/2026/11/24/g-s1-154620/how-high-costs-are-squeezing-apple-producers",
-            "readingTime": 9,
-            "topic": "economics",
-            "summary": "文章以华盛顿州苹果产业为例，说明劳动力、燃料、肥料和设备成本上升，叠加强美元与国际关税削弱出口购买力，正把数千英亩果园推向间伐、休耕甚至破产。作者先用种植者半弃耕和木屑覆盖的场景建立具体危机，再引用行业协会估计、美国农业普查和企业案例进行数据与机制解释。文章还区分短期补贴与结构性压力：2025年底的联邦付款主要面向大宗作物，对水果蔬菜等特色作物帮助有限；私募资本收购又可能压缩小型农场的竞争空间。结论并非简单归因于一种政策，而是展示成本、汇率、贸易、劳动力制度和农业集中化如何共同重塑家庭农场。",
-            "reason": [
-              "主题属于农业、贸易、汇率和家庭企业，贴近考研英语中的经济结构、政策效果与社会公平议题。",
-              "文章采用场景描写、行业数据、政策解释、历史对比和个体经历的混合结构，适合主旨、例证和因果题。",
-              "可考查 tariffs、strong dollar、input costs、subsidies、family-run farms 等术语在实际经济语境中的作用。",
-              "squeeze、hemorrhaging dollars、break even、unprecedented 和 market concentration 等词汇适合表达产业压力与政策分析。",
-              "写作可借鉴先用具体个案引入，再用数据和政策机制扩展，最后避免把复杂危机归因于单一变量。"
-            ],
-            "vocabulary": [
-              {
-                "word": "tariff",
-                "phonetic": "/ˈtærɪf/",
-                "part": "n.",
-                "translation": "关税；进口税"
-              },
-              {
-                "word": "input cost",
-                "phonetic": "/ˈɪnpʊt kɒst/",
-                "part": "n.",
-                "translation": "投入成本"
-              },
-              {
-                "word": "exports",
-                "phonetic": "/ˈekspɔːts/",
-                "part": "n.",
-                "translation": "出口；出口量"
-              },
-              {
-                "word": "squeeze",
-                "phonetic": "/skwiːz/",
-                "part": "v./n.",
-                "translation": "挤压；使处境艰难"
-              },
-              {
-                "word": "subsidy",
-                "phonetic": "/ˈsʌbsədi/",
-                "part": "n.",
-                "translation": "补贴；津贴"
-              },
-              {
-                "word": "break even",
-                "phonetic": "/breɪk ˈiːvən/",
-                "part": "phr.",
-                "translation": "收支平衡"
-              },
-              {
-                "word": "acreage",
-                "phonetic": "/ˈeɪkərɪdʒ/",
-                "part": "n.",
-                "translation": "面积；耕地面积"
-              },
-              {
-                "word": "market concentration",
-                "phonetic": "/ˌmɑːrkɪt kɑːnsənˈtreɪʃən/",
-                "part": "n.",
-                "translation": "市场集中度"
-              },
-              {
-                "word": "family-run",
-                "phonetic": "/ˈfæməli rʌn/",
-                "part": "adj.",
-                "translation": "家庭经营的"
-              },
-              {
-                "word": "structural pressure",
-                "phonetic": "/ˈstrʌktʃərəl ˈpreʃər/",
-                "part": "n.",
-                "translation": "结构性压力"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "It cost this fifth-generation apple farmer less to leave it unplanted and weedy than to plant another orchard or crop.",
-                "analysis": [
-                  "句子主干是 it cost less to leave ... than to plant ...，比较休耕和继续种植的成本。",
-                  "fifth-generation apple farmer 通过家庭传承突出个人决策背后的长期产业变化。",
-                  "leave it unplanted and weedy 的并列不定式表示被动休耕后的状态。",
-                  "than 引入对比，揭示经济成本已改变农业经营选择。",
-                  "该句可用于因果和例证题，说明产业压力如何具体影响个体行为。"
-                ],
-                "translation": "对这位第五代苹果种植者来说，让土地荒芜生草反而比继续种植果园或作物更省钱。"
-              },
-              {
-                "original": "He estimated thousands of acres of apple orchards across the Northwest are being rapidly torn out.",
-                "analysis": [
-                  "主句是 he estimated，后接 thousands of acres are being rapidly torn out 的被动结构。",
-                  "thousands of acres 是宏观量词，为个人场景提供产业规模证据。",
-                  "across the Northwest 限定地理范围，避免把局部现象描述为全国全部。",
-                  "being rapidly torn out 强调果园正在被持续移除而不是一次性个案。",
-                  "该句适合改写为主谓一致清楚的数据型事实句。"
-                ],
-                "translation": "他估计，西北地区已有数千英亩苹果园正在被迅速拔除。"
-              },
-              {
-                "original": "The Pacific Northwest has lost an unprecedented number of tree fruit farms in recent years.",
-                "analysis": [
-                  "主语是 the Pacific Northwest，谓语是 has lost，采用现在完成时概括近期变化。",
-                  "an unprecedented number of 是程度修饰词，强调农场减少的规模前所未见。",
-                  "tree fruit farms 指苹果、梨和樱桃等特色果园，而非所有农业用地。",
-                  "in recent years 是时间状语，限定结论发生在近期趋势中。",
-                  "该句适合改写为产业结构和地区经济变化的事实概括。"
-                ],
-                "translation": "近年来，太平洋西北地区失去了数量空前的树果农场。"
-              }
-            ]
-          },
-          {
-            "title": "Life expectancy in Cuba falls for first time since 1950 amid economic crisis",
-            "source": "The Guardian",
-            "published": "2026-11-24",
-            "url": "https://www.theguardian.com/world/2026/nov/24/cuba-life-expectancy-decline",
-            "readingTime": 7,
-            "topic": "health",
-            "summary": "文章报道古巴预期寿命由 2020 年的 78.8 岁降至 2025 年的 74.4 岁，这是自 1950 年以来首次下降，并以婴儿死亡率、孕产妇死亡率和儿童癌症生存率恶化佐证公共卫生危机。WHO 总干事将现状归因于经济危机、燃料封锁和内部结构问题，同时报道了古巴政府正在推动市场化改革。文章指出燃料封锁自今年早些时候实施，叠加长期贸易禁运，使公共服务濒临崩溃；援助主要用于儿童疫苗和医疗设备。整体论证结构是数据诊断、体制解释、政策回应和不确定展望。",
-            "reason": [
-              "主题涉及公共卫生、经济制裁、政府改革和社会公平，属于考研英语常考的多因素社会问题。",
-              "文章以数据开头，再引入官方诊断、政策背景和援助措施，适合主旨题、态度题和事实细节题。",
-              "可考查 life expectancy、mortality、sanctions、economic reform 等词汇及其在跨学科语境中的关系。",
-              "predate、crippling、grim picture、market-led reforms 等表达体现正式新闻与分析文体。",
-              "写作可借鉴用系列量化指标说明危机，再区分外部制约与内部改革，避免将结果简单归因于单一因素。"
-            ],
-            "vocabulary": [
-              {
-                "word": "life expectancy",
-                "phonetic": "/laɪf ɪkˈspektənsi/",
-                "part": "n.",
-                "translation": "预期寿命"
-              },
-              {
-                "word": "mortality",
-                "phonetic": "/mɔːrˈtæləti/",
-                "part": "n.",
-                "translation": "死亡率"
-              },
-              {
-                "word": "crippling",
-                "phonetic": "/ˈkrɪplɪŋ/",
-                "part": "adj.",
-                "translation": "严重削弱的；具有破坏性的"
-              },
-              {
-                "word": "sanction",
-                "phonetic": "/ˈsæŋkʃn/",
-                "part": "n.",
-                "translation": "制裁"
-              },
-              {
-                "word": "survival rate",
-                "phonetic": "/sərˈvaɪvəl reɪt/",
-                "part": "n.",
-                "translation": "存活率"
-              },
-              {
-                "word": "predate",
-                "phonetic": "/priːˈdeɪt/",
-                "part": "v.",
-                "translation": "早于；先于"
-              },
-              {
-                "word": "market-led",
-                "phonetic": "/ˌmɑːrkɪt ˈled/",
-                "part": "adj.",
-                "translation": "由市场主导的"
-              },
-              {
-                "word": "public health",
-                "phonetic": "/ˌpʌblɪk ˈhelθ/",
-                "part": "n.",
-                "translation": "公共卫生"
-              },
-              {
-                "word": "vaccine",
-                "phonetic": "/vækˈsiːn/",
-                "part": "n.",
-                "translation": "疫苗"
-              },
-              {
-                "word": "economic reform",
-                "phonetic": "/ˌiːkəˈnɑːmɪk rɪˈfɔːrm/",
-                "part": "n.",
-                "translation": "经济改革"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Life expectancy has fallen for the first time in Cuba since 1950.",
-                "analysis": [
-                  "主干是 life expectancy has fallen，采用现在完成时表示历史趋势变化并延续至今。",
-                  "for the first time is a duration and timing phrase, emphasizing the unprecedented nature of the decline.",
-                  "since 1950 is a starting-time modifier, giving a very long historical comparison.",
-                  "in Cuba限定地域，避免把古巴数据套用于其他国家。",
-                  "该句适合作为摘要句，先陈述核心事实再加入原因。"
-                ],
-                "translation": "古巴预期寿命自 1950 年以来首次下降。"
-              },
-              {
-                "original": "The blockade, which builds on a six-decade US trade embargo, sharply accelerated the worst crisis.",
-                "analysis": [
-                  "主句的主语是 the blockade，谓语是 accelerated。",
-                  "which builds on a six-decade US trade embargo 是非限制性定语从句，说明封锁建立在长期禁运之上。",
-                  "sharply 是程度副词，强调危机加速的速度。",
-                  "the worst crisis in decades 是名词短语，限定其严重程度和历史尺度。",
-                  "该句适合分析外部政策如何加剧既有国内危机。"
-                ],
-                "translation": "这次封锁建立在长达六十年的美国贸易禁运基础上，使数十年来最严重的危机急剧恶化。"
-              },
-              {
-                "original": "Tedros linked the health situation to the sanctions but also referred to internal problems.",
-                "analysis": [
-                  "主句是 Tedros linked ... but also referred to，使用并列谓语呈现多重解释。",
-                  "first clause emphasizes external sanctions as one causal factor.",
-                  "second clause introduces internal problems, indicating that the speaker does not offer a single-cause account.",
-                  "the health situation 是范围限定词，避免将制裁与所有经济问题直接等同。",
-                  "该句适合归纳作者或人物的观点，并指出多因素立场。"
-                ],
-                "translation": "泰德罗斯将卫生状况与制裁联系起来，但也提到了内部问题。"
               }
             ]
           }
