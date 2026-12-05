@@ -1,6 +1,503 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-04T06:06:04+08:00",
+  "updatedAt": "2026-12-05T12:10:58+08:00",
   "issues": [
+    {
+      "date": "2026-12-05",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦可直接尝试的 Gemini API 与 GitHub Copilot 更新，以及仍可领取或使用的免费 AI 学习资源；额度、地区和账户限制均以官方页面为准。",
+        "updates": [
+          {
+            "event": "Gemini API 可在对话中途更换系统指令或工具",
+            "summary": "Google 将 Gemini API 的 mid-conversation system instructions 和工具更新开放预览：开发者可在长会话中改变规则、权限或可用工具，而无需废弃此前缓存；工具更新会保留到下一次显式覆盖。官方称该能力由 Interactions API 提供。",
+            "howTo": "在 Interactions API 中使用 previous_interaction_id 保持同一多轮会话，在后续请求传入新的 system_instruction 或完整 tools 声明；可先在 Google AI Studio 创建原型，再调用官方 Gemini API。",
+            "impact": "学生可制作会随任务阶段切换角色、权限和工具的课程研究代理；例如先检索资料，再切换为仅引用原文并禁止联网的写作复核模式。",
+            "free": "官方未设单独费用，系统指令的相关 Token 按所选模型标准输入费率计费，符合条件的早期交互仍可享缓存费率；预览地区、配额、账户资格和到期日官方未说明。",
+            "category": "开发工具 / API",
+            "source": {
+              "name": "Google Developer Blog",
+              "published": "2026-12-03",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+            }
+          },
+          {
+            "event": "VS Code 中的 GitHub Copilot 代理能力扩展",
+            "summary": "GitHub 总结了 VS Code 2026 年 11 月的 Copilot 更新：集成浏览器可预览远程工作区并让代理操作已有登录会话；Agents 窗口支持收件箱、并行会话、独立聊天窗口和远程环境管理。",
+            "howTo": "在最新版 VS Code 安装或更新 GitHub Copilot Chat，开启 Browser Use、Agents window 或 chat window 的预览设置；远程开发可在 SSH、WSL 或 Dev Containers 环境中继续代理任务。",
+            "impact": "学生可让代理同时跟踪文档、浏览器操作和远程课程项目，在本机或实验容器中复现测试；涉及密码、文件和外部网站时仍需逐项审批。",
+            "free": "官方未说明这些预览功能是否计入 Copilot 免费额度、地区、配额或何时转为正式版；账户计划和管理员策略官方未统一说明。",
+            "category": "开发工具 / 代理",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-12-04",
+              "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+            }
+          },
+          {
+            "event": "Copilot 用量 API 增加逐用户 Pull Request 活动",
+            "summary": "GitHub Copilot usage metrics API 的企业、组织用户级 1 天和 28 天报告新增拉取请求活动指标；过去这类数据只能从汇总企业、组织或仓库报告中取得。",
+            "howTo": "企业或组织管理员在 Copilot usage metrics API 文档中选择 user 级 1-day 或 28-day 报告，按用户行读取 Pull Request 活动，并与现有仓库或团队汇总交叉核对。",
+            "impact": "课程项目或实验室可用逐用户数据分析代理辅助的代码贡献、审查工作和数据口径，但应先设置隐私、角色权限和最小化数据保留。",
+            "free": "官方未说明 API 调用是否计入额外配额或费用；逐用户数据面向企业和组织报告，个人可用范围官方未说明。",
+            "category": "开发工具 / 数据分析",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-12-04",
+              "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub 官方定价页提供无需信用卡的 Copilot Free，适合代码补全和基础开发助手场景。",
+            "howTo": "登录 GitHub，选择 Copilot Free；在 VS Code、JetBrains 或 Visual Studio 安装 Copilot，并确认登录同一账户。",
+            "impact": "可用于课程代码补全、调试和小型代理实验；合并前仍需人工审查依赖、改动和仓库机密。",
+            "free": "$0、无需信用卡；官方说明每月 2,000 次代码补全，聊天、代理配额、地区和其他限制官方未统一说明。",
+            "category": "免费编程助手",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Google AI Studio Gemini API 免费层",
+            "summary": "Google AI Studio 为部分 Gemini 模型提供免费层原型访问，可在付费前测试文本、代码和多模态 API。",
+            "howTo": "登录 Google AI Studio，创建 API key，选择定价页标记为 Free Tier 的模型，并在控制台监控配额。",
+            "impact": "适合提示工程、课程文本生成、代码原型和模型对比；上线前应核对速率、数据和地区规则。",
+            "free": "官方提供免费层及免费输入、输出 Token；具体 RPM、TPM、每日配额、地区和重置规则官方未统一说明。",
+            "category": "免费 API / 原型开发",
+            "source": {
+              "name": "Google AI Studio 官方定价",
+              "published": "官方未说明",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          },
+          {
+            "event": "Notion Education Plan",
+            "summary": "经认证的高校学生和教育者可领取每年复核的 Notion Education Plan，用于个人学习、协作和站点发布。",
+            "howTo": "使用学校邮箱登录 Notion，打开 Education 页面完成资格认证，并按提示领取个人工作区权益。",
+            "impact": "适合论文资料库、课程笔记、社团协作和作品集；可集中管理文献、任务与跨学期计划。",
+            "free": "面向认证学生或教育者，需学校邮箱或系统可识别机构；精确地区例外、到期日和续期规则官方未统一说明。",
+            "category": "学生教育 / 知识管理",
+            "source": {
+              "name": "Notion 官方 Education 页面",
+              "published": "官方未说明",
+              "url": "https://www.notion.com/product/notion-for-education"
+            }
+          },
+          {
+            "event": "Hugging Face Inference Providers 免费入口",
+            "summary": "Hugging Face 提供统一推理入口，用一个账户或 token 调用多个公开文本、图像、视频和语音模型。",
+            "howTo": "打开 Inference Providers 文档或 Playground，生成 Fine-grained token，再用官方 SDK、HTTP 或兼容 API 运行公开模型。",
+            "impact": "适合比较开放模型、制作论文演示和小型多模态实验；可先在 Playground 测试，再研究本地部署。",
+            "free": "官方提供可试用的 Playground；上游 provider 和账单规则可能分别计算，免费配额、地区、额度和重置官方未统一说明。",
+            "category": "免费模型推理入口",
+            "source": {
+              "name": "Hugging Face 官方文档",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/docs/inference-providers/index"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放权重",
+            "summary": "DeepSeek-R1、R1-Zero 和蒸馏模型在 Hugging Face 提供可下载权重，官方模型卡采用 MIT License。",
+            "howTo": "打开 DeepSeek-R1 模型卡核对 LICENSE 和硬件要求，再用 Transformers、Ollama 或兼容框架加载合适版本。",
+            "impact": "适合数学推理、代码和本地部署实验；可比较显存、速度、推理质量与云端托管成本。",
+            "free": "权重可免费下载，许可证为 MIT；硬件、托管推理、下载配额和地区官方未统一说明。",
+            "category": "开放权重 / 本地部署",
+            "source": {
+              "name": "Hugging Face - deepseek-ai",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          },
+          {
+            "event": "Qwen3-235B-A22B 开放权重",
+            "summary": "Qwen 官方发布 Qwen3-235B-A22B 开放权重，支持思考模式切换、多语言和扩展上下文能力。",
+            "howTo": "打开官方模型卡下载权重，用 Transformers、SGLang、vLLM 或兼容推理工具部署，并比较 /think 与 /no_think 模式。",
+            "impact": "适合多语言翻译、复杂推理、工具调用和创意写作实验；可在本地或自建云端研究性能与显存。",
+            "free": "权重可下载；下载配额、托管费用、地区和具体商业许可限制官方未统一说明。",
+            "category": "开放权重 / 多语言",
+            "source": {
+              "name": "Hugging Face - Qwen",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 为通过学生身份验证的高校学生提供聚合开发工具、云资源、学习和证书权益。",
+            "howTo": "登录 education.github.com/pack，完成学生身份验证，再逐项领取合作资源并核对每项条款。",
+            "impact": "适合低成本搭建课程项目、部署演示、学习云开发和认证；可集中查看教育资源。",
+            "free": "面向认证学生；单项额度、地区、到期日、续期资格和领取条件官方未统一说明。",
+            "category": "学生教育 / 开发者工具",
+            "source": {
+              "name": "GitHub Education 官方 Student Developer Pack",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Google Colab 免费计算入口",
+            "summary": "Google Colab 提供浏览器内 Python Notebook，可直接连接托管运行时并挂载 Google Drive。",
+            "howTo": "登录 Google 账号，打开 colab.research.google.com，新建 Notebook，选择运行时，再上传或挂载课程数据。",
+            "impact": "适合数据分析、机器学习、可视化和论文复现；可在不自行配置服务器时共享 Notebook。",
+            "free": "官方提供免费和付费 Colab 入口；免费运行时类型、配额、重置、地区和中断规则官方未统一说明。",
+            "category": "免费云开发 / Notebook",
+            "source": {
+              "name": "Google Colab 官方页面",
+              "published": "官方未说明",
+              "url": "https://colab.research.google.com/"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+            "source": "BBC News",
+            "published": "2026-12-05",
+            "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+            "readingTime": 9,
+            "topic": "economics and personal finance",
+            "summary": "BBC 通过巴菲特的投资经历总结普通人可借鉴的六条经验：只投资能够理解的公司、长期持有、利用复利、必要时用低成本指数基金、不要随市场情绪盲目操作，以及量入为出。文章先说明巴菲特擅长把复杂金融术语转化为生活原则，再以专家观点区分理想原则与职业投资人的现实方法：巴菲特也会卖出股票，并承认任何人都无法掌握全部信息。复利部分用 $100 一年增长 10% 再滚入下一年的计算说明时间和持续投入如何形成指数式资产增长。结尾强调简单生活、节省和长期投资同等重要。整体结构从公司选择、持有周期、指数基金、市场情绪、复利到生活习惯，既肯定巴菲特原则又避免把成功经验简单等同于必然结果。",
+            "reason": [
+              "主题涉及个人理财、长期投资和市场行为，贴近考研英语经济与生活类议题。",
+              "文章采用原则清单加专家解释的递进结构，适合主旨概括、例证题和态度题。",
+              "可能考查 risk、compounding、index fund、euphoria、panic 等词的语境含义及句内逻辑。",
+              "词汇覆盖 stewardship、conglomerate、fundamental、valuation 和 resilience 等抽象经济词。",
+              "写作可借鉴先提出反直觉原则，再用数字、专家证词和生活类比限制绝对结论。"
+            ],
+            "vocabulary": [
+              {
+                "word": "stewardship",
+                "phonetic": "/ˈstuːərdʃɪp/",
+                "part": "n.",
+                "translation": "管理；管事职责"
+              },
+              {
+                "word": "conglomerate",
+                "phonetic": "/kənˈglɑːməreɪt/",
+                "part": "n.",
+                "translation": "企业集团；综合集团"
+              },
+              {
+                "word": "jargon",
+                "phonetic": "/ˈdʒɑːrɡən/",
+                "part": "n.",
+                "translation": "行话；术语"
+              },
+              {
+                "word": "holding period",
+                "phonetic": "/ˈhoʊldɪŋ ˈpɪriəd/",
+                "part": "n.",
+                "translation": "持有期；持有期限"
+              },
+              {
+                "word": "compound interest",
+                "phonetic": "/ˈkɑːmpaʊnd ˈɪntrəst/",
+                "part": "n.",
+                "translation": "复利"
+              },
+              {
+                "word": "index fund",
+                "phonetic": "/ˈɪndeks fʌnd/",
+                "part": "n.",
+                "translation": "指数基金"
+              },
+              {
+                "word": "valuation",
+                "phonetic": "/ˌvæljuˈeɪʃn/",
+                "part": "n.",
+                "translation": "估值；定价"
+              },
+              {
+                "word": "euphoria",
+                "phonetic": "/juːˈfɔːriə/",
+                "part": "n.",
+                "translation": "欣快；狂热乐观"
+              },
+              {
+                "word": "indiscriminate",
+                "phonetic": "/ˌɪndɪˈskrɪmənət/",
+                "part": "adj.",
+                "translation": "不加区分的；盲目的"
+              },
+              {
+                "word": "fundamentals",
+                "phonetic": "/ˌfʌndəˈmentlz/",
+                "part": "n.",
+                "translation": "基本面；根本因素"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Risk comes from not knowing what you are doing.",
+                "analysis": [
+                  "主干是 Risk comes from，指出风险的来源。",
+                  "动名词短语 not knowing what you are doing 作介词宾语。",
+                  "what you are doing 是宾语从句，强调对投资对象缺乏理解。",
+                  "该句适合概括能力、知识和风险的因果关系。",
+                  "可改写为 Understanding the asset is a prerequisite for reducing risk。"
+                ],
+                "translation": "风险来自于不了解你正在做的事情。"
+              },
+              {
+                "original": "His favourite holding period is forever.",
+                "analysis": [
+                  "主干是 His favourite holding period is forever，结构简洁。",
+                  "holding period 是金融术语，表示持有资产的时间。",
+                  "forever 是补足语，把长期持有强调到极端。",
+                  "quotation 语气带有反常规投资的修辞效果。",
+                  "该句可用于说明长期主义对交易频率的否定。"
+                ],
+                "translation": "他最喜欢的持有期限是永远。"
+              },
+              {
+                "original": "Time is one of an investor’s greatest assets.",
+                "analysis": [
+                  "主干是 Time is one of an investor’s greatest assets。",
+                  "one of 结构用于列举多种资产中的一种。",
+                  "greatest assets 指长期复利与耐心共同依赖的资源。",
+                  "该句把时间从客观变量转化为投资优势。",
+                  "可用于反驳追求短期最大收益的观点。"
+                ],
+                "translation": "时间是投资者最大的资产之一。"
+              }
+            ]
+          },
+          {
+            "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+            "source": "The Guardian",
+            "published": "2026-12-04",
+            "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+            "readingTime": 8,
+            "topic": "environment and public policy",
+            "summary": "文章围绕肯尼亚 Ol Pejeta 野生动物保护区负责人 Justin Heath 被捕及保护区 17头黑犀死亡展开：调查人员声称在搜查中发现未登记枪支、弹药、象牙和狮皮，保护区董事会因此暂停其职务并配合审计。文章进而说明犀牛死亡发生在栖息地和食物压力加剧的背景下，肯尼亚野生动物部门提出恢复力、食物、繁殖和监测问责等系统性审查。报道同时呈现公共辩论：批评者担心私营保护模式延续殖民时期土地不平等并集中自然资源控制权，支持者则主张不应由个人刑事调查推翻数十年的保护成果。结论没有预判被告罪责，而是强调应以证据、透明管理和机构韧性分别判断个人与保护机构。",
+            "reason": [
+              "主题涉及野生保护、私营管理、土地不平等和公共问责，贴近考研英语社会与环境议题。",
+              "文章采用事件事实、生态背景、调查措施、争议观点和审慎结论的多层结构。",
+              "可能考查 carrying capacity、accountability、private conservation、institution 和 evidence 的语境关系。",
+              "词汇覆盖 conservancy、habitat、trophy、territorial conflict 和 carrying capacity 等环境及公共管理词。",
+              "写作可借鉴区分个人行为与制度功能，避免以少数争议推翻整体评价。"
+            ],
+            "vocabulary": [
+              {
+                "word": "conservancy",
+                "phonetic": "/kənˈsɜːvənsɪ/",
+                "part": "n.",
+                "translation": "自然保护区；保护组织"
+              },
+              {
+                "word": "habitat",
+                "phonetic": "/ˈhæbɪtæt/",
+                "part": "n.",
+                "translation": "栖息地；生境"
+              },
+              {
+                "word": "trophy",
+                "phonetic": "/ˈtroʊfi/",
+                "part": "n.",
+                "translation": "猎获纪念品；战利品"
+              },
+              {
+                "word": "endangered species",
+                "phonetic": "/ɪnˈdeɪndʒəd ˈspiːʃiːz/",
+                "part": "n.",
+                "translation": "濒危物种"
+              },
+              {
+                "word": "territorial conflict",
+                "phonetic": "/ˌterɪˈtɔːriəl ˈkɑːnflɪkt/",
+                "part": "n.",
+                "translation": "领地冲突"
+              },
+              {
+                "word": "carrying capacity",
+                "phonetic": "/ˈkærɪɪŋ kəˈpæsəti/",
+                "part": "n.",
+                "translation": "承载能力；环境容量"
+              },
+              {
+                "word": "accountability",
+                "phonetic": "/əˌkaʊntəˈbɪləti/",
+                "part": "n.",
+                "translation": "问责制；责任性"
+              },
+              {
+                "word": "institution",
+                "phonetic": "/ˌɪnstɪˈtuːʃn/",
+                "part": "n.",
+                "translation": "机构；制度"
+              },
+              {
+                "word": "colonial",
+                "phonetic": "/kəˈloʊniəl/",
+                "part": "adj.",
+                "translation": "殖民的；殖民时代的"
+              },
+              {
+                "word": "concentration",
+                "phonetic": "/ˌkɑːnsənˈtreɪʃn/",
+                "part": "n.",
+                "translation": "集中；集聚"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "When too many rhinos share limited land, competition for food and water intensifies.",
+                "analysis": [
+                  "主句是 competition intensifies，说明资源压力的直接结果。",
+                  "When 引导时间条件从句，设定动物数量超过环境承受条件。",
+                  "too many 与 limited land 构成数量和资源之间的张力。",
+                  "share limited land 是条件，说明多个个体共享有限生态位。",
+                  "该句适合解释环境承载力与种群冲突的因果关系。"
+                ],
+                "translation": "当过多犀牛共享有限土地时，对食物和水的竞争会加剧。"
+              },
+              {
+                "original": "Ol Pejeta is not Justin Heath, and Justin Heath is not Ol Pejeta.",
+                "analysis": [
+                  "这是两个并列否定关系的同义句式。",
+                  "Ol Pejeta 代表机构，Justin Heath 代表个人。",
+                  "重复结构强调个人行为不能等同机构整体。",
+                  "该句在法律尚未定案时保持程序中立。",
+                  "可用于区分个体责任和组织成果。"
+                ],
+                "translation": "Ol Pejeta 不等于 Justin Heath，Justin Heath 也不等于 Ol Pejeta。"
+              },
+              {
+                "original": "If Mr Heath has broken the law, let the evidence show it.",
+                "analysis": [
+                  "If 引导对事实的条件假设。",
+                  "主句 let the evidence show it 强调证据优先于舆论。",
+                  "Mr Heath 指代个人，被动和法律问题保持中立。",
+                  "该句体现程序正义和个人问责逻辑。",
+                  "适合写作中提出证据、调查和审判的必要性。"
+                ],
+                "translation": "如果 Heath先生确实违法，就让证据来证明。"
+              }
+            ]
+          },
+          {
+            "title": "How confidence hurts you (in sports betting)",
+            "source": "NPR",
+            "published": "2026-12-04",
+            "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+            "readingTime": 7,
+            "topic": "economics and behavior",
+            "summary": "NPR Planet Money 讨论体育投注者为何容易高估自身收益，并把“自信”与复杂投注结构、平台设计联系起来。报道先说明许多投注者认为自己至少没有亏损，但实际只有少数人获得正收益；随后引用研究者 Matthew Brown 的解释，指出传统技能与电子平台造成的复杂 parlay 难以直接比较。文章认为 sports betting 并非完全等同老虎机或彩票，因为有些统计分析确实可能形成优势，但平台通过赔率、组合和产品界面让消费者低估失败概率、难以准确计算预期收益。结尾提醒用户体育博彩公司面对的是拥有数据和统计专业知识的机构，而不是古典意义上的街头庄家。主旨不是否认任何技巧，而是强调过度自信、复杂规则和平台激励如何共同放大认知偏差。",
+            "reason": [
+              "主题涉及行为经济学、消费者决策和数字平台，贴近考研英语经济与社会议题。",
+              "文章以常见误区、研究证据、研究者解释和读者启示递进，适合细节题和观点态度题。",
+              "可能考查 confidence、parlay、expected return、over-optimistic 和 market design 的语境含义。",
+              "词汇覆盖 consumer、probability、algorithm、disadvantage 和 expectation 等抽象经济词。",
+              "写作可借鉴先否定直觉，再用数据、专家观点和结构因素证明认知偏差。"
+            ],
+            "vocabulary": [
+              {
+                "word": "parlay",
+                "phonetic": "/ˈpɑːrleɪ/",
+                "part": "n./v.",
+                "translation": "连串投注；把收益继续下注"
+              },
+              {
+                "word": "over-optimistic",
+                "phonetic": "/ˌoʊvərˌɑːptɪˈmɪstɪk/",
+                "part": "adj.",
+                "translation": "过度乐观的"
+              },
+              {
+                "word": "consumer",
+                "phonetic": "/kənˈsuːmər/",
+                "part": "n.",
+                "translation": "消费者"
+              },
+              {
+                "word": "probability",
+                "phonetic": "/ˌprɑːbəˈbɪləti/",
+                "part": "n.",
+                "translation": "概率"
+              },
+              {
+                "word": "expected return",
+                "phonetic": "/ɪkˈspektɪd rɪˈtɜːrn/",
+                "part": "n.",
+                "translation": "预期收益"
+              },
+              {
+                "word": "market design",
+                "phonetic": "/ˈmɑːrkɪt dɪˈzaɪn/",
+                "part": "n.",
+                "translation": "市场设计"
+              },
+              {
+                "word": "algorithm",
+                "phonetic": "/ˈælɡərɪðəm/",
+                "part": "n.",
+                "translation": "算法"
+              },
+              {
+                "word": "sharp bettor",
+                "phonetic": "/ʃɑːrp ˈbetər/",
+                "part": "n.",
+                "translation": "精通分析的专业投注者"
+              },
+              {
+                "word": "cognitive bias",
+                "phonetic": "/ˈkɑːɡnətɪv ˈbaɪəs/",
+                "part": "n.",
+                "translation": "认知偏差"
+              },
+              {
+                "word": "incentive",
+                "phonetic": "/ɪnˈsentɪv/",
+                "part": "n.",
+                "translation": "激励；动因"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "On average, sports bettors assume they are breaking even. They are not.",
+                "analysis": [
+                  "第一句以 On average 提出多数人的平均预期。",
+                  "they are breaking even 表示盈利和亏损基本相抵。",
+                  "第二句以短促反转否定前一判断。",
+                  "并列分句制造事实与错觉之间的对比。",
+                  "该句适合开头概括研究发现与公众认知差距。"
+                ],
+                "translation": "总体而言，体育投注者以为自己收支平衡。但事实并非如此。"
+              },
+              {
+                "original": "More than a third of people assume they are making money by betting.",
+                "analysis": [
+                  "主干是 More than a third of people assume。",
+                  "assume 后接省略的 that，引导人们的主观判断。",
+                  "quantifier more than a third 给出具体比例。",
+                  "making money 与随后可能的实际亏损形成对比。",
+                  "该句适合写作中用数字揭示认知偏差。"
+                ],
+                "translation": "超过三分之一的人认为自己通过投注赚了钱。"
+              },
+              {
+                "original": "It is possible to be skilled at sports betting in a way that it is not possible for lottery betting.",
+                "analysis": [
+                  "主句承认体育投注中可能存在技能优势。",
+                  "way 引导比较方式，限定 skill 的存在范围。",
+                  "not possible for lottery betting 则排除纯随机彩票中的同类能力。",
+                  "该句体现既不完全否定技能，也不夸大普通用户优势。",
+                  "适合分析体育博彩和彩票的结构差异。"
+                ],
+                "translation": "体育投注可能存在技巧，这一点在彩票投注中并不存在。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-04",
       "status": "ready",
@@ -2860,477 +3357,6 @@ window.BRIEFING_DATA = {
           }
         ]
       }
-    },
-    {
-      "date": "2026-11-27",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦可实际尝试的官方 AI 功能与免费资源，并保留真实发布时间和明确限制。",
-        "updates": [
-          {
-            "event": "OpenAI 发布 Shirudo Linux 安全运行时",
-            "summary": "OpenAI 与 Cisco 于 2026-11-23 公布开源运行时 Shirudo，目标是在 Linux 系统运行补丁期间保护正在运行的系统，不要求关闭或重启整个环境。",
-            "howTo": "从 OpenAI 官方 Shirudo 页面进入项目与仓库，阅读安装、策略和示例后，在隔离测试机部署并验证补丁与运行时保护逻辑。",
-            "impact": "系统管理、网络安全和软件工程学生可用它研究运行时加固、补丁回滚与生产环境变更；不应把开源发布直接等同于企业级可用性。",
-            "free": "官方未说明生产部署是否免费、支持的 Linux 发行版、地区限制、支持期限或配额。",
-            "category": "安全 / 开源工具",
-            "source": {
-              "name": "OpenAI",
-              "published": "2026-11-23",
-              "url": "https://openai.com/index/introducing-shirudo"
-            }
-          },
-          {
-            "event": "OpenAI 展示 Astra 辅助寻找系外行星",
-            "summary": "OpenAI 于 2026-11-24 发布案例：两位业余天文学者使用 Codex 和 Astra 分析 NASA Kepler 与 TESS 公开数据，并报告筛选出候选系外行星的工作流程。",
-            "howTo": "阅读官方案例中的提示、数据处理和候选筛选步骤；可先在公开天文数据集上复现小规模筛选，不要把候选结果当作已确认行星。",
-            "impact": "天文、数据科学和计算机学生可练习公开数据清洗、异常筛选和人工复核，并讨论模型候选与专家确认之间的差距。",
-            "free": "官方未说明 Astra 或 Codex 是否免费、可用地区、调用配额或是否随时开放。",
-            "category": "科研 / 数据分析",
-            "source": {
-              "name": "OpenAI",
-              "published": "2026-11-24",
-              "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-            }
-          },
-          {
-            "event": "GitHub 调整 Copilot 代码审查账单归属",
-            "summary": "GitHub 于 2026-11-25 宣布：2026-12-30 起，若组织或企业尚未保存 Copilot 代码审查的账单选择，持有仓库的组织将成为默认付款方；已有 Member 或 Organization 设置不变。",
-            "howTo": "在企业或组织的 Copilot 策略设置中检查代码审查账单，若希望继续使用成员额度，12 月 30 日前选择 Member。",
-            "impact": "课程团队和学生社团应核对仓库所属组织、成员许可证与 AI Credits，避免合并请求审查产生意外组织支出。",
-            "free": "只涉及已启用 Copilot Business 或 Enterprise 的组织和企业；账户如未启用付费 AI Credits、受计费锁定或没有可计费客户仍使用 Member。个人配额、地区限制和免费额度官方未说明。",
-            "category": "代码协作 / 计费",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-25",
-              "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "GitHub 官方提供无需信用卡的 Copilot Free，个人用户可在受支持编辑器或 GitHub 网页使用代码补全、聊天等功能。",
-            "howTo": "登录 GitHub，打开 Copilot 计划页选择 Free，再在 VS Code、GitHub 网页或受支持编辑器启用。",
-            "impact": "适合课堂编程、调试解释和小型代理任务；仍应运行测试并审查安全、依赖与许可证。",
-            "free": "官方列明 $0、无需信用卡、每月 2,000 次代码补全；聊天和 Agent 配额、地区限制官方未说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方计划页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API 免费层",
-            "summary": "Google AI Studio 官方定价页列出部分 Gemini 模型的免费层，并明确部分高级模型不支持 Free tier。",
-            "howTo": "在 AI Studio 登录并创建 API Key，先在定价页核对所选模型的 Free Tier，再以小规模脚本监控额度。",
-            "impact": "可用于课程原型、文本处理和小型应用；上线前应核对模型配额和数据政策。",
-            "free": "具体 RPM、TPM、RPD、地区资格和重置规则因模型而异，官方未给出统一配额。",
-            "category": "免费 API / 原型开发",
-            "source": {
-              "name": "Google AI Studio 官方定价页",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/pricing"
-            }
-          },
-          {
-            "event": "Notion Education Plan",
-            "summary": "Notion 面向合格高校学生和教师提供免费的 Education Plan，可用于笔记、项目看板和资料库。",
-            "howTo": "使用学校邮箱注册，在工作区的升级页面申请 education plan；成功认证后按官方流程管理工作区。",
-            "impact": "适合论文资料库、课程笔记和小组协作；认证失败或不合格用户不能默认获得权益。",
-            "free": "官方列明面向合格教育用户并需认证；具体地区、存储和版本历史限制官方未统一说明。",
-            "category": "学生教育 / 知识管理",
-            "source": {
-              "name": "Notion 官方 Education 页面",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/product/notion-for-education"
-            }
-          },
-          {
-            "event": "Google Colab 免费 Notebook",
-            "summary": "Google Colaboratory 提供免费的浏览器 Jupyter Notebook，可连接 Google Drive 与 GitHub，并按可用性提供受限 CPU、GPU 或 TPU。",
-            "howTo": "访问 Colab，新建 Notebook，在 Runtime 菜单选择运行时并保存到 Drive 或 GitHub。",
-            "impact": "适合数据分析、机器学习作业和可复现实验；应为资源波动和运行时回收预留容错。",
-            "free": "官方明确免费；硬件配额、运行时上限、地区和可用性官方未保证或统一说明。",
-            "category": "免费云端编程",
-            "source": {
-              "name": "Google Colaboratory 官方 FAQ",
-              "published": "官方未说明",
-              "url": "https://research.google.com/colaboratory/faq.html"
-            }
-          },
-          {
-            "event": "Hugging Face Serverless Inference 文档",
-            "summary": "Hugging Face 官方提供由 Inference Providers 路由的模型推理文档，可通过官方 API 在多个第三方及自有服务上调用开源模型。",
-            "howTo": "登录 Hugging Face，在官方 Inference Providers 文档选择模型和 provider，用可用令牌进行小规模测试。",
-            "impact": "适合课程原型、模型对比和低成本实验；上线前应核对 provider 切换、数据和计费规则。",
-            "free": "官方未统一说明免费额度、地区资格、配额、是否需要信用卡或长期有效期。",
-            "category": "免费推理 / 模型实验",
-            "source": {
-              "name": "Hugging Face 官方文档",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/docs/inference-providers/index"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 官方面向合格学生提供 Developer Pack，可从合作方获得工具、云资源或教育权益，具体由合作伙伴逐项提供。",
-            "howTo": "用 GitHub 账号访问 Education 页面，按年龄、学校身份与在读证明完成认证，再逐项领取并核对合作方条件。",
-            "impact": "适合课程项目、个人作品集和云端开发；每项权益的有效期、配额和地区可能不同。",
-            "free": "官方未说明统一免费时长或配额；每项权益的价格、资格、地区和截止日以合作方页面为准。",
-            "category": "学生教育 / 开发工具",
-            "source": {
-              "name": "GitHub Education",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
-            "source": "The Guardian",
-            "published": "2026-11-26",
-            "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
-            "readingTime": 10,
-            "topic": "society",
-            "summary": "文章报道联合国秘书长参选人 Lana Nusseibeh 为摆脱在阿联酋任职期间被关联的苏丹问题而展开游说。作者首先说明她以独立候选人的身份会见英国官员、议员和学者，但过去否认阿联酋向苏丹民兵提供武器及参与战争罪的立场仍是最大政治负担。文章随后追溯苏丹内战中的外交争议、英国等国的反对，以及候选人试图把自身描述为经验丰富、能够修复 UN 关系的调停者。证据包括她过去的公开表态、外交记录、各国立场和仍在进行的选举过程，而非任何已确认的胜算。结论是：候选人的个人形象改变了，但她能否与前任角色和前任立场切割，取决于选举国是否接受其解释。",
-            "reason": [
-              "主题涉及外交、战争责任和国际组织领导权，符合考研英语常见的国际政治与社会议题。",
-              "文章采用人物现状、争议背景、各方反应和选举前景的层次结构，可考主旨、态度和例证关系。",
-              "重点词汇包括 candidate、denial、allegation、charm offensive 和 resistance，适合理解外交语境中的弱化与推责。",
-              "句子常以转折、让步和过去事实与现在身份并置，可训练主从结构和逻辑关系分析。",
-              "写作可借鉴先陈述人物当下行动，再用证据追溯争议，最后用未决结果避免过度定论。"
-            ],
-            "vocabulary": [
-              {
-                "word": "charm offensive",
-                "phonetic": "/tʃɑːrm əˈfensɪv/",
-                "part": "n.",
-                "translation": "亲善攻势；魅力攻势"
-              },
-              {
-                "word": "shake off",
-                "phonetic": "/ʃeɪk ɒf/",
-                "part": "phr. v.",
-                "translation": "摆脱；甩掉"
-              },
-              {
-                "word": "denied",
-                "phonetic": "/dɪˈnaɪd/",
-                "part": "v.",
-                "translation": "否认"
-              },
-              {
-                "word": "alleged",
-                "phonetic": "/əˈledʒd/",
-                "part": "adj.",
-                "translation": "据称的；被指控的"
-              },
-              {
-                "word": "high-risk",
-                "phonetic": "/haɪ rɪsk/",
-                "part": "adj.",
-                "translation": "高风险的"
-              },
-              {
-                "word": "militia",
-                "phonetic": "/məˈlɪʃə/",
-                "part": "n.",
-                "translation": "民兵组织"
-              },
-              {
-                "word": "diplomatic",
-                "phonetic": "/ˌdɪpləˈmætɪk/",
-                "part": "adj.",
-                "translation": "外交的；圆通的"
-              },
-              {
-                "word": "resistance",
-                "phonetic": "/rɪˈzɪstəns/",
-                "part": "n.",
-                "translation": "反对；抵制"
-              },
-              {
-                "word": "credential",
-                "phonetic": "/krəˈdenʃəl/",
-                "part": "n.",
-                "translation": "资历；资格"
-              },
-              {
-                "word": "contender",
-                "phonetic": "/kənˈtendər/",
-                "part": "n.",
-                "translation": "竞争者；参选者"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "I’m no longer a UAE official; I’m Lana Nusseibeh, former special envoy and candidate for secretary general.",
-                "analysis": [
-                  "句子主干是 I'm no longer a UAE official, 对身份进行明确切割。",
-                  "分号连接两个完整分句，后句说明新的身份。",
-                  "former special envoy 是补充限定，强调候选人过去的外交资历。",
-                  "candidate for secretary general 指明当前角色和目标职位。",
-                  "这一句适合分析候选人如何用身份重塑消除旧角色标签。"
-                ],
-                "translation": "我不再是阿联酋的官员；我是 Lana Nusseibeh，曾任特使，也是秘书长候选人。"
-              },
-              {
-                "original": "Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general.",
-                "analysis": [
-                  "主干是 Nusseibeh is in Britain, 说明人物所处位置。",
-                  "attempting to present herself as... 是现在分词短语补充当下目的。",
-                  "potential future UN secretary general 是名词短语，表达尚未实现的身份。",
-                  "时间状语 this week 与正在进行的游说行动形成直接呼应。",
-                  "该句可用于将人物行动和目标身份并置。"
-                ],
-                "translation": "Nusseibeh 本周在英国，试图把自己塑造为未来可能的联合国秘书长。"
-              },
-              {
-                "original": "It is a high-risk strategy that involves meeting ministers, MPs, academics and holding a public event.",
-                "analysis": [
-                  "主干采用 It is a high-risk strategy，以形式主语引出评价。",
-                  "that 引导定语从句，说明该策略包含哪些具体行动。",
-                  "meeting... 与 holding... 是并列动名词短语，构成行动清单。",
-                  "minister、MP 和 academic 三类对象体现面向不同政治圈层的游说。",
-                  "该句适合总结行动策略及其风险。"
-                ],
-                "translation": "这是一项高风险策略，包括会见部长、议员、学者并举办公开活动。"
-              }
-            ]
-          },
-          {
-            "title": "UK to pay ‘participation’ fee to deliver EU deals",
-            "source": "BBC News",
-            "published": "2026-11-26",
-            "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego",
-            "readingTime": 9,
-            "topic": "economics",
-            "summary": "BBC 报道英国政府将为获得参与若干欧盟计划的资格支付所谓 participation fee，具体金额依据新公布的法律文件和各项协议而定。文章先说明该费用并非直接购买欧盟商品，而是用于支持相关机构运行或程序参与，随后区分科学、学生、食品或其他合作领域可能面临的成本结构。报道也说明反对者担心费用削弱脱欧承诺，而支持者认为可换取长期市场、科研或人才合作机会。整体结构通过政策目标、预算细节、政治争议和后续落实并置，强调这是一项需由具体协议与收益共同判断的务实安排。",
-            "reason": [
-              "主题涉及脱欧后英国—欧盟关系、公共财政和跨国合作，贴近考研英语经济与政治议题。",
-              "文章以费用事实为起点，再平衡支持者、反对者和实施细节，适合态度题与结构题。",
-              "vocabulary 包括 participation、contribution、sovereignty、programme access 和 implementation。",
-              "复合句常用 due to、while 和 whether 引出条件与让步，可训练逻辑关系判断。",
-              "写作可借鉴先界定一个容易误解的政策，再区分直接成本与潜在收益。"
-            ],
-            "vocabulary": [
-              {
-                "word": "participation fee",
-                "phonetic": "/pɑːˌtɪsɪˈpeɪʃn fiː/",
-                "part": "n.",
-                "translation": "参与费"
-              },
-              {
-                "word": "contribution",
-                "phonetic": "/ˌkɑntrɪˈbjuːʃn/",
-                "part": "n.",
-                "translation": "资金分摊；贡献"
-              },
-              {
-                "word": "deliver",
-                "phonetic": "/dɪˈlɪvər/",
-                "part": "v.",
-                "translation": "实现；交付"
-              },
-              {
-                "word": "sovereignty",
-                "phonetic": "/ˈsɑːvrənti/",
-                "part": "n.",
-                "translation": "主权"
-              },
-              {
-                "word": "access",
-                "phonetic": "/ˈækses/",
-                "part": "n./v.",
-                "translation": "进入权；使用权"
-              },
-              {
-                "word": "scheme",
-                "phonetic": "/skiːm/",
-                "part": "n.",
-                "translation": "计划；方案"
-              },
-              {
-                "word": "obligation",
-                "phonetic": "/ˌɑːblɪˈgeɪʃn/",
-                "part": "n.",
-                "translation": "义务；责任"
-              },
-              {
-                "word": "implement",
-                "phonetic": "/ˈɪmplɪment/",
-                "part": "v.",
-                "translation": "实施；执行"
-              },
-              {
-                "word": "scrutiny",
-                "phonetic": "/ˈskruːtəni/",
-                "part": "n.",
-                "translation": "审查；细察"
-              },
-              {
-                "word": "trade-off",
-                "phonetic": "/ˈtreɪd ɒf/",
-                "part": "n.",
-                "translation": "权衡；取舍"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The details of the contribution towards EU running costs have been revealed in new legal documents.",
-                "analysis": [
-                  "主干是 The details have been revealed，采用被动语态突出信息披露。",
-                  "of the contribution towards EU running costs 是名词短语，限定细节的内容。",
-                  "towards EU running costs 说明费用用途是机构运行成本。",
-                  "in new legal documents 是地点状语，说明文件来源。",
-                  "该句适合改写政策支出的公开披露方式。"
-                ],
-                "translation": "欧盟运行成本分摊费用的细节已经在新的法律文件中披露。"
-              },
-              {
-                "original": "Payment would give the UK access to specific EU programmes rather than a general role in EU institutions.",
-                "analysis": [
-                  "主干是 Payment would give the UK access。",
-                  "give someone access to 是核心搭配，表示获得具体参与权。",
-                  "specific EU programmes 是限制范围的宾语。",
-                  "rather than 引出对比，排除更广泛的制度参与。",
-                  "该句适合分析政策权衡与范围限制。"
-                ],
-                "translation": "支付费用将让英国获得参与特定欧盟项目的资格，而不是在欧盟机构中获得普遍角色。"
-              },
-              {
-                "original": "Critics argue that the fee weakens post-Brexit autonomy, while supporters emphasize practical benefits.",
-                "analysis": [
-                  "主句由 Critics argue 引导，宾语是 that 从句。",
-                  "while 引导让步或对比从句，呈现支持者与批评者的立场。",
-                  "post-Brexit autonomy 是批评方使用的政治抽象概念。",
-                  "supporters emphasize practical benefits 则强调可量化收益。",
-                  "该句适合写作中平衡两面观点。"
-                ],
-                "translation": "批评者认为该费用削弱了脱欧后的自主权，而支持者则强调实际收益。"
-              }
-            ]
-          },
-          {
-            "title": "‘Medicare for all’ is back on the drawing board. Does it stand a better chance this time?",
-            "source": "NPR",
-            "published": "2026-11-23",
-            "url": "https://www.npr.org/2026/11/23/nx-s1-6047706/health-medicare-for-all-chances",
-            "readingTime": 10,
-            "topic": "health",
-            "summary": "NPR 讨论美国新当选参议员重新推动 Medicare for All 的政治可能性。文章首先说明这项全民保险议程在竞选中再次出现，并以候选人支持、成本辩论和既有保险利益为切入点。作者比较以往提案为何难以通过：不仅涉及预算规模，也牵动雇主保险、私人市场、州政府和医疗从业者的利益。报道引用政策框架和支持者、反对者的立场，说明选举胜利未必等同于立法多数，也未解决税收、补偿和过渡安排。结论保持审慎：提案获得更多关注，但能否成为现实取决于国会结构、州际差异和是否形成可接受的折中方案。",
-            "reason": [
-              "主题是医保制度、公共财政与政治可行性，贴近考研英语健康与社会政策议题。",
-              "文章采用回顾、人物立场、政策成本、机构阻力和前景判断的递进结构。",
-              "可考查 universal coverage、drawing board、single-payer、premium 和 implementation 等核心词。",
-              "疑问句标题和让步、因果句式可训练态度判断与段落主旨概括。",
-              "写作可借鉴先重述争议，再分析支持、阻力和必要条件，避免把价值判断等同政策可行性。"
-            ],
-            "vocabulary": [
-              {
-                "word": "drawing board",
-                "phonetic": "/ˈdrɔːɪŋ bɔːrd/",
-                "part": "n.",
-                "translation": "设计阶段；重新审议阶段"
-              },
-              {
-                "word": "universal coverage",
-                "phonetic": "/ˌjuːnɪˈvɜːsəl ˈkʌvərɪdʒ/",
-                "part": "n.",
-                "translation": "全民覆盖"
-              },
-              {
-                "word": "single-payer",
-                "phonetic": "/ˈsɪŋɡl peɪər/",
-                "part": "adj./n.",
-                "translation": "单一付款人制度"
-              },
-              {
-                "word": "premium",
-                "phonetic": "/ˈpriːmiəm/",
-                "part": "n.",
-                "translation": "保险费；溢价"
-              },
-              {
-                "word": "cost-sharing",
-                "phonetic": "/kɑːst ˈʃerɪŋ/",
-                "part": "n.",
-                "translation": "费用分担"
-              },
-              {
-                "word": "reimbursement",
-                "phonetic": "/ˌriːɪmˈbɜːrsmənt/",
-                "part": "n.",
-                "translation": "报销；补偿"
-              },
-              {
-                "word": "implementation",
-                "phonetic": "/ˌɪmplɪmenˈteɪʃn/",
-                "part": "n.",
-                "translation": "实施；落实"
-              },
-              {
-                "word": "traction",
-                "phonetic": "/ˈtrækʃn/",
-                "part": "n.",
-                "translation": "政治支持度；影响力"
-              },
-              {
-                "word": "constituency",
-                "phonetic": "/kənˈstɪtjuənsi/",
-                "part": "n.",
-                "translation": "选区；支持群体"
-              },
-              {
-                "word": "compromise",
-                "phonetic": "/ˈkɑːmprəmaɪz/",
-                "part": "n./v.",
-                "translation": "妥协；折中方案"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Several newly elected Democratic U.S. senators campaigned on Medicare for All.",
-                "analysis": [
-                  "主干是 several senators campaigned on Medicare for All。",
-                  "newly elected 是过去分词短语修饰 senators。",
-                  "Democratic U.S. 是限定名词，说明支持群体背景。",
-                  "campaigned on 表示竞选纲领中以该议题为核心。",
-                  "该句可作为政策话题回归的起点。"
-                ],
-                "translation": "几位新当选的美国民主党参议员曾以全民医保为竞选纲领。"
-              },
-              {
-                "original": "Could this be the time it actually gets traction?",
-                "analysis": [
-                  "句子采用倒装疑问句，主语是 this。",
-                  "it 指代 Medicare for All 这一议案。",
-                  "actually 表示强调现实可能性，而不是保证已经实现。",
-                  "gets traction 是隐喻，表示获得政治支持或推进动力。",
-                  "标题式疑问句适合分析作者的审慎态度。"
-                ],
-                "translation": "这次它会不会真的获得推动力？"
-              },
-              {
-                "original": "It stands to change how patients, employers and providers share the cost of care.",
-                "analysis": [
-                  "主干是 It stands to change。",
-                  "stands to 表示可能或预计产生结果。",
-                  "patients、employers 和 providers 是三类受影响主体。",
-                  "share the cost of care 是政策核心中的成本分配短语。",
-                  "该句适合概括制度改革对各方利益的影响。"
-                ],
-                "translation": "该制度可能改变患者、雇主和医疗提供者分担医疗费用的方式。"
-              }
-            ]
-          }
-        ]
-      }
     }
   ]
-};
+}
