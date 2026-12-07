@@ -1,6 +1,477 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-06T11:45:44+08:00",
+  "updatedAt": "2026-12-07T12:10:00+08:00",
   "issues": [
+    {
+      "date": "2026-12-07",
+      "status": "ready",
+      "ai": {
+        "intro": "今日筛选过去七天内可直接尝试或必须留意的 AI 与开发变动，并复核仍可使用的官方免费资源；未写明的配额、地区和期限统一标为官方未说明。",
+        "updates": [
+          {
+            "event": "OpenAI 与 Anthropic 报告密码学弱点并推动迁移后量子密码",
+            "summary": "OpenAI 与 Anthropic 于 12 月 5 日联合说明：在测试未发布模型时，两家实验室发现部分在线密码学保护中的底层数学弱点，但称这些发现不影响 NIST 后量子标准且不构成即时公共威胁；两家公司正加快迁移关键系统，并限制模型获取新攻击能力。",
+            "howTo": "安全和开发团队应以各机构发布的迁移清单为准，盘点 TLS、证书、密钥和长期签名数据，并优先迁移关键系统；个人无需下载任何补丁或工具，官方并未发布可公开复现的漏洞利用方法。",
+            "impact": "学生可据此理解 AI 研究、密码安全和标准迁移之间的关系；在网络安全、密码学或政策作业中，应区分“未发布模型测试发现弱点”“现有标准受影响”和“即时威胁”这三个不同层次。",
+            "free": "官方未说明普通用户是否需要额外付费或采取新措施；迁移工具、配额、地区资格及具体截止日官方未统一说明。",
+            "category": "AI 安全 / 密码迁移",
+            "source": {
+              "name": "OpenAI 官方博客",
+              "published": "2026-12-05",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+            }
+          },
+          {
+            "event": "GitHub Apps 与 OAuth 新应用将强制使用短期用户令牌",
+            "summary": "GitHub 于 12 月 4 日宣布，从 2027 年 1 月 5 日起，新注册的 GitHub App 和 OAuth App 将不再允许关闭用户令牌过期；新用户令牌有效期为八小时，应用需通过刷新令牌续期。此前已发放的令牌不受影响。",
+            "howTo": "新建或维护应用时，在 GitHub 文档中实现 Refreshing user access tokens 流程；先用官方授权与刷新令牌文档测试自动续期，再在 2027 年 1 月 5日前完成新应用注册和 SDK 调整。",
+            "impact": "课程项目、开源工具和校园协作应用若依赖长期有效的用户令牌，应在本地测试过期、刷新失败和撤权场景，避免用户登录后突然失效。",
+            "free": "这是平台安全变更而非付费功能；适用区域、GitHub 账户类型和具体配额官方未在该公告中说明。",
+            "category": "开发平台 / 身份安全",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-12-04",
+              "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+            }
+          },
+          {
+            "event": "Google 汇总 Gemini 4 Neon、Carbon 与 Hydrogen 可用入口",
+            "summary": "Google 于 12 月 3 日汇总 11 月更新：Gemini 4 Neon 面向编码和深度研究，Carbon 面向复杂长周期项目，Hydrogen 面向快速编码和代理工作流；Omni 1.2 Flash 还新增更长视频生成与会话式编辑。",
+            "howTo": "在 Google AI Studio 选择对应 Gemini 4 模型创建原型；在 Gemini app 使用可用模型或 Workspace；Google Vids 中可尝试 Omni 1.2 Flash，具体入口需以账户页面显示为准。",
+            "impact": "学生可按任务选择速度型、推理型或长周期代理模型，并比较长上下文、代码调试和多轮编辑的实际表现；应同时核对模型资费、内容政策和生成内容来源。",
+            "free": "官方说明 Neon 等可通过部分订阅者入口使用、Omni 1.2 Flash 在 Google Vids 另有免费月度额度；其他模型的免费配额、地区和具体重置规则官方未统一说明。",
+            "category": "模型更新 / 多模态",
+            "source": {
+              "name": "Google 官方博客",
+              "published": "2026-12-03",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub 官方定价页列出无需信用卡的 Copilot Free：每月包含 2,000 次补全，并可使用指定模型和有限聊天、代理功能。",
+            "howTo": "登录 GitHub 后打开 github.com/features/copilot/plans，选择 Free，再在 VS Code、Visual Studio、JetBrains 或 Xcode 安装相应 Copilot 扩展。",
+            "impact": "适合课程编程、调试和小型代理实验；合并代码前应人工检查依赖、许可证、机密和生成结果。",
+            "free": "价格为 $0；官方未要求信用卡并列出每月 2,000 次补全；地区、聊天和代理配额、重置细节官方未说明。",
+            "category": "免费编程助手",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Google Vids 免费生成 Omni 1.2 Flash 视频",
+            "summary": "Google Vids 提供 Omni 1.2 Flash：持 Google 账户或 Google Workspace 订阅即可每月免费生成最多三段 15 秒视频。",
+            "howTo": "访问 vids.new，登录 Google 账户，在素材或文本提示基础上生成 15 秒视频；超出每月三段或需要更高级用量时以页面提示为准。",
+            "impact": "适合课程演示、产品概念短片、静态海报动效和多模态作业；应核对人物、音乐和素材的二次使用权限。",
+            "free": "每月最多三段、每段 15 秒，面向 Google 账户或 Workspace 订阅者；地区例外、计量重置和到期日官方未说明。",
+            "category": "免费视频生成",
+            "source": {
+              "name": "Google 官方博客",
+              "published": "2026-11-05",
+              "url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/"
+            }
+          },
+          {
+            "event": "Google AI Studio Gemini API 免费层",
+            "summary": "Gemini Developer API 提供免费层，对部分支持模型提供免费输入与输出 Token，并可在 Google AI Studio 创建原型和 API Key。",
+            "howTo": "登录 Google AI Studio，打开 API Keys 创建密钥，在提示词界面选择免费层支持的 Gemini 模型并调用官方 SDK 或 HTTP 接口。",
+            "impact": "适合提示工程、文本或多模态课程原型、代码脚本和模型对比；上线前需核对所选模型的速率、配额与数据条款。",
+            "free": "官方称免费层提供有限模型与免费输入输出 Token；RPM、TPM、每日配额、地区和重置规则官方未统一说明。",
+            "category": "免费 API / 原型开发",
+            "source": {
+              "name": "Google AI Studio 官方定价",
+              "published": "官方未说明",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          },
+          {
+            "event": "Microsoft Copilot 网页与应用入口",
+            "summary": "Microsoft Copilot 官方提供网页、桌面和移动入口，可进行聊天、搜索、内容创建和 Microsoft 365 工作流。",
+            "howTo": "访问 copilot.com，登录 Microsoft 账户后使用 Chat、Search 和 Create；桌面或移动端可从官方页面下载对应应用。",
+            "impact": "适合文献检索起步、文本改写、会议整理和学习资料草稿；涉及作业结论时应保留来源并核对事实。",
+            "free": "官方提供可登录使用的入口；精确免费配额、地区、模型、账户资格和到期日官方未统一说明。",
+            "category": "免费网页 / 长期应用",
+            "source": {
+              "name": "Microsoft Copilot 官方页面",
+              "published": "官方未说明",
+              "url": "https://copilot.com/"
+            }
+          },
+          {
+            "event": "Hugging Face Inference Playground 与 Inference Providers",
+            "summary": "Hugging Face 提供统一的推理入口和 Playground，可调用开放文本、图像、视频、音频与嵌入模型，并通过一个 Token 路由到多家提供商。",
+            "howTo": "打开 huggingface.co/playground 在线测试模型；需要 API 时创建 Hugging Face Token，通过官方 SDK 或 OpenAI-compatible HTTP 接口调用。",
+            "impact": "适合比较开放模型、制作课程演示和多模态实验；可先在 Playground 验证，再评估托管推理或本地部署成本。",
+            "free": "官方提供 Playground 和服务入口；免费配额、地区、重置规则及各提供商费用官方未统一说明，服务按提供商计费。",
+            "category": "免费模型推理入口",
+            "source": {
+              "name": "Hugging Face 官方文档",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/docs/inference-providers/index"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放权重",
+            "summary": "DeepSeek 官方在 Hugging Face 发布 R1 与蒸馏模型权重，模型卡标注 MIT License，可下载用于研究、微调和本地推理。",
+            "howTo": "打开 DeepSeek-R1 模型卡核对 LICENSE 与资源要求，使用 Transformers、Ollama 或兼容框架加载合适尺寸的权重。",
+            "impact": "适合数学推理、代码和自建代理实验；可比较显存、速度和推理质量，并将敏感材料保留在本地。",
+            "free": "权重与模型卡公开，License 为 MIT；下载配额、托管推理费用、地区和硬件成本官方未统一说明。",
+            "category": "开放权重 / 本地部署",
+            "source": {
+              "name": "Hugging Face - deepseek-ai",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "It's called '23/5' — and it marks a big change for stocks in the US",
+            "source": "NPR",
+            "published": "2026-12-06",
+            "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+            "readingTime": 9,
+            "topic": "economics and business",
+            "summary": "文章介绍美国证券交易“23/5”的制度变化：投资者可从周日晚间到周五晚间连续交易23小时，只保留一小时休市。作者先对比传统交易时段与加密和预测市场的全天候竞争，再说明交易所为吸引亚洲和其他地区投资者而延长窗口。文章同时呈现反方证据：超过四分之三受访交易员反对夜间交易，机构投资者担心运营成本和凌晨突发风险，许多人仍预计交易量集中在常规时段。结论并非简单接受或否定改革，而是强调制度变革可能改变参与者和信息披露风险，即便普通401(k)或共同基金持有人的直接影响有限。",
+            "reason": [
+              "主题涉及金融市场、数字化竞争和全球时区差异，贴近考研英语经济与商业议题。",
+              "文章采用制度变化—动机—交易模式—反对意见—普通人的影响的递进结构，适合主旨、例证和态度题。",
+              "可能考查 23/5、sea change、after-hours、institutional investors 和 liquidity 等词的语境含义。",
+              "短句、转折和引述交替出现，适合训练同义替换、代词指代及观点与证据区分。",
+              "写作可借鉴先以新制度建立问题，再用调查和专家引述平衡利弊，避免把可能性写成确定结论。"
+            ],
+            "vocabulary": [
+              {
+                "word": "extended hours",
+                "phonetic": "/ɪkˈstendɪd ˈaʊərz/",
+                "part": "n.",
+                "translation": "延长交易时段"
+              },
+              {
+                "word": "sea change",
+                "phonetic": "/ˈsiː tʃeɪndʒ/",
+                "part": "n.",
+                "translation": "巨大变化；根本性改变"
+              },
+              {
+                "word": "off-hours",
+                "phonetic": "/ˈɔːf aʊərz/",
+                "part": "n.",
+                "translation": "交易所正常时段之外的时段"
+              },
+              {
+                "word": "institutional investor",
+                "phonetic": "/ˌɪnstɪˈtjuːʃənl ɪnˈvestər/",
+                "part": "n.",
+                "translation": "机构投资者"
+              },
+              {
+                "word": "liquidity",
+                "phonetic": "/lɪˈkwɪdəti/",
+                "part": "n.",
+                "translation": "流动性"
+              },
+              {
+                "word": "brokerage",
+                "phonetic": "/ˈbrəʊkərɪdʒ/",
+                "part": "n.",
+                "translation": "经纪业务；经纪公司"
+              },
+              {
+                "word": "overseas",
+                "phonetic": "/ˌoʊvəˈsiːz/",
+                "part": "adj./adv.",
+                "translation": "海外的；在海外"
+              },
+              {
+                "word": "portfolio",
+                "phonetic": "/pɔːrtˈfoʊlioʊ/",
+                "part": "n.",
+                "translation": "投资组合"
+              },
+              {
+                "word": "mutual fund",
+                "phonetic": "/ˈmjuːtʃuəl fʌnd/",
+                "part": "n.",
+                "translation": "共同基金"
+              },
+              {
+                "word": "implication",
+                "phonetic": "/ˌɪmplɪˈkeɪʃn/",
+                "part": "n.",
+                "translation": "影响；含义"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "It is a marked contrast with the current set-up with regular stock trading taking place from 9:30 a.m. to 4 p.m. ET.",
+                "analysis": [
+                  "主干是 It is a marked contrast，核心是新制度与现行安排形成鲜明对比。",
+                  "with引出的介词结构补充对比对象和具体交易时段。",
+                  "current set-up是名词短语，指已经存在的交易安排。",
+                  "from...to...限定常规交易时间范围。",
+                  "句中 marked 具有强调作用，提示制度变化是结构性而非边际调整。"
+                ],
+                "translation": "这与目前股票交易安排形成鲜明对比：常规交易时间为美国东部时间上午9点30分至下午4点。"
+              },
+              {
+                "original": "Traders do not want to have things going off in the middle of the night and having a portfolio manager calling at 2 a.m.",
+                "analysis": [
+                  "主干是 Traders do not want to have things，表达交易员的直接反对。",
+                  "to have...和having...构成并列不定式与动名词结构，描述夜间突发风险。",
+                  "going off在文中指投资组合突然出现剧烈变动。",
+                  "in the middle of the night通过时间状语强化时区和工作负担问题。",
+                  "引号中的具体场景把抽象风险转为可感知的人际压力。"
+                ],
+                "translation": "交易员不希望在半夜遇到行情剧变，并被投资组合经理在凌晨2点打电话催问。"
+              },
+              {
+                "original": "Most likely not, because many people are exposed through 401(k)s or mutual funds.",
+                "analysis": [
+                  "句首Most likely not直接回答是否影响普通人的判断。",
+                  "because引导原因从句，说明间接持股是影响有限的依据。",
+                  "many people are exposed为被动意义结构，强调持有人并非直接管理交易。",
+                  "401(k)s和mutual funds并列列举主要投资渠道。",
+                  "句子体现作者对“制度影响巨大”与“普通人直接受影响有限”的区分。"
+                ],
+                "translation": "很可能没有，因为许多人是通过401(k)或共同基金间接持有股票。"
+              }
+            ]
+          },
+          {
+            "title": "Australia lags behind Asian trading partners in electrification, report finds",
+            "source": "The Guardian",
+            "published": "2026-12-06",
+            "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+            "readingTime": 10,
+            "topic": "environment and economics",
+            "summary": "WWF-Australia 报告指出，九个主要亚洲客户国自2010年以来电气化程度上升2.5%至13.9%，澳大利亚仅增长0.7%；澳洲对煤炭、天然气和进口液体燃料的依赖可能使经济和家庭暴露于出口萎缩、油价与气候成本。文章界定电气化为用电力替代直接燃烧化石燃料，并引用能源部长和专家说明其对减排与产业转型的作用。文章也承认改革涉及基础设施、产业结构和消费者成本：澳大利亚仍有大量终端能源来自煤、气和石油，若不提前发展清洁出口产业和新产业，化石燃料需求下降可能形成滞留资产。结论是澳大利亚并非缺乏技术选择，而是缺乏足够快的政策和市场转型。",
+            "reason": [
+              "主题涉及气候政策、贸易结构和能源转型，贴近考研英语环境、经济议题。",
+              "文章采用问题发现—概念界定—数据证据—专家分析—政策后果的清晰结构。",
+              "可能考查 electrification、stranded assets、volatile、liquefied natural gas 和 fossil fuel exposure 等词的语境含义。",
+              "数字、因果和主语转换较多，适合主旨归纳、数据匹配和长句切分训练。",
+              "写作可借鉴用数据对比建立差距，再用专家和政策目标限定解决方案。"
+            ],
+            "vocabulary": [
+              {
+                "word": "electrification",
+                "phonetic": "/ɪˌlektrɪfɪˈkeɪʃn/",
+                "part": "n.",
+                "translation": "电气化；以电力替代直接燃料"
+              },
+              {
+                "word": "fossil fuel",
+                "phonetic": "/ˈfɒsl ˈfjuːəl/",
+                "part": "n.",
+                "translation": "化石燃料"
+              },
+              {
+                "word": "stranded asset",
+                "phonetic": "/ˈstrændɪd ˈæset/",
+                "part": "n.",
+                "translation": "搁浅资产；价值可能长期下降的资产"
+              },
+              {
+                "word": "liquefied natural gas",
+                "phonetic": "/ˈlɪkwɪfaɪd ˈnætʃərəl gæs/",
+                "part": "n.",
+                "translation": "液化天然气"
+              },
+              {
+                "word": "export exposure",
+                "phonetic": "/ˈekspɔːrt ɪkˈspoʊʒər/",
+                "part": "n.",
+                "translation": "出口敞口；对出口萎缩的承受风险"
+              },
+              {
+                "word": "volatile",
+                "phonetic": "/ˈvɒlətaɪl/",
+                "part": "adj.",
+                "translation": "多变的；不稳定的"
+              },
+              {
+                "word": "structural shift",
+                "phonetic": "/ˈstrʌktʃərəl ʃɪft/",
+                "part": "n.",
+                "translation": "结构性转变"
+              },
+              {
+                "word": "renewable energy",
+                "phonetic": "/rɪˈnjuːəbl ˈenədʒi/",
+                "part": "n.",
+                "translation": "可再生能源"
+              },
+              {
+                "word": "trade partner",
+                "phonetic": "/treɪd ˈpɑːtnər/",
+                "part": "n.",
+                "translation": "贸易伙伴"
+              },
+              {
+                "word": "domestic source",
+                "phonetic": "/dəˈmestɪk sɔːrs/",
+                "part": "n.",
+                "translation": "国内能源来源"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Electrification means converting homes, devices, vehicles and industries to run on electricity instead of directly burning fossil fuels.",
+                "analysis": [
+                  "主干是 Electrification means converting，句子对核心概念进行定义。",
+                  "homes、devices、vehicles和industries构成范围并列，说明电气化覆盖面。",
+                  "to run on electricity是不定式目的或方式，解释转换后的使用方式。",
+                  "instead of直接燃烧...形成替代关系，突出低碳方向。",
+                  "句子用instead of建立概念上的反差，适合解释性写作。"
+                ],
+                "translation": "电气化指把家庭、设备、交通工具和工业改为使用电力，而不是直接燃烧化石燃料。"
+              },
+              {
+                "original": "It could leave Australia’s economy exposed if the country had not developed clean export industries and demand for fossil fuels fell more rapidly than expected.",
+                "analysis": [
+                  "主句It could leave...exposed使用could表达情态和不确定性。",
+                  "if引导反事实或假设条件，说明经济暴露的前提。",
+                  "had not developed clean export industries是过去完成时，强调应对产业滞后。",
+                  "and连接第二个条件：化石燃料需求下降快于预期。",
+                  "句子以条件因果逻辑说明政策滞后可能带来的经济风险。"
+                ],
+                "translation": "如果澳大利亚未能发展清洁出口产业，而化石燃料需求下降速度快于预期，该国经济可能因此暴露于风险之中。"
+              },
+              {
+                "original": "Slowing the transition to a clean economy isn’t the cautious choice. It will leave Australia more exposed to volatile fossil fuel prices, stranded assets and the accelerating costs of climate change.",
+                "analysis": [
+                  "第一句否定 slowing the transition 是谨慎选择，形成观点反驳。",
+                  "the cautious choice中cautious一词被直接否定，针对反对放慢转型的立场。",
+                  "第二句由It指代放慢转型这一行为。",
+                  "volatile prices、stranded assets和climate costs是并列风险。",
+                  "两个句子形成“否定表面谨慎—揭示真实风险”的论证结构。"
+                ],
+                "translation": "放慢向清洁经济转型并不是审慎的选择；这会让澳大利亚更易受到化石燃料价格波动、搁浅资产和不断上升的气候成本影响。"
+              }
+            ]
+          },
+          {
+            "title": "Why reading to kids can boost their life chances",
+            "source": "BBC News",
+            "published": "2026-12-07",
+            "url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o",
+            "readingTime": 8,
+            "topic": "education and health",
+            "summary": "BBC 报道指出，亲子阅读不仅能促进幼儿语言和社交发展，还可能改善学校准备、心理健康和家庭关系，并最终影响儿童长期健康和机会。文章以利物浦低收入地区的“Tell Me A Story”项目为例，说明图书馆、NHS、地方政府和慈善机构如何为家长提供阅读支持。报告中的健康不平等数据表明贫富地区男女性预期寿命差距均在扩大，专家因此把阅读放入更大的“健康社会决定因素”框架，而不是把它视为孤立技巧。文章承认时间和育儿压力是真实障碍，但也提供低门槛做法：即使没有文字、只描述图片或讲述故事，也能建立常规。结论是早期阅读应作为公共卫生和教育公平的长期投资，而非个人家庭能力的单一考试。",
+            "reason": [
+              "主题涉及教育公平、儿童健康和公共政策，贴近考研英语教育与社会议题。",
+              "文章采用个案—机制—数据—公共政策—可行建议的完整论证结构。",
+              "可能考查 life chances、social determinants of health、school readiness 和 inequality 等词的语境含义。",
+              "观点、例证、数字和专家引述并存，适合细节定位及态度推断训练。",
+              "写作可借鉴用个人故事建立具体性，再把个案提升为公共政策论据。"
+            ],
+            "vocabulary": [
+              {
+                "word": "life chances",
+                "phonetic": "/laɪf ˈtʃænsɪz/",
+                "part": "n.",
+                "translation": "人生机会；一生的成功或发展机会"
+              },
+              {
+                "word": "school readiness",
+                "phonetic": "/skuːl ˈredɪnəs/",
+                "part": "n.",
+                "translation": "入学准备状态"
+              },
+              {
+                "word": "social development",
+                "phonetic": "/ˈsoʊʃl dɪˈvelopmənt/",
+                "part": "n.",
+                "translation": "社会性发展"
+              },
+              {
+                "word": "health inequality",
+                "phonetic": "/helθ ˌɪnɪˈkwɒləti/",
+                "part": "n.",
+                "translation": "健康不平等"
+              },
+              {
+                "word": "social determinant",
+                "phonetic": "/ˈsoʊʃl dɪˈtɜːmɪnənt/",
+                "part": "n.",
+                "translation": "社会决定因素"
+              },
+              {
+                "word": "life expectancy",
+                "phonetic": "/laɪf ɪkˈspektənsi/",
+                "part": "n.",
+                "translation": "预期寿命"
+              },
+              {
+                "word": "well-established",
+                "phonetic": "/ˌwel ɪˈstæblɪʃt/",
+                "part": "adj.",
+                "translation": "已得到充分证实的"
+              },
+              {
+                "word": "juggle",
+                "phonetic": "/ˈdʒʌgl/",
+                "part": "v.",
+                "translation": "同时应付；兼顾"
+              },
+              {
+                "word": "intervention",
+                "phonetic": "/ˌɪntərˈvenʃn/",
+                "part": "n.",
+                "translation": "干预；介入措施"
+              },
+              {
+                "word": "bond",
+                "phonetic": "/bɒnd/",
+                "part": "n.",
+                "translation": "亲密关系；纽带"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "And it is not just their language and reading skills that improve, their social development, school readiness, mental health and family relationships all benefit.",
+                "analysis": [
+                  "主干由 not just...that improve引出一系列否定强调结构。",
+                  "冒号?文中逗号前先列语言与阅读，再列其他收益。",
+                  "their指向幼儿；all benefit是并列主语后的共同谓语。",
+                  "句式体现作者从狭窄技能向全面发展转移论证。",
+                  "整体具有递进功能，是文章的核心益处陈述。"
+                ],
+                "translation": "不仅语言和阅读能力会提高，社交发展、入学准备、心理健康和家庭关系也都会受益。"
+              },
+              {
+                "original": "These are what health experts call the social determinants of health and they all play a crucial role in how healthy we are as a nation.",
+                "analysis": [
+                  "主干是 These are what...，采用what引导名词性从句解释概念。",
+                  "social determinants of health是文章的公共卫生理论框架。",
+                  "and they all play引出社会因素对国家健康的集合性作用。",
+                  "crucial role和as a nation分别强调程度和群体范围。",
+                  "句子把个体育儿实践提升为宏观健康政策问题。"
+                ],
+                "translation": "健康专家称这些因素为健康的社会决定因素，它们都在塑造一个国家的整体健康状况中发挥关键作用。"
+              },
+              {
+                "original": "It does not matter how much you do. Even if it is a tiny, small book with no words, it is still helping them develop more knowledge of everything in the world.",
+                "analysis": [
+                  "第一句用it does not matter否定阅读量的绝对门槛。",
+                  "how much you do是名词从句作matter的宾语。",
+                  "Even if引导让步，说明极小的阅读形式仍有价值。",
+                  "it指代阅读行为或亲子读物。",
+                  "句末still helping体现即使门槛很低仍能持续产生作用。"
+                ],
+                "translation": "你做多少并不重要。即使只是一本没有文字的小书，也仍在帮助孩子认识整个世界。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-06",
       "status": "ready",
@@ -2877,494 +3348,6 @@ window.BRIEFING_DATA = {
                   "可用于写作中把住房、公共卫生和社会支持建立为一体化命题。"
                 ],
                 "translation": "住房就是医疗健康。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦可在 Linux、项目协作和开源权重中实际尝试的官方功能，并保留真实发布时间、开放范围和限制。",
-        "updates": [
-          {
-            "event": "OpenAI 与 Cisco 发布开源运行时 Shirudo",
-            "summary": "OpenAI 与 Cisco 于 2026-11-23 发布 Shirudo，这是面向运行中 Linux 系统的开源运行时。它用可审批、可签名和可验证的 eBPF 盾板，在永久补丁尚未部署时限制易受攻击的系统行为，而不强制重启服务。",
-            "howTo": "在 Linux/ELF 测试环境阅读 Shirudo 技术说明，在隔离主机部署和验证测试盾板，再确认内核、TPM 与签名要求；该项目面向安全研究者、基础设施和运维人员。",
-            "impact": "计算机、网络安全和运维学生可学习补丁窗口中的运行时防护、eBPF、签名验证和最小化阻断等工程权衡。",
-            "free": "官方称项目开源并邀请行业开发者参与，但未说明是否已有可直接下载的完整发行包、支持的发行版、生产环境授权或持续维护承诺。",
-            "category": "安全 / Linux 运维",
-            "source": {
-              "name": "OpenAI",
-              "published": "2026-11-23",
-              "url": "https://openai.com/index/introducing-shirudo"
-            }
-          },
-          {
-            "event": "GitHub Issues 增加细分状态和仓库看板",
-            "summary": "GitHub 于 2026-11-23 将 Issue statuses 与 repository boards 推入公开预览：Issue 可标记 Backlog、Todo、In progress、In review、Done、Not planned 或 Duplicate，并通过看板分组和拖拽管理。",
-            "howTo": "在任意仓库 Issue 头部或创建页选择状态，打开保存视图并切换为 Board 布局；可按状态筛选、分组并用拖拽更新进度。",
-            "impact": "课程项目组可用状态和看板区分待办、评审与完成，并让 Copilot agent、GraphQL、REST 或 MCP 自动读取和更新状态。",
-            "free": "官方未说明公开预览是否覆盖所有计划、地区或用量配额，也未说明公测结束后的收费规则。",
-            "category": "项目协作 / GitHub",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-23",
-              "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview"
-            }
-          },
-          {
-            "event": "GitHub Enterprise Server 3.23 发布候选版",
-            "summary": "GitHub 于 2026-11-20 发布 GHES 3.23 release candidate，新增更强大的项目筛选、无需 GPU 或外连的网络内密钥检测、恶意包识别、Dependabot 冷却期与 OAuth 短期令牌等能力。",
-            "howTo": "企业管理员可通过官方下载页获取 3.23.0 RC，在测试实例评估升级、隔离环境密钥检测和 OAuth 令牌策略；生产升级前先阅读 3.23 发布说明。",
-            "impact": "信息安全、DevOps 和企业系统学生可在测试环境比较公开预览功能、密钥检测模型、依赖风险和令牌生命周期。",
-            "free": "RC 可用于测试和反馈；官方未统一说明 GHES 许可资格、支持时限、地区、生产配额或是否需付费企业许可。",
-            "category": "企业开发 / 发布更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-20",
-              "url": "https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "GitHub 官方提供无需信用卡的 Copilot Free，可在 GitHub 网页和受支持编辑器使用代码补全与聊天等功能。",
-            "howTo": "登录 GitHub，打开 Copilot 定价页选择 Free，再在 VS Code、GitHub 网页或受支持编辑器启用。",
-            "impact": "适合课堂编程、调试解释和小型代理任务；仍需运行测试并审查安全、依赖与许可证。",
-            "free": "官方明确为 $0、无需信用卡，每月提供 2,000 次代码补全；地区、其他对话配额与使用限制官方未统一说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方定价页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API 免费层",
-            "summary": "Google AI Studio 官方定价页列出部分 Gemini 模型的免费层，并说明部分高级模型不支持 Free tier。",
-            "howTo": "登录 AI Studio 创建 API Key，先核对目标模型是否列为 Free tier，再用小规模脚本测试并监控额度。",
-            "impact": "可用于课程原型、文本处理和小型应用；上线前应核对数据政策、配额与付费升级规则。",
-            "free": "RPM、TPM、RPD、地区资格和重置规则因模型而异，官方未给出统一配额。",
-            "category": "免费 API / 原型开发",
-            "source": {
-              "name": "Google AI Studio 官方定价页",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/pricing"
-            }
-          },
-          {
-            "event": "Notion Education Plan",
-            "summary": "Notion 面向合格高校学生和教师提供免费的 Education Plan，可用于笔记、项目看板和资料库。",
-            "howTo": "使用学校邮箱注册，在工作区升级或教育页申请，并按提示完成身份认证。",
-            "impact": "适合论文资料库、课程笔记和小组协作；认证失败或不合格用户不能默认获得权益。",
-            "free": "官方说明面向合格教育用户且需认证；具体地区、存储、版本历史和资格限制官方未统一说明。",
-            "category": "学生教育 / 知识管理",
-            "source": {
-              "name": "Notion 官方 Education 页面",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/product/notion-for-education"
-            }
-          },
-          {
-            "event": "Google Colab 免费 Notebook",
-            "summary": "Google Colaboratory 提供免费的浏览器 Jupyter Notebook，可连接 Google Drive 与 GitHub，并按可用性提供受限 CPU、GPU 或 TPU。",
-            "howTo": "访问 Colab，新建 Notebook，在 Runtime 菜单选择运行时并保存到 Drive 或 GitHub。",
-            "impact": "适合数据分析、机器学习作业和可复现实验；应为运行时回收、硬件波动和配额变化预留容错。",
-            "free": "官方明确免费；硬件配额、运行时上限、地区和可用性官方未保证或统一说明。",
-            "category": "免费云端编程",
-            "source": {
-              "name": "Google Colaboratory 官方 FAQ",
-              "published": "官方未说明",
-              "url": "https://research.google.com/colaboratory/faq.html"
-            }
-          },
-          {
-            "event": "Hugging Face 免费模型推理入口",
-            "summary": "Hugging Face 官方提供由 Inference Providers 路由的模型推理文档，可通过官方 API 连接多个开放模型服务商。",
-            "howTo": "登录 Hugging Face，在官方文档选择模型和 provider，用可用令牌进行小规模测试。",
-            "impact": "适合课程原型、模型对比和低成本实验；上线前应核对 provider 切换、数据和计费规则。",
-            "free": "官方未统一说明免费额度、地区资格、配额、信用卡要求或长期有效期。",
-            "category": "免费推理 / 模型实验",
-            "source": {
-              "name": "Hugging Face 官方文档",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/docs/inference-providers/index"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 官方面向合格学生提供 Developer Pack，可从合作方领取工具、云资源或教育权益。",
-            "howTo": "用 GitHub 账号访问 Education 页面，按年龄、学校身份与在读证明完成认证，再逐项领取并核对合作方条件。",
-            "impact": "适合课程项目、个人作品集和云端开发；每项权益的有效期、配额和地区可能不同。",
-            "free": "官方未说明统一免费时长或配额；价格、资格、地区和截止日以合作方页面逐项说明为准。",
-            "category": "学生教育 / 开发工具",
-            "source": {
-              "name": "GitHub Education",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Qwen2.5-72B-Instruct 可下载权重",
-            "summary": "Qwen 官方在 Hugging Face 发布 Qwen2.5-72B-Instruct 权重、配置和推理代码，并附带其使用许可。模型支持多语言、结构化输出和最长 128K 上下文。",
-            "howTo": "使用 model_name 为 Qwen/Qwen2.5-72B-Instruct 的 Transformers 代码加载权重，并先阅读仓库中的 LICENSE；按显存和许可要求选择部署方式。",
-            "impact": "可用于本地/服务器上的文本生成、编程和结构化数据课程实验，也适合比较大模型部署的算力与工程成本。",
-            "free": "权重下载本身无需官方付费购买，但是否可商用受 Qwen License 条款约束；硬件、地区、下载配额和托管推理费用官方未统一说明。",
-            "category": "开放权重 / 本地部署",
-            "source": {
-              "name": "Hugging Face - Qwen 官方组织",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct"
-            }
-          },
-          {
-            "event": "Hugging Face Spaces 免费应用入口",
-            "summary": "Hugging Face 官方提供可直接运行、复制和部署的 AI 演示应用 Spaces，适合无需先搭建后端即可体验论文、翻译、图像或音频工具。",
-            "howTo": "打开 Spaces，按主题筛选已公开应用；先阅读应用说明和作者要求，再在浏览器中运行或将项目复制到自己的免费 Workspace。",
-            "impact": "适合快速完成翻译、文献摘要、图像和音频等课程演示，但对高负载任务应核对应用限制。",
-            "free": "官方未统一说明免费 CPU/GPU 时长、休眠规则、地区、运行配额、信用卡要求或长期有效期。",
-            "category": "免费单用工具 / AI 演示",
-            "source": {
-              "name": "Hugging Face 官方 Spaces",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/spaces"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-            "source": "NPR",
-            "published": "2026-11-28",
-            "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-            "readingTime": "约 6 分钟（估算）",
-            "topic": "economics",
-            "summary": "文章报道美国联邦监管机构关闭印第安纳州 United Fidelity Bank，并由 First Citizens Bank 接手其主要资产与存款。核心证据包括联邦存款保险公司的接管声明、银行约 59 亿美元资产、54 亿美元存款，以及估计 18.3 亿美元的存款保险基金损失。文章先交代监管原因，再说明客户账户和分支机构如何过渡，随后把这次倒闭置于当年和历史背景中：它是本年度第七家倒闭银行，也是2024年以来最大的一次。结论并非对系统性危机的预判，而是通过具体资产规模、保险基金成本和监管处置，展示银行倒闭的程序化处理和企业合并路径。",
-            "reason": [
-              "主题属于经济、金融监管与消费者风险，贴近考研英语经济类命题。",
-              "文章采用倒闭事实、监管引用、资产数据、历史对比和企业回应的递进结构。",
-              "可能考查主旨、机构职能、数据推断、因果关系和代词指代。",
-              "词汇集中于 seize、insolvency、receiver、acquire、obligations 等金融场景。",
-              "写作可借鉴先用数字呈现规模，再用跨年对比解释事件重要性。"
-            ],
-            "vocabulary": [
-              {
-                "word": "seize",
-                "phonetic": "/siːz/",
-                "part": "v.",
-                "translation": "接管；查封"
-              },
-              {
-                "word": "sustain",
-                "phonetic": "/səˈsteɪn/",
-                "part": "v.",
-                "translation": "维持；支撑"
-              },
-              {
-                "word": "substantially",
-                "phonetic": "/səbˈstænʃəli/",
-                "part": "adv.",
-                "translation": "大体上；基本上"
-              },
-              {
-                "word": "receiver",
-                "phonetic": "/rɪˈsiːvə(r)/",
-                "part": "n.",
-                "translation": "接管人；接收机构"
-              },
-              {
-                "word": "obligations",
-                "phonetic": "/ˌɒblɪˈgeɪʃənz/",
-                "part": "n.",
-                "translation": "义务；债务"
-              },
-              {
-                "word": "deposit",
-                "phonetic": "/dɪˈpɒzɪt/",
-                "part": "n.",
-                "translation": "存款"
-              },
-              {
-                "word": "collapse",
-                "phonetic": "/kəˈlæps/",
-                "part": "n./v.",
-                "translation": "倒闭；崩溃"
-              },
-              {
-                "word": "insured",
-                "phonetic": "/ɪnˈʃʊəd/",
-                "part": "adj.",
-                "translation": "投保的；有保险保障的"
-              },
-              {
-                "word": "compelling",
-                "phonetic": "/kəmˈpelɪŋ/",
-                "part": "adj.",
-                "translation": "有说服力的；具有吸引力的"
-              },
-              {
-                "word": "acquire",
-                "phonetic": "/əˈkwaɪə(r)/",
-                "part": "v.",
-                "translation": "收购；取得"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Federal regulators have seized and closed United Fidelity Bank, after finding the Evansville, Ind.-based institution can no longer sustain operations.",
-                "analysis": [
-                  "句子主干是 Federal regulators have seized and closed United Fidelity Bank。",
-                  "after 引导时间和原因状语，说明监管行动发生于认定银行不能维持运营之后。",
-                  "Evansville, Ind.-based 是复合后置修饰 institution，交代地点属性。",
-                  "句中 seize and close 两个并列动词表示接管并关闭，是重要因果链条。"
-                ],
-                "translation": "联邦监管机构已查封并关闭联合富达银行，因为他们认定这家总部位于印第安纳州埃文斯维尔的机构已无法维持运营。"
-              },
-              {
-                "original": "The Office of the Comptroller of the Currency appointed the FDIC as the receiver after it found that the bank was likely to be unable to pay its obligations or meet its depositors’ demands.",
-                "analysis": [
-                  "主干是 The Office ... appointed the FDIC as the receiver。",
-                  "after 引导过去时间状语，说明任命接收机构的前置依据。",
-                  "that 从句解释 found 的具体发现，内容为支付义务和满足储户需求的可能性。",
-                  "or 连接两种经营失败表现，体现监管判断的并列标准。"
-                ],
-                "translation": "货币监理署在认定该行可能无力支付债务或满足储户要求后，指定联邦存款保险公司作为接管机构。"
-              },
-              {
-                "original": "The bank’s collapse is the seventh U.S. bank failure this year, according to the FDIC.",
-                "analysis": [
-                  "主干是 The bank’s collapse is the seventh U.S. bank failure this year。",
-                  "according to the FDIC 是信息来源短语，表明数据来自官方机构。",
-                  "this year 限定时间范围，体现统计型新闻的精确性。",
-                  "句子将个别银行倒闭放入年度数据框架，是典型的宏观化写法。"
-                ],
-                "translation": "联邦存款保险公司表示，这家银行的倒闭是今年美国发生的第七起银行倒闭。"
-              }
-            ]
-          },
-          {
-            "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-            "source": "BBC",
-            "published": "2026-11-29",
-            "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o",
-            "readingTime": "约 8 分钟（估算）",
-            "topic": "health",
-            "summary": "文章围绕避孕药不再被年轻女性视为首选展开，并以十年追踪研究为证据：服用避孕药的年轻女性比例从48%降至32%，全部育龄女性中从29%降至近21%。作者并未简单归因，而是呈现个人经历、医务专家意见、信息获取和替代避孕方式共同作用的复杂图景。文章区分避孕药的长期生育风险、精神和生理副作用，以及它对痤疮、经痛和内分泌疾病的治疗作用。结论是避孕选择高度个体化，个人、家庭、社会、临床信息和非激素替代方案共同影响决定，媒体和算法中的片面信息则可能误导健康判断。",
-            "reason": [
-              "主题涉及公共卫生、女性健康、数据解读和个人决策，适合考研英语应用文和议论文素材。",
-              "文章以大规模统计、个体叙事、专家解释、替代方案和综合结论层层展开。",
-              "可能考查观点态度、比例变化、转折关系、例证和因果推断。",
-              "词汇包括 contraceptive、fertility、hormonal、side effects 和 informed choices 等学术语境词。",
-              "写作可借鉴“数据—个案—专家—反面信息—最终均衡结论”的结构。"
-            ],
-            "vocabulary": [
-              {
-                "word": "contraceptive",
-                "phonetic": "/ˌkɒntrəˈseptɪv/",
-                "part": "n./adj.",
-                "translation": "避孕药；避孕的"
-              },
-              {
-                "word": "liberation",
-                "phonetic": "/ˌlɪbəˈreɪʃn/",
-                "part": "n.",
-                "translation": "解放；自由"
-              },
-              {
-                "word": "fertility",
-                "phonetic": "/fəˈtɪləti/",
-                "part": "n.",
-                "translation": "生育能力"
-              },
-              {
-                "word": "effective",
-                "phonetic": "/ɪˈfektɪv/",
-                "part": "adj.",
-                "translation": "有效的"
-              },
-              {
-                "word": "hormonal",
-                "phonetic": "/hɔːˈmɔːnəl/",
-                "part": "adj.",
-                "translation": "激素的"
-              },
-              {
-                "word": "side effects",
-                "phonetic": "/saɪd ɪˈfekts/",
-                "part": "n.",
-                "translation": "副作用"
-              },
-              {
-                "word": "misinformation",
-                "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/",
-                "part": "n.",
-                "translation": "错误信息"
-              },
-              {
-                "word": "ambivalent",
-                "phonetic": "/æmˈbɪvələnt/",
-                "part": "adj.",
-                "translation": "矛盾的；摇摆的"
-              },
-              {
-                "word": "perception",
-                "phonetic": "/pəˈsepʃn/",
-                "part": "n.",
-                "translation": "看法；认知"
-              },
-              {
-                "word": "individual preference",
-                "phonetic": "/ˌɪndɪˈvɪdʒuəl ˈprefərəns/",
-                "part": "n.",
-                "translation": "个人偏好"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The pill was first launched in the 1960s and, although it is seen as a symbol of women’s liberation, attitudes have changed over the past decade or so.",
-                "analysis": [
-                  "主句虽然描述避孕药的历史象征，但态度变化构成真正的时间对比。",
-                  "虽然从句承认避孕药曾代表女性自主，主句却说明这种象征意义正在减弱。",
-                  "过去式 launched 与完成进行意义的 have changed形成历史与近因对比。",
-                  "句首时间状语和时间跨度使主题具有纵深感，适合开篇立论。"
-                ],
-                "translation": "避孕药于20世纪60年代问世，尽管它曾被视为女性解放的象征，但近十年来人们的态度已经发生变化。"
-              },
-              {
-                "original": "Studies show the pill has no long-term effect on fertility, but the NHS says it can cause side effects such as mood changes.",
-                "analysis": [
-                  "Studies show 引出研究结论，but 转折引入官方机构强调的副作用。",
-                  "no long-term effect 是否定性结论，限制了公众对长期不孕的担忧。",
-                  "such as mood changes 举例说明副作用范围。",
-                  "句子体现健康报道中平衡事实与个人风险的结构。"
-                ],
-                "translation": "研究表明避孕药不会对生育能力产生长期影响，但英国国家医疗服务体系表示它可能引起情绪变化等副作用。"
-              },
-              {
-                "original": "It’s so individual how you make a choice around contraception that I think there will always be something different that suits every person.",
-                "analysis": [
-                  "主句核心是 choice around contraception is so individual。",
-                  "how you make a choice 作形式主语的补足成分，强调选择过程高度个人化。",
-                  "that 引导主观程度从句，表达专家的判断。",
-                  "there will always be ... suits ... 是对多元选择长期存在的概括，具有总结意味。"
-                ],
-                "translation": "避孕选择的制定如此个体化，以至于我认为总会有适合每个人的不同方案。"
-              }
-            ]
-          },
-          {
-            "title": "No present quite like a book, says Queen Camilla in open letter to nation",
-            "source": "BBC",
-            "published": "2026-11-28",
-            "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo",
-            "readingTime": "约 7 分钟（估算）",
-            "topic": "culture",
-            "summary": "文章报道英国王后卡米拉致全国公开信，呼吁成人共同帮助儿童建立阅读乐趣并获得图书资源。她援引国家识字信托的数据指出，约九分之一的英国 5 至18 岁儿童没有自己的书，低收入家庭比例升至七分之一。文章描述“王后的圣诞礼物”计划：为该学年满11岁的全英儿童各赠一本 Katherine Rundell 的《Impossible Creatures》，并在书中附寄语和皇家印章。报道通过个人童年回忆、慈善机构调查和社会行动建议三层证据，论证阅读既具有个人教育价值，也面临家庭资源和机会公平问题。结论是阅读文化需要制度、捐赠和日常陪伴共同形成，而个人微小行动仍可产生公共影响。",
-            "reason": [
-              "主题涉及文化传播、儿童教育、社会公益和机会公平，适合考研英语文化类议题。",
-              "文章以公开信引入，继而使用调查数据、计划细节、个人回忆和行动号召组织段落。",
-              "可能考查作者态度、数据含义、人物关系、主题句和例证作用。",
-              "词汇包括 lifelong、literacy、initiative、accessible、community 和 commemorate 等。",
-              "写作可借鉴用个人经历引出社会问题，再以数字和具体行动形成说服力。"
-            ],
-            "vocabulary": [
-              {
-                "word": "denied",
-                "phonetic": "/dɪˈnaɪd/",
-                "part": "v.",
-                "translation": "剥夺；拒绝给予"
-              },
-              {
-                "word": "lifelong",
-                "phonetic": "/ˈlaɪflɔːŋ/",
-                "part": "adj.",
-                "translation": "终身的；持续一生的"
-              },
-              {
-                "word": "initiative",
-                "phonetic": "/ɪˈnɪʃətɪv/",
-                "part": "n.",
-                "translation": "倡议；新计划"
-              },
-              {
-                "word": "survey",
-                "phonetic": "/ˈsɜːveɪ/",
-                "part": "n.",
-                "translation": "调查；问卷调查"
-              },
-              {
-                "word": "finale",
-                "phonetic": "/fɪˈnɑːli/",
-                "part": "n.",
-                "translation": "终曲；收官活动"
-              },
-              {
-                "word": "volunteering",
-                "phonetic": "/ˌvɒlənˈtɪərɪŋ/",
-                "part": "n.",
-                "translation": "志愿服务"
-              },
-              {
-                "word": "donating",
-                "phonetic": "/dəʊˈneɪtɪŋ/",
-                "part": "v.",
-                "translation": "捐赠"
-              },
-              {
-                "word": "promote",
-                "phonetic": "/prəˈməʊt/",
-                "part": "v.",
-                "translation": "促进；推广"
-              },
-              {
-                "word": "accessible",
-                "phonetic": "/əkˈsesəbl/",
-                "part": "adj.",
-                "translation": "可获得的；易接近的"
-              },
-              {
-                "word": "community",
-                "phonetic": "/kəˈmjuːnəti/",
-                "part": "n.",
-                "translation": "社区；共同体"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Ever since I was a child, I have believed that there is no present quite like a book.",
-                "analysis": [
-                  "主句是 I have believed，Ever since 从句说明这一信念的时间起点。",
-                  "there is no present quite like a book 使用否定比较强调书籍是独一无二的礼物。",
-                  "have believed 的完成时体现童年信念延续至今。",
-                  "句子以强烈主观判断开启公开信，为后文政策倡议奠定情感基调。"
-                ],
-                "translation": "从我还是个孩子起，我就一直相信，没有哪件礼物能像一本书那样珍贵。"
-              },
-              {
-                "original": "Almost one in 11 children and young people do not own a book of their own, with numbers rising to one in seven for those receiving free school meals.",
-                "analysis": [
-                  "主干是 Almost one in 11 children do not own a book。",
-                  "with numbers rising to one in seven 是伴随状语，补充低收入群体中的更高比例。",
-                  "those receiving free school meals 用分词结构界定受益于免费校餐的儿童。",
-                  "数字对比揭示资源差异，为后文赠书计划提供数据依据。"
-                ],
-                "translation": "近十一分之一的儿童和青少年没有一本属于自己的书，而领取免费校餐的儿童中这一比例升至七分之一。"
-              },
-              {
-                "original": "This is story in which we can all play a part, as parents, grandparents, teachers and caregivers, or just as members of our local communities.",
-                "analysis": [
-                  "This is story in which we can all play a part 是关系结构的主干。",
-                  "in which 引导定语从句，说明每个人都能参与其中。",
-                  "as 后的并列名词概括家庭、教育者和社区角色。",
-                  "or just as members of our local communities 将行动范围从正式身份扩展到普通公民。"
-                ],
-                "translation": "这是一段我们都能参与其中的故事，无论是作为家长、祖父母、教师和照护者，还是作为本地社区的一员。"
               }
             ]
           }
