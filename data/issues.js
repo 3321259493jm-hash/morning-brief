@@ -1,49 +1,49 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-09T07:34:26+08:00",
+  "updatedAt": "2026-12-10T11:10:57+08:00",
   "issues": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "ready",
       "ai": {
-        "intro": "今日聚焦可在网页端直接尝试的 Gemini 图像编辑、ChatGPT 的主动式助手，以及需要立即关注的 GitHub 安全功能变更；免费或付费限制均以官方页面为准。",
+        "intro": "今日聚焦可直接试用的 GitHub Copilot 文件协作与代码审查筛选，以及 ChatGPT 新增的风险干预；免费限制以官方页面为准。",
         "updates": [
           {
-            "event": "Gemini App 推出 Nano Banana 3 图像创作与精确编辑",
-            "summary": "Google 为 Gemini App 正式介绍 Nano Banana 3：用户可通过风格包统一视觉风格，并使用精确编辑控件调整图像局部；官方还强调可在一个工作流中创建、修订和复用元素。",
-            "howTo": "在支持 Nano Banana 3 的 Gemini App 或 Gemini 网页入口中选择图像功能，输入提示词生成图片，再选取局部区域、风格包或编辑指令做精确修改。",
-            "impact": "学生可用于课程海报、演示文稿配图或作品集草图；应保留对人物、商标和生成事实的核查，并按素材授权规则使用成品。",
-            "free": "官方未说明 Gemini 免费版是否包含 Nano Banana 3、每日生成配额、地区限制或年龄限制；具体套餐与可用性以 Gemini App 和官方订阅页当日提示为准。",
-            "category": "AI 图像创作",
-            "source": {
-              "name": "Google 官方博客",
-              "published": "2026-12-08",
-              "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-            }
-          },
-          {
-            "event": "ChatGPT 向 Plus 用户扩展主动式 Dots 助手",
-            "summary": "OpenAI 宣布 Dots 已在全球向 ChatGPT Plus 用户开放；该助手可主动处理日常任务并跨应用工作，官方称初始使用场景包括发现网络账单涨价、准备行程和整理日程。",
-            "howTo": "使用 ChatGPT Plus 帐号登录支持 Dots 的 ChatGPT，查看主动建议并授权连接受支持的应用；先确认权限范围，再让助手执行或草拟任务。",
-            "impact": "学生可用它管理课程日程、提醒缴费或整理跨应用任务，但仍应人工核对自动操作、外发信息和账单或行程细节。",
-            "free": "OpenAI 官方称向 ChatGPT Plus 用户全球开放；未说明 Plus 精确地区资格、配额、应用连接要求或是否另收费。",
-            "category": "AI 日常助手",
-            "source": {
-              "name": "OpenAI 官方博客",
-              "published": "2026-12-02",
-              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-            }
-          },
-          {
-            "event": "GitHub Actions 日志密钥扫描正式可用",
-            "summary": "GitHub 宣布 GitHub Actions 工作流日志中的密钥扫描已正式可用，可直接发现日志中的密钥并产生安全警报；产品在发现后会遮罩匹配内容，并补充任务、仓库等定位信息。",
-            "howTo": "在启用 GitHub Secret Protection 的仓库中开启高级安全或对应密钥扫描功能，运行工作流后到 Security 中查看日志密钥警报并轮换泄漏凭据。",
-            "impact": "做课程项目或开源协作时，可检查日志是否意外输出 API Key、令牌或密码，并把密钥存入 Secrets 而不是源码或日志。",
-            "free": "官方说明该能力面向启用 GitHub Secret Protection 的仓库，但未说明在各 GitHub 套餐中的免费配额、具体地区或工作流日志保留限制。",
-            "category": "GitHub 安全",
+            "event": "GitHub Copilot 应用新增 Office 文件画布",
+            "summary": "GitHub Copilot 应用进入公开预览后，可从 Word、Excel 和 PowerPoint 文件继续协作：用户可创建或修改文件、要求 Copilot 分析已有内容，并在会话旁边的画布中实时查看修改。",
+            "howTo": "在 GitHub Copilot 应用中，让 Copilot 创建 Word、Excel 或 PowerPoint 文件，或提供 OneDrive/SharePoint 链接；以 Microsoft 帐号登录并在画布中逐项检查修改。",
+            "impact": "学生可把课程报告、表格分析或答辩稿放进同一工作流中草拟和审阅，尤其适合小组同步；文件权限仍受 Microsoft 365 设置约束，成品仍需核对事实和格式。",
+            "free": "官方称该能力处于公开预览；个人套餐默认启用，企业与商业套餐默认关闭。精确地区、配额、用户资格和是否另行收费官方未说明。",
+            "category": "Copilot 办公协作",
             "source": {
               "name": "GitHub 官方更新日志",
-              "published": "2026-12-08",
-              "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+              "published": "2026-12-10",
+              "url": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+            }
+          },
+          {
+            "event": "Copilot code review 正式提供严重程度筛选",
+            "summary": "GitHub 为 Copilot code review 增加仓库级评论严重程度设置。管理员可保留全部评论、只显示中高严重度，或只显示高严重度，以减少次要建议干扰。",
+            "howTo": "在仓库设置中找到 Copilot code review 的过滤选项，选择显示全部、中高或仅高严重度评论；未更改设置时仍保持当前默认行为。",
+            "impact": "课程项目或开源小组可先突出阻断构建、安全或逻辑风险，再由成员分别处理低优先级建议；合并前仍应人工复核所有被筛掉的评论。",
+            "free": "官方未说明各 GitHub 套餐是否需要额外付费、配额、地区限制或 Copilot code review 的资格；具体以仓库可见设置为准。",
+            "category": "GitHub 代码审查",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-09",
+              "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+            }
+          },
+          {
+            "event": "ChatGPT 增加暴力风险对话干预",
+            "summary": "OpenAI 为 ChatGPT 新增面向潜在暴力伤害的上下文干预，包括对话内警告、结束有关对话，以及在某些情况下暂时暂停账户，配合现有拒绝、停用和危机支持机制。",
+            "howTo": "正常使用 ChatGPT；若出现安全警告，应停止继续扩展危险计划并使用页面提供的危机支持、专业人员或可信联系人渠道。账户暂停期间需按通知流程等待人工或平台审核。",
+            "impact": "学生遇到安全拦截时应理解这是对高风险互动的保护，不应尝试绕过；处理自身或他人的暴力风险时，应优先联系可信人士和本地专业机构。",
+            "free": "官方未说明这些干预是否覆盖所有地区、账户级别或年龄组，也未说明暂停时长、配额或申诉方式的统一规则。",
+            "category": "AI 安全与合规",
+            "source": {
+              "name": "OpenAI 官方博客",
+              "published": "2026-12-09",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
             }
           }
         ],
@@ -62,16 +62,16 @@ window.BRIEFING_DATA = {
             }
           },
           {
-            "event": "Claude Free 网页、桌面与移动端",
-            "summary": "Claude 官方定价页提供 $0 的 Free 套餐，可用网页版、桌面端和移动端进行对话。",
-            "howTo": "登录 Claude 并选择 Free 套餐，在网页、桌面或移动应用中使用聊天、文件分析和代码辅助。",
-            "impact": "可用于阅读材料梳理、英语改写和编程练习；长文本、敏感资料与生成结论应按隐私政策和核查要求处理。",
-            "free": "官方标价为 $0，免费使用设有每 5 小时及每周的有限用量；精确配额、地区和年龄限制官方未说明。",
-            "category": "免费 AI 助手",
+            "event": "GitHub Copilot Free 免费使用",
+            "summary": "GitHub 官方列出面向个人的 Copilot Free 计划，可在支持的编辑器和应用中免费使用部分 Copilot 功能，不需要先付费订阅。",
+            "howTo": "使用 GitHub 帐号登录并打开 Copilot 产品或 GitHub 支持的编辑器，选择 Free 计划；触发补全或聊天前先查看账户中的剩余配额。",
+            "impact": "适合课程编程、调试和代码解释练习；仍需人工审查生成代码、许可证和安全问题。",
+            "free": "官方列出 Free 计划及有限月度配额，但精确地区、年龄资格、补全与聊天配额及功能差异官方未统一说明。",
+            "category": "免费 AI 编程助手",
             "source": {
-              "name": "Claude 官方定价页",
+              "name": "GitHub Copilot 官方套餐页",
               "published": "官方未说明",
-              "url": "https://claude.com/pricing"
+              "url": "https://github.com/features/copilot/plans"
             }
           },
           {
@@ -114,16 +114,29 @@ window.BRIEFING_DATA = {
             }
           },
           {
-            "event": "Hugging Face 开放模型与公共存储访问",
-            "summary": "Hugging Face 官方提供公开模型、数据集和免费的公共仓库存储入口，可直接在网页或命令行访问和分发开源资源。",
-            "howTo": "注册 Hugging Face 帐号，在 Models 或 Datasets 中搜索公开资源，并阅读每个资源的许可、模型卡或数据卡后下载或加载。",
-            "impact": "学生可寻找论文复现所需模型、公开数据集和免费托管演示；发布前需核对许可证、数据来源和个人隐私。",
-            "free": "官方提供公共仓库和公开资源；精确免费存储容量、推理配额、地区限制和付费升级条件官方未统一说明。",
-            "category": "免费开源 AI 资源",
+            "event": "Google Colab 免费云端 Notebook",
+            "summary": "Google Colab 提供浏览器内运行 Python Notebook 的免费入口，可挂载存储、连接公开数据并运行机器学习和分析任务。",
+            "howTo": "登录 Google 帐号，打开 Colab 新建 Notebook，选择免费的 CPU 运行时，上传或挂载数据并执行代码。",
+            "impact": "适合课程数据分析、机器学习实验和论文复现；可先用免费资源验证方案，再评估是否需要付费资源。",
+            "free": "官方提供免费版入口；空闲容量、GPU/TPU 可用性、会话时长、配额和地区限制官方未统一说明。",
+            "category": "免费数据与计算工具",
             "source": {
-              "name": "Hugging Face 官方定价页",
+              "name": "Google Colab 官方页面",
               "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
+              "url": "https://colab.research.google.com/"
+            }
+          },
+          {
+            "event": "Claude Free 网页、桌面与移动端",
+            "summary": "Claude 官方定价页列出 $0 的 Free 套餐，可在网页、桌面和移动端使用聊天及相关功能。",
+            "howTo": "登录 Claude并选择 Free，在网页、桌面或移动应用中整理材料、改写文本和进行代码练习。",
+            "impact": "适合阅读摘要、英语改写和编程入门；敏感资料、生成结论与引用仍须人工核验。",
+            "free": "官方标价为 $0；免费使用有有限配额，精确地区、年龄限制和配额官方未说明。",
+            "category": "免费 AI 助手",
+            "source": {
+              "name": "Claude 官方定价页",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
             }
           }
         ]
@@ -131,341 +144,228 @@ window.BRIEFING_DATA = {
       "english": {
         "articles": [
           {
-            "title": "Growing health inequalities in England cost £100bn a year, Marmot review finds",
+            "title": "This California city already had a soda tax. Voters just agreed to double it",
+            "source": "NPR",
+            "published": "2026-12-10",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
+            "readingTime": 8,
+            "topic": "economics, health and public policy",
+            "summary": "文章以伯克利市中学生购买含糖饮料的消费选择为切入点，报道选民决定把既有苏打税从每 12盎司含糖饮料 12 美分提高到 24 美分。支持者援引研究称，提高价格和牙科、健康与营养教育的组合可降低糖摄入、改善体重、口腔健康和妊娠结果；反对者则认为罚款性税收最重要的效果是伤害家庭预算和商铺经营。文章进而说明税收收入的一半用于低收入社区的健康与牙科服务，另一半用于公立学校营养课和种植园；结论呈现的是一种政策权衡：公共健康收益、税收再分配和消费者负担并存。",
+            "reason": [
+              "主题同时涉及健康、消费、地方税收和教育，符合考研英语常见的社会经济议题。",
+              "文章以个人购买场景进入，再用健康研究、企业反对和税收用途展开，形成清晰的总分结构。",
+              "阅读理解可考查税收目的、证据支持程度、两方立场及健康政策与经济负担的关系。",
+              "重点词汇集中在 taxation、sugar consumption、behavior change、revenue 和 public health。",
+              "写作可借鉴用具体个体、量化税额和多方证据说明政策实施中的收益与代价。"
+            ],
+            "vocabulary": [
+              {
+                "word": "penalize",
+                "phonetic": "/ˈpiːnəlaɪz/",
+                "part": "v.",
+                "translation": "处罚；以罚款方式施压"
+              },
+              {
+                "word": "proponent",
+                "phonetic": "/prəˈpəʊnənt/",
+                "part": "n.",
+                "translation": "支持者；倡导者"
+              },
+              {
+                "word": "intake",
+                "phonetic": "/ˈɪnteɪk/",
+                "part": "n.",
+                "translation": "摄入量"
+              },
+              {
+                "word": "oral health",
+                "phonetic": "/ˈɔːrəl helθ/",
+                "part": "n.",
+                "translation": "口腔健康"
+              },
+              {
+                "word": "revenue",
+                "phonetic": "/ˈrevənjuː/",
+                "part": "n.",
+                "translation": "财政收入；收益"
+              },
+              {
+                "word": "low-income",
+                "phonetic": "/ləʊ ˈɪnkʌm/",
+                "part": "adj.",
+                "translation": "低收入的"
+              },
+              {
+                "word": "behavior change",
+                "phonetic": "/bɪˈheɪvjə tʃeɪndʒ/",
+                "part": "n.",
+                "translation": "行为改变"
+              },
+              {
+                "word": "affordability",
+                "phonetic": "/əˌfɔːdəˈbɪləti/",
+                "part": "n.",
+                "translation": "可负担性"
+              },
+              {
+                "word": "initiative",
+                "phonetic": "/ɪˈnɪʃətɪv/",
+                "part": "n.",
+                "translation": "提案；倡议"
+              },
+              {
+                "word": "constrain",
+                "phonetic": "/kənˈstreɪn/",
+                "part": "v.",
+                "translation": "限制；约束"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Kopman said his purchase was driven by the caffeine content, but he was hit with some sticker shock when he looked at how much sugar was in it.",
+                "analysis": [
+                  "主干是 Kopman said his purchase was driven...，后接宾语从句表达他购买饮料的动因。",
+                  "but 引出转折，由关注咖啡因转向被糖含量的具体数字震惊。",
+                  "when 引导时间从句，说明消费者发现糖含量这一动作发生的节点。",
+                  "sticker shock 是习语，表示价格或数字超出预期，衬托个人预算压力。",
+                  "句式可用于把抽象政策影响落到一个具体受众身上。"
+                ],
+                "translation": "科普曼说促使他购买这罐饮料的是咖啡因含量，但他看到其中的糖含量时，还是感到相当震惊。"
+              },
+              {
+                "original": "This kind of behavior change is exactly the outcome proponents of soda taxes hope for.",
+                "analysis": [
+                  "主干是 behavior change is exactly the outcome，强调政策支持者的预期目标。",
+                  "This kind of 指向前文学生表示会更少购买苏打饮料这一具体行为。",
+                  "proponents of soda taxes 是名词短语，说明政策支持者的身份。",
+                  "hope for 是及物介词搭配，后接 outcome，表现目标而非已证实事实。",
+                  "该句适合区分政策的预期效果与现实成效。"
+                ],
+                "translation": "这种行为改变正是苏打税支持者所期待的结果。"
+              },
+              {
+                "original": "Education is more important than penalizing.",
+                "analysis": [
+                  "主干是 Education is more important，使用比较结构直接表达反对税收的立场。",
+                  "than penalizing 中动名词作比较对象，省略具体施罚主体。",
+                  "句中将教育与惩罚性收费并列比较，突出政策手段的优先选择。",
+                  "该观点与前文支持税收营收用于教育形成观点交叉，而非单向论证。",
+                  "句式适合写作中提出以支持性措施替代惩罚性措施。"
+                ],
+                "translation": "教育比处罚更重要。"
+              }
+            ]
+          },
+          {
+            "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
             "source": "The Guardian",
-            "published": "2026-12-07",
-            "url": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review",
-            "readingTime": 8,
-            "topic": "health and society",
-            "summary": "文章报道英国健康不平等持续扩大的最新 Marmot 报告。报告以英格兰各地区的预期寿命和健康寿命为证据，指出贫困地区自 2012 年以来健康状况恶化，而富裕地区有所改善；收入、教育、住房等社会决定因素被视为核心原因。文章不仅计算健康差距，还估算不平等给公共服务和税收带来的额外成本，指出英国与其他经合组织国家相比处于后列。结论认为，若不改变社会与经济条件，健康差距及由此产生的财政负担将继续扩大。",
+            "published": "2026-12-10",
+            "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+            "readingTime": 9,
+            "topic": "culture, consumer protection and environment",
+            "summary": "调查报道指出，多家国际时尚零售商将真实鸵鸟羽毛标注为人造羽毛出售，使消费者误以为产品不涉及动物屠宰或活拔羽毛。报道引用调查和动物保护组织的证据，描述鸵鸟被戴袋罩住、羽毛被拔下以及部分长期用于羽毛贸易的养殖流程；部分零售商已下架商品或表示正在核查，行业组织则承认问题并暂停某场认证。文章还引用产品标签的民意调查和南非羽毛出口数据，说明标签透明度不仅是信息准确问题，也关系到动物福利、消费者选择和全球供应链责任。",
             "reason": [
-              "主题是健康、教育、住房与区域差距的交织，符合社会与公共政策考试常见议题。",
-              "文章先给出报告结论，再用地区、时间序列、国际排名和财政成本分层论证，结构清楚。",
-              "阅读理解可考查统计数字的作用、social determinants 的含义及作者对政策不作为的评价。",
-              "重点词汇包括 inequality、deprivation、affluent、determinants、equanimity 和 expectancy。",
-              "写作可借鉴用多组数据支撑“问题不只是医疗资源不足”的论点，并区分相关性与因果关系。"
+              "主题联系时尚消费、动物福利、商业透明与供应链监管，具有较强现实和写作价值。",
+              "文章先展示调查结论，再用零售商、动物组织、行业机构和民调分层论证。",
+              "阅读理解可考查误导性标签的影响、证据来源、各方立场和零售责任。",
+              "重点词汇包括 live plucking、nonconformity、transparent labelling、misleading和supply chain。",
+              "写作可借鉴用调查数据、权威机构和受影响群体共同支撑消费者保护论点。"
             ],
             "vocabulary": [
               {
-                "word": "inequality",
-                "phonetic": "/ˌɪnɪˈkwɒləti/",
-                "part": "n.",
-                "translation": "不平等；不公平"
-              },
-              {
-                "word": "deprivation",
-                "phonetic": "/ˌdeprɪˈveɪʃən/",
-                "part": "n.",
-                "translation": "剥夺；贫困匮乏"
-              },
-              {
-                "word": "affluent",
-                "phonetic": "/ˈæfluənt/",
+                "word": "embellished",
+                "phonetic": "/ɪmˈbelɪʃt/",
                 "part": "adj.",
-                "translation": "富裕的"
+                "translation": "有装饰的"
               },
               {
-                "word": "determinants",
-                "phonetic": "/dɪˈtɜːmɪnants/",
+                "word": "live plucking",
+                "phonetic": "/laɪv ˈplʌkɪŋ/",
                 "part": "n.",
-                "translation": "决定因素"
+                "translation": "活拔羽毛"
               },
               {
-                "word": "life expectancy",
-                "phonetic": "/laɪf ɪkˈspektənsi/",
-                "part": "n.",
-                "translation": "预期寿命"
-              },
-              {
-                "word": "healthy life expectancy",
-                "phonetic": "/ˈhelθi laɪf ɪkˈspektənsi/",
-                "part": "n.",
-                "translation": "健康预期寿命"
-              },
-              {
-                "word": "equanimity",
-                "phonetic": "/ˌekwəˈnɪməti/",
-                "part": "n.",
-                "translation": "平静；镇定"
-              },
-              {
-                "word": "adverse",
-                "phonetic": "/ˈædvɜːs/",
+                "word": "misleading",
+                "phonetic": "/ˌmɪsˈliːdɪŋ/",
                 "part": "adj.",
-                "translation": "不利的；有害的"
+                "translation": "误导性的"
               },
               {
-                "word": "persisting",
-                "phonetic": "/pəˈsɪstɪŋ/",
-                "part": "adj.",
-                "translation": "持续存在的"
-              },
-              {
-                "word": "wake-up call",
-                "phonetic": "/ˈweɪk ʌp kɔːl/",
+                "word": "certification",
+                "phonetic": "/ˌsɜːtɪfɪˈkeɪʃən/",
                 "part": "n.",
-                "translation": "警示；警醒"
+                "translation": "认证；证明"
+              },
+              {
+                "word": "supply chain",
+                "phonetic": "/səˈplaɪ tʃeɪn/",
+                "part": "n.",
+                "translation": "供应链"
+              },
+              {
+                "word": "disclose",
+                "phonetic": "/dɪsˈkləʊz/",
+                "part": "v.",
+                "translation": "披露；公开"
+              },
+              {
+                "word": "nonconformity",
+                "phonetic": "/ˌnɒnkənˈfɔːməti/",
+                "part": "n.",
+                "translation": "不符合项；违规行为"
+              },
+              {
+                "word": "regulation",
+                "phonetic": "/ˌreɡjuˈleɪʃən/",
+                "part": "n.",
+                "translation": "规章；监管规则"
+              },
+              {
+                "word": "welfare",
+                "phonetic": "/ˈwelfeər/",
+                "part": "n.",
+                "translation": "福利；健康状况"
+              },
+              {
+                "word": "labelling",
+                "phonetic": "/ˈleɪbəlɪŋ/",
+                "part": "n.",
+                "translation": "标签标识"
               }
             ],
             "sentences": [
               {
-                "original": "The review, which is the third in-depth report analysing the country’s health by Prof Michael Marmot, has found there to be “persisting” inequalities in the wider determinants of health.",
+                "original": "Seven leading fashion retailers have been selling products made with real ostrich feathers labelled as fake.",
                 "analysis": [
-                  "主干是 The review has found there to be inequalities，which 引导非限定定语从句说明报告身份。",
-                  "third in-depth report 是报告的系列位置，强化结论并非孤立判断。",
-                  "wider determinants of health 指收入、教育、住房等更广泛因素。",
-                  "引号中的 persisting 表示不平等具有持续性，而非偶发现象。",
-                  "句型适合引用权威报告并概括报告所确认的核心发现。"
+                  "主干是 retailers have been selling products，使用现在完成进行时强调持续性。",
+                  "Seven leading fashion retailers 是主体限定词，既点明规模又保持对报道范围的明确。",
+                  "made with real ostrich feathers 是过去分词短语，说明产品材质来源。",
+                  "labelled as fake 是非限制性补充，揭示虚假标签与真实材质的矛盾。",
+                  "句式适合新闻导语中以数字和矛盾事实概括调查结论。"
                 ],
-                "translation": "这份由迈克尔·马尔莫特教授主持的系列第三份深度报告发现，健康的更广泛决定因素中仍存在持续的不平等。"
+                "translation": "调查发现，七家大型时尚零售商一直在出售标注为人造羽毛、实际却是真鸵鸟羽毛的产品。"
               },
               {
-                "original": "Life expectancy has fallen in the most deprived areas of every English region outside London since 2012.",
+                "original": "If a major global retailer cannot distinguish a real ostrich feather from a synthetic one, it has no way of knowing how ostriches are treated in its supply chain.",
                 "analysis": [
-                  "主干是 Life expectancy has fallen，使用现在完成时强调从 2012 年以来的变化。",
-                  "the most deprived areas 是范围限定词，具体到最贫困地区。",
-                  "of every English region outside London 划定地理范围，避免将结论概化为全英国。",
-                  "since 2012 提供起始时间，便于分析趋势而非静态差距。",
-                  "该句可用于考查研究结果与区域、时间限定之间的关系。"
+                  "首句由 If 引导条件从句，提出零售商连真伪羽毛都无法识别的前提。",
+                  "主句中的 no way of knowing 是否定结果，强调供应链透明度的缺口。",
+                  "distinguish ... from 是固定搭配，突出真假识别能力不足。",
+                  "从句和主句形成因果链，显示标签问题会延伸为动物福利监管问题。",
+                  "句中可用于写作中论证形式合规不能替代实质供应链管理。"
                 ],
-                "translation": "自 2012 年以来，伦敦以外英格兰所有地区中最贫困地区的预期寿命都有所下降。"
+                "translation": "如果一家大型全球零售商无法区分真正的鸵鸟羽毛与合成羽毛，它就无法知道供应链中的鸵鸟受到何种待遇。"
               },
               {
-                "original": "We can’t contemplate with equanimity a nation whose health is getting worse because of adverse economic and social conditions.",
+                "original": "This misleading labelling denies them the opportunity to shop in alignment with their values.",
                 "analysis": [
-                  "主干是 We can’t contemplate a nation，否定词表达强烈的不容接受。",
-                  "with equanimity 作方式状语，表示无法平静旁观。",
-                  "whose health is getting worse 是 nation 的定语从句，说明国家状态。",
-                  "because of adverse economic and social conditions 引出恶化原因。",
-                  "句中把健康恶化归于经济与社会条件，适合写作中论证结构性政策因素。"
+                  "主干是 labelling denies them the opportunity，动词 deny 后接双宾语结构。",
+                  "misleading 是前置修饰语，明确标签信息的不准确性质。",
+                  "shop in alignment with their values 表达消费者按个人伦理选择商品的权利。",
+                  "them 指前文关心动物保护的消费者，体现文章的人物视角。",
+                  "句式可用于把商业误导与消费者自主选择权联系起来。"
                 ],
-                "translation": "面对一个因不利经济和社会条件而健康状况日益恶化的国家，我们无法心平气和地袖手旁观。"
-              }
-            ]
-          },
-          {
-            "title": "More universities at risk of going bust, report says",
-            "source": "BBC News",
-            "published": "2026-12-09",
-            "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
-            "readingTime": 8,
-            "topic": "education and economics",
-            "summary": "文章报道英国国家审计署对高等教育机构财务风险的最新评估：约 73 所院校处于短期或中期退出风险，15 所可能在未来一年倒闭，涉及约 44,000 名学生。报道回顾学费冻结、国际学生下降、新收费调整和国际学生附加费等财政压力，并说明政府虽采取提高学费等措施，却仍需为院校倒闭制定学生转学、课程结业和退款预案。结尾指出学生可能仍须偿还贷款，即使无法继续学业，因此透明度、应急计划和学生权益保护成为关键争议。",
-            "reason": [
-              "主题把高校倒闭、学费、国际学生和学生权益结合，是教育经济类常见议题。",
-              "文章先用审计机构数据概括风险，再追溯财政原因，最后指出应急措施和学生保障缺口。",
-              "阅读理解可考查比例数字、market exit 的含义、信息公开与传言风险，以及倒闭时学生的责任。",
-              "抽象词汇包括 financial strain、contingency、capacity constraints、reputational risk 和 liability。",
-              "写作可借鉴以机构报告为权威依据，再用受影响群体的权益问题补充政策论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "market exit",
-                "phonetic": "/ˈmɑːkɪt ˈeksɪt/",
-                "part": "n.",
-                "translation": "退出市场；机构停止运营"
-              },
-              {
-                "word": "institution",
-                "phonetic": "/ˌɪnstɪˈtuːʃən/",
-                "part": "n.",
-                "translation": "机构；院校"
-              },
-              {
-                "word": "financial strain",
-                "phonetic": "/faɪˈnænʃəl streɪn/",
-                "part": "n.",
-                "translation": "财政压力"
-              },
-              {
-                "word": "contingency plan",
-                "phonetic": "/kənˈtɪndʒənsi plæn/",
-                "part": "n.",
-                "translation": "应急计划"
-              },
-              {
-                "word": "liability",
-                "phonetic": "/ˌlaɪəˈbɪləti/",
-                "part": "n.",
-                "translation": "责任；负债"
-              },
-              {
-                "word": "reputational risk",
-                "phonetic": "/ˌrepjuˈteɪʃənəl rɪsk/",
-                "part": "n.",
-                "translation": "声誉风险"
-              },
-              {
-                "word": "capacity constraint",
-                "phonetic": "/kəˈpæsəti kənˈstreɪnt/",
-                "part": "n.",
-                "translation": "能力或接纳容量限制"
-              },
-              {
-                "word": "transfer",
-                "phonetic": "/trænsˈfɜːr/",
-                "part": "v./n.",
-                "translation": "转学；转移"
-              },
-              {
-                "word": "transparency",
-                "phonetic": "/trænsˈpærənsi/",
-                "part": "n.",
-                "translation": "透明度"
-              },
-              {
-                "word": "principal risk",
-                "phonetic": "/ˈprɪnsɪpəl rɪsk/",
-                "part": "n.",
-                "translation": "主要风险"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The National Audit Office (NAO) says 44,000 students are at institutions that could fold within a year.",
-                "analysis": [
-                  "主干是 the NAO says，后接从句描述受影响学生人数。",
-                  "44,000 是具体量化，增强审计报告结论的说服力。",
-                  "at institutions 表示学生所在院校，而非审计机构直接拥有这些学生。",
-                  "could fold within a year 使用 could 表示风险和不确定性，不是必然倒闭。",
-                  "句式适合引用权威机构并把宏观风险落到具体受影响人数。"
-                ],
-                "translation": "国家审计署表示，有 44,000 名学生就读的院校可能在一年内倒闭。"
-              },
-              {
-                "original": "The NAO identified 73 higher education institutions at risk of market exit in the short to medium term.",
-                "analysis": [
-                  "主干是 the NAO identified institutions，谓语突出正式调查识别。",
-                  "73 和 short to medium term 分别限定数量和时间范围。",
-                  "at risk of market exit 是名词机构面临退出市场的状态。",
-                  "higher education institutions 是正式而较宽泛的主体。",
-                  "该句适合考试中概括数据类新闻的核心发现。"
-                ],
-                "translation": "国家审计署确认，73 所高等教育机构处于短期到中期退出市场的风险中。"
-              },
-              {
-                "original": "The report called on the DfE to address barriers that would prevent students from continuing their studies or transferring elsewhere.",
-                "analysis": [
-                  "主干是 the report called on the DfE to address barriers。",
-                  "barriers 后接 that 从句，说明这些障碍的具体影响。",
-                  "would prevent 表示假设性后果，适合描述若应急措施不足可能发生的问题。",
-                  "continuing their studies 与 transferring elsewhere 是并列解决方案。",
-                  "句式可用于写作中提出政策机构应消除的具体制度障碍。"
-                ],
-                "translation": "报告呼吁教育部解决那些会阻碍学生继续学业或转到其他院校的障碍。"
-              }
-            ]
-          },
-          {
-            "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-            "source": "BBC News",
-            "published": "2026-12-09",
-            "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
-            "readingTime": 8,
-            "topic": "environment and public infrastructure",
-            "summary": "文章调查伦敦泰晤士超级下水道工程的实际效果。工程声称已把中段河流的污水排放减少 86%，但 BBC 获得的一年监测数据显示，多处仍出现高浓度大肠杆菌，其中最高记录远超英国环境署的游泳安全参考线。Tideway 公司承认河段可能有短时污染峰值，并将部分原因归于上游和其他排放源；环保组织则认为河流健康仍令人担忧。文章通过工程容量、监测方法和利益相关方解释，呈现基础设施成效、独立测量与污染责任归属之间的争议。",
-            "reason": [
-              "主题是环境基础设施、污水治理和公共利益，适合考查政策成效与证据之间的张力。",
-              "文章先展示工程宣称，再用独立检测质疑结果，之后呈现运营方、监管标准和环保组织的解释。",
-              "阅读理解可考查统计数字、污染源归因、claims 与 evidence 的关系，以及相对改善与绝对安全的区别。",
-              "重点词汇包括 raw sewage、discharges、bacteria、contaminated、infrastructure 和 spike。",
-              "写作可借鉴用独立数据、官方回应和第三方评论构成三方论证，避免把任何单一数字绝对化。"
-            ],
-            "vocabulary": [
-              {
-                "word": "raw sewage",
-                "phonetic": "/rɔː ˈsuːɪdʒ/",
-                "part": "n.",
-                "translation": "未经处理的污水"
-              },
-              {
-                "word": "discharge",
-                "phonetic": "/ˈdɪstʃɑːdʒ/",
-                "part": "n.",
-                "translation": "排放物；排放"
-              },
-              {
-                "word": "E. coli",
-                "phonetic": "/ˌiː ˈkəʊlaɪ/",
-                "part": "n.",
-                "translation": "大肠杆菌"
-              },
-              {
-                "word": "contaminated",
-                "phonetic": "/kənˈtæmɪneɪtɪd/",
-                "part": "adj.",
-                "translation": "受污染的"
-              },
-              {
-                "word": "outflow",
-                "phonetic": "/ˈaʊtfləʊ/",
-                "part": "n.",
-                "translation": "流出物；排放口"
-              },
-              {
-                "word": "infrastructure",
-                "phonetic": "/ˈɪnfrəˌstrʌktʃər/",
-                "part": "n.",
-                "translation": "基础设施"
-              },
-              {
-                "word": "spike",
-                "phonetic": "/spaɪk/",
-                "part": "n.",
-                "translation": "突然峰值"
-              },
-              {
-                "word": "colony",
-                "phonetic": "/ˈkɒləni/",
-                "part": "n.",
-                "translation": "菌落；群体"
-              },
-              {
-                "word": "concentration",
-                "phonetic": "/ˌkɒnsənˈtreɪʃən/",
-                "part": "n.",
-                "translation": "浓度"
-              },
-              {
-                "word": "upstream",
-                "phonetic": "/ˌʌpˈstriːm/",
-                "part": "adv./adj.",
-                "translation": "上游的；溯河而上"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The Thames Tideway tunnel was built to capture and store raw sewage from 34 outflows before they spill into the river.",
-                "analysis": [
-                  "主干是 the tunnel was built to capture and store sewage，was built 表被动语态。",
-                  "from 34 outflows 说明工程服务的排放口数量。",
-                  "before they spill into the river 是时间状语从句，强调拦截污水的时机。",
-                  "raw sewage 表示未经处理的污水，突出工程设计目标。",
-                  "句中可用于概述基础设施的原始目的和技术作用。"
-                ],
-                "translation": "泰晤士 Tideway 隧道的建造目的是在未经处理的污水从 34 个排放口流入河中之前，将其截留和储存。"
-              },
-              {
-                "original": "But test results shared with the BBC this week show there are still high levels of E. coli being regularly found in the water.",
-                "analysis": [
-                  "But 引出与前文工程成果宣称相反的证据。",
-                  "test results shared with the BBC 表明数据来源是新闻机构获得的独立或第三方检测。",
-                  "there are still high levels 使用仍然强调问题没有消除。",
-                  "being regularly found 为进行时被动结构，突出污染反复出现。",
-                  "句子是典型的“官方宣称—独立证据”的转折句型。"
-                ],
-                "translation": "但本周与 BBC 分享的检测结果表明，水中仍能经常检测到高浓度的大肠杆菌。"
-              },
-              {
-                "original": "Testing for E.coli is one of the best ways to assess the amount of sewage getting into the water.",
-                "analysis": [
-                  "主干是 Testing is one of the best ways，强调检测方法的重要性。",
-                  "to assess 引出检测的目的，而非检测本身。",
-                  "the amount of sewage getting into the water 是目的宾语。",
-                  "one of the best ways 是有限度比较，不是绝对唯一方法。",
-                  "该句适合解释监测指标如何支持环境治理结论。"
-                ],
-                "translation": "检测大肠杆菌是评估污水进入河水数量的最佳方法之一。"
+                "translation": "这种误导性标签剥夺了消费者根据自身价值观进行购物选择的机会。"
               }
             ]
           }
