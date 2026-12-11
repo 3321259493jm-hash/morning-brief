@@ -1,6 +1,390 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-10T11:10:57+08:00",
+  "updatedAt": "2026-12-11T19:58:00+08:00",
   "issues": [
+    {
+      "date": "2026-12-11",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 Copilot 工具编排与图像生成，以及 Gemini 的应用连接和图像创作能力；配额与地区限制以官方页面为准。",
+        "updates": [
+          {
+            "event": "GitHub Copilot 支持“程序化工具调用”公开预览",
+            "summary": "GitHub 为 Copilot CLI、Copilot 应用、VS Code 和 Copilot SDK 增加程序化工具调用。模型可写短 JavaScript 程序，通过 run_program 串联工具、循环处理项目并过滤大量结果，减少每次工具调用后的模型往返。",
+            "howTo": "在 CLI 运行 /settings programmaticToolCalling on 后重启；应用需 v1.7.0+ 并开启 Settings → Experimental；VS Code 需开启 chat.copilot.programmaticToolCalling.enabled；SDK 需设置 tools.programmaticToolCalling.enabled。",
+            "impact": "学生处理批量文件、聚合项目数据或多步代码任务时，可减少中间回复和上下文噪声，但仍需逐项核对权限提示、代码逻辑和程序输出。",
+            "free": "公开预览适用于所有 GitHub Copilot 计划，企业和商业组织需遵循现有组织策略；官方未说明配额、地区、版本覆盖之外的额外费用。",
+            "category": "GitHub Copilot 工具编排",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-10",
+              "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+            }
+          },
+          {
+            "event": "GitHub Copilot 图像生成功能正式上线",
+            "summary": "Copilot 图像生成现已 GA，可在聊天中描述需求生成项目用图，预览并反复修改，保存到项目；生成内容使用 GPT Image 2.5 Flare，也可选择显示“Made with AI”水印。",
+            "howTo": "在 Copilot Pro、Pro+、Business 或 Enterprise 中打开 VS Code、Copilot 应用、CLI、或 github.com 的 Copilot 会话，在聊天里描述原型图、README 插图等需求并迭代修改。",
+            "impact": "课程海报、原型图和 README 配图可直接在开发工作流中生成和微调，适合快速展示；仍需核对文字、版权来源和图像准确性。",
+            "free": "可用账户限于 Copilot Pro、Pro+、Business 或 Enterprise；图像生成与模型会话分开计费并消耗 AI credits，精确配额、地区及每账号是否另收费官方未说明。",
+            "category": "Copilot 图像生成",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-10",
+              "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+            }
+          },
+          {
+            "event": "Gemini 新增 70 多个应用连接能力",
+            "summary": "Gemini 可连接日程、待办、会议纪要、域名、商店、健康和药价等应用，用户无需逐个切换即可下达日常任务；新增工具包括 any.do、ReadAI、GoDaddy、Hublocal、Calm 和 Cost Plus Drugs。",
+            "howTo": "在 Gemini 设置中连接可用应用，或在聊天中输入 @ 或直接写出应用名下达任务；Apple Health 等健康应用接入即将面向 Gemini app 和 Search 推出。",
+            "impact": "学生可集中安排日程、整理会议、比对药价或检查项目域名，但涉及健康、药品和日程决策时应核对官方来源，不应将模型结果视为专业诊断。",
+            "free": "官方称当前已上线应用连接并列出支持类别，但未说明免费或付费用户资格、地区、应用数据权限配额或每项连接的费用。",
+            "category": "Gemini 应用连接",
+            "source": {
+              "name": "Google Gemini 官方博客",
+              "published": "2026-12-10",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+            }
+          },
+          {
+            "event": "Google Flow 接入 Nano Banana 3 与新图像编辑器",
+            "summary": "Nano Banana 3 已进入 Google Flow，新增精确对象选择、自然透明、层分离、批量编辑和多轮一致性；可按 1K/2K 原生生成、下载透明 PNG 并放大到 8K。",
+            "howTo": "登录支持的 Google Flow 页面，选择 Nano Banana 3、上传最多 14 张参考图或使用 Style Packs，在交互式编辑器中分离图层、调整文字、颜色或批量编辑最多 5 张图。",
+            "impact": "适合课程海报、产品展示和短片分镜快速迭代；透明背景、层分离和文字控制可减少后期重复工作，最终版仍需核对版权和事实标识。",
+            "free": "官方未说明 Google Flow 中使用 Nano Banana 3 的免费额度、地区、账号资格、最大生成次数或是否需付费。",
+            "category": "Gemini 图像创作",
+            "source": {
+              "name": "Google 官方博客",
+              "published": "2026-12-08",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "Gemini Free 月度免费使用",
+            "summary": "Gemini 官方订阅页列出 Free 套餐，价格为每月 $0，可用 Google 帐号进行日常提问、写作和创意构思。",
+            "howTo": "登录 gemini.google，选择 Free 套餐，在网页或官方应用中提交提问、改写和创意任务。",
+            "impact": "适合学生做初稿、概念解释和作业提纲；事实、公式和引用仍需回到可靠来源核验。",
+            "free": "官方列出 $0/月及需 Google 帐号；精确免费配额、地区、年龄限制、模型与功能限制官方未说明。",
+            "category": "免费 AI 助手",
+            "source": {
+              "name": "Gemini 官方订阅页",
+              "published": "官方未说明",
+              "url": "https://gemini.google/subscriptions/"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 免费套餐",
+            "summary": "GitHub 官方套餐页列出面向个人的 Copilot Free，可在支持的编辑器和应用中使用部分 Copilot 功能，无需先付费订阅。",
+            "howTo": "使用 GitHub 帐号登录 Copilot 产品或支持 Copilot 的编辑器，选择 Free，并在触发补全或聊天前查看账户配额。",
+            "impact": "适合课程编程、调试和代码解释练习；生成代码仍需人工审查安全、许可证和可维护性。",
+            "free": "官方列出 Free 及有限月度配额；精确地区、资格、补全与聊天配额及功能差异官方未统一说明。",
+            "category": "免费 AI 编程助手",
+            "source": {
+              "name": "GitHub Copilot 官方套餐页",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 为通过审核的学生提供 Student Developer Pack，可逐项领取合作伙伴开发工具、学习资源和云端权益。",
+            "howTo": "访问 GitHub Education 的 Student Developer Pack 页面，用符合年满要求的 GitHub 帐号提交学生身份，经审核通过后领取权益。",
+            "impact": "适合课程项目、竞赛和作品集，把版本控制、云部署、域名和开发服务整合进项目。",
+            "free": "官方面向通过资格审核的学生；具体地区、时限、每项额度、到期规则和年龄要求官方未统一说明。",
+            "category": "verified student / education benefit",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Claude Free 网页、桌面与移动端",
+            "summary": "Claude 官方定价页列出 $0 的 Free 套餐，可在网页、桌面和移动端使用聊天与相关功能。",
+            "howTo": "注册或登录 Claude并选择 Free，在网页、桌面或移动应用中整理材料、改写文本和进行代码练习。",
+            "impact": "适合阅读摘要、英语改写和编程入门；敏感资料、生成结论与引用仍须人工核验。",
+            "free": "官方标价为 $0；免费使用有有限配额，精确地区、年龄限制和配额官方未说明。",
+            "category": "免费 AI 助手",
+            "source": {
+              "name": "Claude 官方定价页",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "Notion Free 免费个人版",
+            "summary": "Notion 官方定价页列出 Free 计划，面向个人可创建笔记、任务、数据库和协作页面。",
+            "howTo": "注册 Notion 帐号并选择 Free，在网页或应用中新建课程笔记、阅读清单或项目看板。",
+            "impact": "适合学生整理讲义、论文资料和小组任务；多人协作、文件上传和高级功能是否够用需看账号内限制。",
+            "free": "官方列出 $0 的 Free 计划；精确地区、块内容、文件上传、成员上限和功能配额官方未统一说明。",
+            "category": "免费学习与知识管理工具",
+            "source": {
+              "name": "Notion 官方定价页",
+              "published": "官方未说明",
+              "url": "https://www.notion.com/pricing"
+            }
+          },
+          {
+            "event": "Google Colab 免费云端 Notebook",
+            "summary": "Google Colab 官方提供浏览器内运行 Python Notebook 的入口，可挂载数据、保存文件并运行机器学习和分析任务。",
+            "howTo": "登录 Google 帐号，打开 Colab 新建 Notebook，选择可用运行时，上传或挂载公开数据并执行代码。",
+            "impact": "适合课程数据分析、机器学习实验和论文复现，可先用免费资源验证方案再评估付费资源。",
+            "free": "官方提供免费版入口；GPU/TPU 可用性、空闲容量、会话时长、配额和地区限制官方未统一说明。",
+            "category": "免费数据与计算工具",
+            "source": {
+              "name": "Google Colab 官方页面",
+              "published": "官方未说明",
+              "url": "https://colab.research.google.com/"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放模型权重",
+            "summary": "DeepSeek 官方发布 DeepSeek-R1 模型权重，Hugging Face 模型卡标注 MIT License，可下载用于兼容环境的研究或应用开发。",
+            "howTo": "在 Hugging Face 官方 DeepSeek-R1 模型卡下载权重或使用兼容推理库加载，部署前阅读模型卡与 MIT License。",
+            "impact": "适合在课程中比较推理模型、做本地化实验或研究资源使用；硬件、推理速度、安全限制需自行测定。",
+            "free": "权重和 MIT License 可免费获取；托管推理配额、地区、硬件成本和第三方服务价格官方未说明。",
+            "category": "可下载开放模型权重",
+            "source": {
+              "name": "DeepSeek 官方 Hugging Face 模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "UK economy stalls in October but overall growth robust",
+            "source": "BBC News",
+            "published": "2026-12-11",
+            "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+            "readingTime": 9,
+            "topic": "economics and business",
+            "summary": "本文报道英国经济在十月零增长，而随后三个月仍按季增长0.6%。国家统计局将十月归因于生产和建筑业增长抵消了占主导地位的服务业下降，同时指出 AI 与计算机编程、咨询对三个月表现贡献最大。文章转而比较分析人士、央行和商界对通胀、房地产贷款、能源成本及利率的预测：短期停滞并不等于经济全面失速，但消费者支出可能放缓，央行仍可能进一步加息。结论区分了月度波动与季度韧性，并强调能源冲击、AI 投资和货币政策共同塑造增长前景。",
+            "reason": [
+              "主题属于考研英语常见的宏观经济、产业结构与政策取向。",
+              "文章先给出数据，再通过官方机构、商界分析和政策背景分层解释，逻辑清楚。",
+              "阅读理解可考查月度与季度增长的区别、因果关系、AI 对经济的作用及利率预测。",
+              "词汇重点涉及 stagnate、robust、momentum、inflation、interest rates 与 resilience。",
+              "写作可借鉴用数字、转折词和多方证据平衡短期问题与长期趋势。"
+            ],
+            "vocabulary": [
+              {
+                "word": "stagnate",
+                "phonetic": "/stæɡˈneɪt/",
+                "part": "v.",
+                "translation": "停滞；不发展"
+              },
+              {
+                "word": "robust",
+                "phonetic": "/rəʊˈbʌst/",
+                "part": "adj.",
+                "translation": "强劲的；稳健的"
+              },
+              {
+                "word": "volatile",
+                "phonetic": "/ˈvɒlətaɪl/",
+                "part": "adj.",
+                "translation": "易变的；不稳定的"
+              },
+              {
+                "word": "offset",
+                "phonetic": "/ˈɒfset/",
+                "part": "v.",
+                "translation": "抵消；补偿"
+              },
+              {
+                "word": "momentum",
+                "phonetic": "/məˈmentəm/",
+                "part": "n.",
+                "translation": "势头；动力"
+              },
+              {
+                "word": "subdued",
+                "phonetic": "/səbˈdjuːd/",
+                "part": "adj.",
+                "translation": "低迷的；不活跃的"
+              },
+              {
+                "word": "resilience",
+                "phonetic": "/rɪˈzɪliəns/",
+                "part": "n.",
+                "translation": "韧性；恢复力"
+              },
+              {
+                "word": "inflation",
+                "phonetic": "/ɪnˈfleɪʃən/",
+                "part": "n.",
+                "translation": "通货膨胀"
+              },
+              {
+                "word": "prediction",
+                "phonetic": "/prɪˈdɪkʃən/",
+                "part": "n.",
+                "translation": "预测"
+              },
+              {
+                "word": "temper",
+                "phonetic": "/ˈtempə/",
+                "part": "v.",
+                "translation": "缓和；调节"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The economy saw zero growth in October when a rise in output in the production and construction sectors was offset by a decline in the services sector.",
+                "analysis": [
+                  "主干是 The economy saw zero growth in October。",
+                  "when 引导时间状语从句，说明零增长发生时的产业变化。",
+                  "a rise in output 是生产和建筑业增长，后接介词短语明确行业范围。",
+                  "was offset by a decline 表示增长被服务业下降抵消，体现因果关系。",
+                  "句型可用于说明不同产业如何共同决定总体经济表现。"
+                ],
+                "translation": "十月经济出现零增长，因为生产和建筑部门产出的增长被服务业的下降抵消了。"
+              },
+              {
+                "original": "The economy grew robustly in the latest three months, although the pace eased slightly.",
+                "analysis": [
+                  "主干是 The economy grew robustly。",
+                  "in the latest three months 是时间状语，强调统计周期。",
+                  "although 引出让步从句，承认增长速度略有放缓。",
+                  "robustly 与 slightly eased 的搭配形成强弱对照。",
+                  "该句适合区分总体良好表现与局部放缓。"
+                ],
+                "translation": "最近三个月经济增长强劲，尽管增速略有放缓。"
+              },
+              {
+                "original": "A lot of the UK's solid economic performance is down to AI.",
+                "analysis": [
+                  "主干是 A lot of ... is down to AI。",
+                  "A lot of the UK's solid economic performance 是被归因的总体现象。",
+                  "be down to 表示结果在很大程度上归因于某因素。",
+                  "AI 后文由具体的计算机、咨询和数字服务扩张支撑。",
+                  "句式适合用来表达对某一增长因素或政策成果的归因。"
+                ],
+                "translation": "英国经济表现稳健在很大程度上归因于人工智能。"
+              }
+            ]
+          },
+          {
+            "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+            "source": "BBC News",
+            "published": "2026-12-11",
+            "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
+            "readingTime": 8,
+            "topic": "health and public policy",
+            "summary": "BBC 分析英格兰 120 家医院急诊科的走廊护理数据，发现十一月超过43000名患者在临时走廊或类似设置中等待45分钟以上，半数集中在26家信托机构。诺丁汉大学医院的比例最高；政府承诺两年内消除走廊护理，但多方受访者指出，缺少呼叫铃、护理观察不足和院外支持不足使患者，尤其是老弱和临终者处于不安全状态。文章结合患者个案、医院承诺、监管机构和卫生部回应，呈现的是医院运行压力与患者尊严之间的制度矛盾。",
+            "reason": [
+              "主题涉及公共卫生、老年照护、医疗公平和政府责任，贴合社会政策类考题。",
+              "文章以全国数据进入，再按机构集中度、个人案例和各方回应展开。",
+              "阅读理解可考查数据含义、走廊护理的安全风险、政府承诺和医院责任。",
+              "词汇重点包括 overwhelmed、palliative、dignity、eradicate、support和intervene。",
+              "写作可借鉴用数据、个案和专家观点共同论证公共服务中的制度问题。"
+            ],
+            "vocabulary": [
+              {
+                "word": "concentrate",
+                "phonetic": "/ˈkɒnsəntreɪt/",
+                "part": "v.",
+                "translation": "集中；聚集"
+              },
+              {
+                "word": "inappropriate",
+                "phonetic": "/ˌɪnəˈprəʊpriət/",
+                "part": "adj.",
+                "translation": "不适当的"
+              },
+              {
+                "word": "eradicate",
+                "phonetic": "/ɪˈrædɪkeɪt/",
+                "part": "v.",
+                "translation": "根除；消除"
+              },
+              {
+                "word": "palliative",
+                "phonetic": "/ˈpæliətɪv/",
+                "part": "adj.",
+                "translation": "姑息的；缓解症状的"
+              },
+              {
+                "word": "dignified",
+                "phonetic": "/ˈdɪɡnɪfaɪd/",
+                "part": "adj.",
+                "translation": "有尊严的"
+              },
+              {
+                "word": "acute",
+                "phonetic": "/əˈkjuːt/",
+                "part": "adj.",
+                "translation": "严重的；急性的"
+              },
+              {
+                "word": "vulnerable",
+                "phonetic": "/ˈvʌlnərəbl/",
+                "part": "adj.",
+                "translation": "脆弱的；易受伤害的"
+              },
+              {
+                "word": "intervene",
+                "phonetic": "/ˌɪntəˈviːn/",
+                "part": "v.",
+                "translation": "介入；干预"
+              },
+              {
+                "word": "compassionate",
+                "phonetic": "/kəmˈpæʃənət/",
+                "part": "adj.",
+                "translation": "富有同情心的"
+              },
+              {
+                "word": "intensive",
+                "phonetic": "/ɪnˈtensɪv/",
+                "part": "adj.",
+                "translation": "强化的；密集的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "In November, the services recorded more than 43,000 patients being left in makeshift settings for 45 minutes or longer.",
+                "analysis": [
+                  "主干是 the services recorded more than 43,000 patients。",
+                  "being left in makeshift settings 是现在分词的被动结构，说明患者所处状态。",
+                  "for 45 minutes or longer 是时长状语，强调等待或护理的持续时间。",
+                  "数据和情境共同强化了公共卫生压力的规模。",
+                  "句式适合用具体数字和最低时长描述公共服务问题。"
+                ],
+                "translation": "十一月，各急诊服务记录到超过4.3万名患者在临时场所被滞留45分钟或更久。"
+              },
+              {
+                "original": "It's not something we want in our hospitals, and it isn't right for our patients or for our staff.",
+                "analysis": [
+                  "主干是 It's not something we want，否定医院方面对走廊护理的接受。",
+                  "and 连接第二个否定判断，将不正当性同时施加于患者和员工。",
+                  "形式上重复两次代词和否定，增强道德与责任语气。",
+                  "该句承认问题存在，但没有直接说明根本原因或解决进度。",
+                  "句式可用于区分承认问题与提出有效解决措施。"
+                ],
+                "translation": "这不是我们希望在医院里看到的情况，也不符合患者或工作人员的利益。"
+              },
+              {
+                "original": "Care in these circumstances isn't safe, with no call bell for patients and staff unable to properly observe and intervene.",
+                "analysis": [
+                  "主干是 Care in these circumstances isn't safe。",
+                  "with 引导伴随状语，列出患者缺少呼叫铃和工作人员无法观察。",
+                  "and 连接两个受保护不足的环节，形成原因和结果。",
+                  "not safe 是直接判断，体现专家对医疗安全的关切。",
+                  "句型适合通过两个具体限制说明制度不足为何危及安全。"
+                ],
+                "translation": "在这种情况下，护理并不安全，因为患者没有呼叫铃，工作人员也无法充分观察并及时介入。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-10",
       "status": "ready",
@@ -2632,490 +3016,6 @@ window.BRIEFING_DATA = {
                   "该句适合分析新闻报道中的数据争议和因果关系。"
                 ],
                 "translation": "经济学家指出，由于政府今年获得了额外资金，明年按实际价值计算得到的资金反而会减少。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦可直接尝试的助手、代理与审查变化；每项免费额度、地区和账户限制均以官方页面为准。",
-        "updates": [
-          {
-            "event": "OpenAI 将 dots 扩展至 ChatGPT Plus 与更多地区和计划",
-            "summary": "OpenAI 于 2026-12-02 宣布 dots 正向 Plus 全球开放，并扩展到欧洲经济区、英国和瑞士；官方称 dots 可主动跟踪任务、跨应用执行经用户批准的操作，并更新移动端入口与活动视图。",
-            "howTo": "登录 chatgpt.com 或 ChatGPT 应用，在 Plus、Pro、Business 或 Enterprise 工作区查看 dots；从活动视图选择任务，连接邮箱、日历和文件时逐项授权，并在重要操作前确认。",
-            "impact": "学生可让 dots 持续整理课程截止日、检查订阅涨价、汇总小组更新或跟进论文资料，但仍应人工核对引用、付款和提交内容。",
-            "free": "官方未说明 Plus 是否有具体 dots 配额或地区细节；页面说明 Enterprise 可在 2027-01-13 前无额外费用试用，Plus、Pro 和 Business 包含 dots 的试用用量，具体额度官方未说明。",
-            "category": "聊天助手 / 代理",
-            "source": {
-              "name": "OpenAI",
-              "published": "2026-12-02",
-              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-            }
-          },
-          {
-            "event": "GitHub Copilot for JetBrains 新增定时自动化与更多模型选择",
-            "summary": "GitHub 于 2026-11-30 将自动化任务以预览版带入 JetBrains：用户可定期运行任务，可在 Copilot agent 中配置 Microsoft Foundry 和 Azure OpenAI 模型，并按需要调整思考强度。",
-            "howTo": "更新至最新 GitHub Copilot JetBrains 插件，在 Copilot agent 的任务或自动化入口创建周期任务，配置组织允许的模型；插件最低支持 JetBrains IDEs 2025.3。",
-            "impact": "学生可定时运行依赖检查、测试摘要或待办整理，适合课程作业和开源项目；应限制仓库权限并审核自动提交、外部调用和敏感数据。",
-            "free": "官方未说明自动化预览版是否包含在 Copilot 免费层、具体运行次数、地区或到期时间；插件需登录受支持的 Copilot 账户，企业控制可能更严格。",
-            "category": "开发工具 / IDE 自动化",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-11-30",
-              "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
-            }
-          },
-          {
-            "event": "GitHub Copilot code review 新增 Lite、Balanced 与 Max 三档",
-            "summary": "GitHub 于 2026-11-30 重建 Copilot code review：Lite 使用投票去重，Balanced 用代理聚合更强检查，Max 混合多个模型并由高能力代理汇总，目标是在拉取请求中提高真实缺陷召回并降低噪声。",
-            "howTo": "打开 GitHub Pull Request，选择组织已启用的 Copilot code review，按仓库策略选择 Lite、Balanced 或 Max；先人工确认疑似问题，再决定是否修改或合并。",
-            "impact": "学生可用课程仓库比较三档漏报、误报和审查速度，练习识别缓存错误、并发竞态和未覆盖分支，而不是直接接受模型结论。",
-            "free": "官方定价页说明 Free 不含代码审查；Pro、Pro+ 和 Max 是否按此页面提供代码审查及具体费用官方未统一说明，组织管理员可控制模型规则和账单归属。",
-            "category": "开发工具 / 代码审查",
-            "source": {
-              "name": "GitHub Blog",
-              "published": "2026-11-30",
-              "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "GitHub 官方定价页提供免信用卡的 Copilot Free，每月可使用 2,000 次代码补全，并提供有限聊天、代理、CLI 和 Copilot Fusion Standard。",
-            "howTo": "登录 GitHub，打开 github.com/features/copilot/plans，选择 Free，再在 VS Code、JetBrains、Visual Studio 等受支持环境安装 Copilot；同一账号可在网页、编辑器和 CLI 登录。",
-            "impact": "适合课程代码补全、调试和小型代理实验；应在合并前审查模型改动、依赖和仓库机密。",
-            "free": "$0、无需信用卡、每月 2,000 次补全；聊天与代理的精确额度、地区资格和重置规则官方未说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Google Gemini API 免费层",
-            "summary": "Google AI Studio 的免费层允许有限访问部分 Gemini 模型，提供免费的输入与输出令牌用于原型开发；免费内容可能用于改进产品。",
-            "howTo": "登录 AI Studio，在 API keys 创建密钥，选择官方定价页标记为 Free 的模型，用官方 SDK 发起请求并在控制台监控用量。",
-            "impact": "适合课程中的提示工程、文本与代码原型；上线前需核对付费模型、速率限制、数据政策和地区可用性。",
-            "free": "官方说明免费且提供免费令牌；具体 RPM、TPM、每日配额、可用模型、地区和重置规则官方未统一说明。",
-            "category": "免费 API / 原型开发",
-            "source": {
-              "name": "Google AI Studio 官方定价",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/pricing"
-            }
-          },
-          {
-            "event": "Notion Education Plan",
-            "summary": "Notion 为通过 WHED 认证的高校学生和教育者提供免费 Education Plan，可使用无限页面、文件上传、站点发布和 30 天版本历史。",
-            "howTo": "使用学校邮箱注册并登录 Notion；进入 Settings、Upgrade plan、Get free education plan，由学校身份系统自动认证。",
-            "impact": "适合论文资料库、课程笔记、社团协作和作品集；可一次性建立跨学期任务与文献索引。",
-            "free": "单人工作区免费；需高等教育机构及学校邮箱，页面未说明具体持续期限或地区例外，官方明确不接受个人邮箱或学生证替代。",
-            "category": "学生教育 / 知识管理",
-            "source": {
-              "name": "Notion 官方 Education 页面",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/product/notion-for-education"
-            }
-          },
-          {
-            "event": "Hugging Face Inference Providers 免费可试用入口",
-            "summary": "Hugging Face Inference Providers 提供统一入口，通过一个 Hugging Face token 调用文本、图像、视频、语音等开放模型；官方将账单路由给所选上游 provider。",
-            "howTo": "打开 Playground 或 Inference Providers 文档，生成带 Inference 权限的 fine-grained token，选择模型运行并用官方 SDK 或兼容 API 接入。",
-            "impact": "适合比较开放模型、做论文演示和小型文本、检索或多模态实验；上游 provider 与用量会影响可用性和成本。",
-            "free": "官方提供 Playground/文档入口，但服务是按上游 provider 用量计费，PRO、Team 和 Enterprise 每月有 compute/inference credits；免费配额、地区和重置官方未统一说明。",
-            "category": "免费模型推理入口",
-            "source": {
-              "name": "Hugging Face 官方文档",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/docs/inference-providers/index"
-            }
-          },
-          {
-            "event": "DeepSeek-R1 开放权重与多档蒸馏模型",
-            "summary": "DeepSeek 在 Hugging Face 发布 DeepSeek-R1、R1-Zero及蒸馏模型；官方模型卡显示 R1 系列权重许可证为 MIT，可下载用于研究、本地推理和微调。",
-            "howTo": "打开 DeepSeek-R1 模型卡并核对 LICENSE 与硬件要求；选择 1.5B 到 70B 蒸馏版本，用 Transformers、Ollama 或兼容框架加载。",
-            "impact": "适合数学推理、代码和本地部署实验；可比较显存、速度、推理质量和是否需要云端托管。",
-            "free": "官方明确模型权重采用 MIT License；硬件、托管推理、下载配额、地区和商业部署限制官方未统一说明。",
-            "category": "开放权重 / 本地部署",
-            "source": {
-              "name": "Hugging Face - deepseek-ai",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
-            }
-          },
-          {
-            "event": "Qwen3-235B-A22B 开放权重",
-            "summary": "Qwen 官方在 Hugging Face 发布 Qwen3-235B-A22B，包括开关思考模式、32K 原生上下文、支持 131K YaRN 及 100 多种语言的能力说明。",
-            "howTo": "打开官方模型卡下载权重，用兼容 Transformers、SGLang 或 vLLM 部署；按硬件选择完整权重或量化版本，并切换 /think 与 /no_think。",
-            "impact": "适合研究多语言翻译、复杂推理、智能体工具调用和创意写作；可在本地或自建云端比较推理模式。",
-            "free": "官方未在模型卡中统一说明免费推理配额、地区、下载限额或托管费用；权重是否可用于特定商业场景需核对 LICENSE 文件，官方未说明。",
-            "category": "开放权重 / 多语言",
-            "source": {
-              "name": "Hugging Face - Qwen",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 为通过学生身份验证的高校学生提供 Student Developer Pack，官方聚合包括开发工具、云资源、学习与证书优惠等合作资源。",
-            "howTo": "使用 GitHub 登录 education.github.com/pack，选择 Sign up，按页面完成学生身份和学校邮箱或在校证明验证；各合作资源需在 Pack 中单独领取。",
-            "impact": "适合学生低成本搭建课程项目、部署演示、学习云端开发与认证，并集中查看 GitHub Copilot 等官方教育资源。",
-            "free": "官方说明面向学生；单项权益的数量、地区、到期日、续期资格和是否仍可领取官方未统一说明，领取前需逐项核对合作方页面。",
-            "category": "学生教育 / 开发者工具",
-            "source": {
-              "name": "GitHub Education 官方 Student Developer Pack",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "SpaceX’s newly approved plan for one million satellites could fundamentally change the heavens and Earth",
-            "source": "Scientific American",
-            "published": "2026-12-02",
-            "url": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
-            "readingTime": 5,
-            "topic": "technology and environment",
-            "summary": "文章围绕 SpaceX 提交的“Starmind”百万颗轨道数据中心卫星计划与 FCC 批准展开。作者先交代该计划规模约为历史总发射卫星量的 30 倍，再用天文学家的反应说明其对暗夜、射电和红外观测的威胁。文章引入 Kessler syndrome、五年寿命、再入大气、碎片和污染等机制，强调卫星碰撞和规模化发射可能带来链式风险；部分专家则认为技术进步最终可能改善太空可及性和观测能力。结尾指出批准并不等于技术可行，且当前国际条约缺乏有效执行机制。作者整体立场并非否定太空发展，而是质疑监管机构是否在规模远超既有经验、对地球环境与公共利益影响尚未充分验证时过早批准。",
-            "reason": [
-              "主题属于技术治理、环境风险与公共利益，贴近考研英语 II 对创新边界和监管责任的命题。",
-              "文章采用“规模与批准—专家担忧—机制解释—支持方意见—监管问题”的递进结构，适合训练主旨和态度题。",
-              "可能考查代词所指、canary in the coal mine、Kessler syndrome 与 regulatory approval 的逻辑关系。",
-              "词汇覆盖 megaconstellation、contaminating、executable、disposal 和 due regard 等科技政策表达。",
-              "写作可借鉴用具体数字、专家不同立场和两难机制组织“创新—风险—治理”的论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "megaconstellation",
-                "phonetic": "/ˌmeɡəkɒnstəˈleɪʃn/",
-                "part": "n.",
-                "translation": "巨型卫星星座；大规模卫星群"
-              },
-              {
-                "word": "uproar",
-                "phonetic": "/ˈʌprɔːr/",
-                "part": "n.",
-                "translation": "强烈抗议；骚动"
-              },
-              {
-                "word": "canary in the coal mine",
-                "phonetic": "/kəˈneəri/",
-                "part": "n. phr.",
-                "translation": "煤矿金丝雀；早期警示事物"
-              },
-              {
-                "word": "existential threat",
-                "phonetic": "/ˌeɡzɪˈstenʃl/",
-                "part": "n. phr.",
-                "translation": "根本性威胁；生存威胁"
-              },
-              {
-                "word": "dispose",
-                "phonetic": "/dɪˈspəʊz/",
-                "part": "v.",
-                "translation": "处置；清除"
-              },
-              {
-                "word": "contaminating",
-                "phonetic": "/kənˈtæmɪneɪtɪŋ/",
-                "part": "adj.",
-                "translation": "造成污染的；干扰性的"
-              },
-              {
-                "word": "scope",
-                "phonetic": "/skəʊp/",
-                "part": "n.",
-                "translation": "范围；职权范围"
-              },
-              {
-                "word": "nascent",
-                "phonetic": "/ˈneɪsnt/",
-                "part": "adj.",
-                "translation": "初生的；刚开始发展的"
-              },
-              {
-                "word": "due regard",
-                "phonetic": "/djuː rɪˈgɑːrd/",
-                "part": "n. phr.",
-                "translation": "应有考虑；适当重视"
-              },
-              {
-                "word": "viability",
-                "phonetic": "/ˌvaɪəˈbɪləti/",
-                "part": "n.",
-                "translation": "可行性；可持续性"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "If astronomers were the canaries in the coal mine, says Samantha Lawler, now “the canaries are dead” as the risks of SpaceX’s plans endanger far more than research.",
-                "analysis": [
-                  "句首 if 引导虚拟或假设结构，以天文学家比作煤矿中的预警者。",
-                  "says Samantha Lawler 是插入语，表明此处为直接引述专家观点。",
-                  "主句 now “the canaries are dead” 使用比喻强调预警已经失效或忽视。",
-                  "as 引导原因从句，解释风险已经扩大到研究之外。",
-                  "so that through far more than research 可体现从科学利益到公共环境利益的递进。"
-                ],
-                "translation": "天文学家萨曼莎·劳勒说，如果天文学家是煤矿中的金丝雀，那么现在“金丝雀已经死了”，因为 SpaceX 计划的风险已危及远不止科研本身。"
-              },
-              {
-                "original": "The FCC made the approval amid more than 1,500 public comments about the application and several petitions to deny SpaceX’s proposal.",
-                "analysis": [
-                  "主句主体是 The FCC made the approval。",
-                  "amid 引出批准时存在的公共意见和反对请愿，形成背景让步关系。",
-                  "more than 1,500 public comments 与 several petitions 同时说明公众参与规模。",
-                  "petition to deny 表示正式法律或行政请求，而不是普通媒体批评。",
-                  "句中未直接评价批准是否正当，为后文多方论证留下空间。"
-                ],
-                "translation": "FCC 在收到该申请的逾 1,500 条公众意见以及多份要求否决 SpaceX 提案的请愿后作出了批准。"
-              },
-              {
-                "original": "Just because SpaceX now has the regulatory approval doesn’t mean the path to a million data centers will be smooth—or even technically feasible.",
-                "analysis": [
-                  "Just because ... doesn’t mean 是典型的否定因果关系结构。",
-                  "名词 regulatory approval 指行政许可，而不是技术或商业成功。",
-                  "the path to a million data centers 是目的宾语，强调规模化实施的过程。",
-                  "em dash 后 smooth—or even technically feasible 从常规可行降至技术可行，递进增强否定。",
-                  "该句可用于区分“获得许可”和“具备实际能力”。"
-                ],
-                "translation": "仅仅因为 SpaceX 已获得监管批准，并不意味着通往百万个数据中心的道路会顺利，甚至不意味着它在技术上可行。"
-              }
-            ]
-          },
-          {
-            "title": "Dengue fever is spiking dangerously—the reason is our warming world",
-            "source": "Scientific American",
-            "published": "2026-12-01",
-            "url": "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/",
-            "readingTime": 2,
-            "topic": "health and environment",
-            "summary": "文章以登革热成为唯一发病率和死亡残疾负担自 2000 年持续上升的主要传染病切入，说明气候变暖如何改变蚊媒传播。作者援引研究指出，1990—2023 年感染人数增长约 12 倍，而 2024 年另一项初步估计甚至为 34 倍，但也区分了检测和报告改善带来的统计贡献。文章重点解释高温缩短病毒在蚊体内的传播所需时间，使较短寿命的蚊子更快具有传染性；登革热原本集中于赤道附近，如今正在向巴西南部、美国和欧洲部分地区扩散。结尾作者介绍疫苗、Wolbachia 菌和公平共享工具，并强调若干预手段分配不均，仍可能继续恶化，构成气候、公共卫生与全球公平的交叉问题。",
-            "reason": [
-              "主题涉及公共卫生、气候变化和全球健康公平，贴近考研英语 II 常见的社会问题主题。",
-              "文章采用“现象与数据—病毒机制—地理扩散—干预展望”的递进结构，适合事实细节、因果和结论题。",
-              "可能考查 outlier、infections 和 prevalence 等词义，以及 better reporting 是否完全解释发病增长。",
-              "词汇覆盖 infectious、mortality、temperate、outbreak 和 equitable 等健康议论文表达。",
-              "写作可借鉴先用数据建立问题，再用机制解释因果，最后提出有条件的解决方案。"
-            ],
-            "vocabulary": [
-              {
-                "word": "infectious",
-                "phonetic": "/ɪnˈfekʃəs/",
-                "part": "adj.",
-                "translation": "传染性的；感染性的"
-              },
-              {
-                "word": "disability",
-                "phonetic": "/ˌdɪsəˈbɪləti/",
-                "part": "n.",
-                "translation": "残疾；功能障碍"
-              },
-              {
-                "word": "outlier",
-                "phonetic": "/ˈaʊtlaɪər/",
-                "part": "n.",
-                "translation": "异类；异常值"
-              },
-              {
-                "word": "preliminary",
-                "phonetic": "/prɪˈlɪmɪneri/",
-                "part": "adj.",
-                "translation": "初步的；预备性的"
-              },
-              {
-                "word": "peer-reviewed",
-                "phonetic": "/ˈpɪə rɪvjuːd/",
-                "part": "adj.",
-                "translation": "经过同行评议的"
-              },
-              {
-                "word": "temperate",
-                "phonetic": "/ˈtempərət/",
-                "part": "adj.",
-                "translation": "温带的；温和的"
-              },
-              {
-                "word": "subside",
-                "phonetic": "/səbˈsaɪd/",
-                "part": "v.",
-                "translation": "消退；减弱"
-              },
-              {
-                "word": "vulnerable",
-                "phonetic": "/ˈvʌlnərəbl/",
-                "part": "adj.",
-                "translation": "脆弱的；易受伤害的"
-              },
-              {
-                "word": "equitable",
-                "phonetic": "/ˈekwɪtəbl/",
-                "part": "adj.",
-                "translation": "公平的；公正的"
-              },
-              {
-                "word": "stem",
-                "phonetic": "/stem/",
-                "part": "v.",
-                "translation": "遏制；阻止"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Dengue is the only major infectious disease that has seen rates of death and disability rise since 2000.",
-                "analysis": [
-                  "句首 Dengue 是表语之外的主语，后接 that 定语从句限定疾病范围。",
-                  "only major infectious disease 是限定比较，强调登革热的异常地位。",
-                  "rates of death and disability rise 为同形并列宾语成分。",
-                  "since 2000 把变化限定在时间区间内。",
-                  "该句为文章的核心论断，可用于概括主旨和 data-led structure。"
-                ],
-                "translation": "登革热是唯一一种自 2000 年以来死亡和残疾发生率持续上升的主要传染病。"
-              },
-              {
-                "original": "In warm weather, a mosquito carrying the dengue virus becomes infectious to humans within about five days; in cooler weather, it takes closer to 14.",
-                "analysis": [
-                  "分号连接两个对比分句，强调温度对传播速度的影响。",
-                  "前一分句用 becomes infectious 表示蚊子进入有传播能力状态。",
-                  "within about five days 是时间状语，说明条件和阈值。",
-                  "后一分句省略了 becomes infectious to humans 的后半部分，属于结构省略。",
-                  "分号前后形成 warm/cool 对比，体现天气—蚊媒—传播的因果链。"
-                ],
-                "translation": "在温暖天气中，携带登革病毒的蚊子大约五天内就会具备对人的传染能力；在较凉爽的天气中，这一过程接近 14 天。"
-              },
-              {
-                "original": "The rise in dengue and its spread to new areas are a cause for concern, says Derek Cummings.",
-                "analysis": [
-                  "主句由 The rise in dengue and its spread to new areas 作复合主语。",
-                  "are a cause for concern 是复合主语后的系表结构，表达被关注的程度。",
-                  "says Derek Cummings 是倒装式引述插入语。",
-                  "rise 和 spread 分别对应发病规模与地理扩散两个方面。",
-                  "句中用专家引述强调事实判断，也为后文干预措施留出讨论空间。"
-                ],
-                "translation": "约翰·霍普金斯大学的德里克·卡明斯说，登革热病例上升及其向新地区扩散令人担忧。"
-              }
-            ]
-          },
-          {
-            "title": "A bigger Parliament, redrawn districts: What Modi’s plan could mean for India",
-            "source": "NPR",
-            "published": "2026-12-02",
-            "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
-            "readingTime": 7,
-            "topic": "society and politics",
-            "summary": "NPR 转载的报道介绍印度下院通过扩大议会规模至 850席并为女性保留三分之一席位的立法，同时说明选区将依据人口重新划分。作者首先交代现有 543席、人口与选区冻结的制度背景，再呈现不同党派的争论：支持者强调增加女性代表、降低每名议员面对的选民数量，反对者则担心重新划分选区被执政党利用以强化优势。文章重点解释“定额在州之间大致保持、公有多少席位却随人口变化”的张力：人口增长较快的北方州可能获得相对更多影响力，而人口控制较成功的南方州可能相对弱化。结论并未直接断定选区操纵已经发生，而是指出程序是否公平、人口均等与地区公平如何平衡，将决定扩大会改善还是扭曲代表性。",
-            "reason": [
-              "主题涉及民主制度、人口结构、性别代表和地区公平，贴近考研英语 II 社会与政治议题。",
-              "文章采用背景—立法内容—争议—潜在影响的说明结构，适合事实细节和作者态度题。",
-              "可能考查 delimitation、gerrymandering、constituency 和 representation 等制度词汇及其逻辑关系。",
-              "词汇覆盖 legislature、bipartisan、disparity、freeze 和 redistrict 等政治表达。",
-              "写作可借鉴用支持和反对意见共同分析改革，避免把复杂制度问题二元化。"
-            ],
-            "vocabulary": [
-              {
-                "word": "delimitation",
-                "phonetic": "/diːˌlɪmɪˈteɪʃn/",
-                "part": "n.",
-                "translation": "划定选区；划定边界"
-              },
-              {
-                "word": "gerrymandering",
-                "phonetic": "/ˈdʒerimændərɪŋ/",
-                "part": "n.",
-                "translation": "不公正划分选区以谋取政治利益"
-              },
-              {
-                "word": "constituency",
-                "phonetic": "/kənˈstɪtʃuənsi/",
-                "part": "n.",
-                "translation": "选区；选民群体"
-              },
-              {
-                "word": "legislature",
-                "phonetic": "/ˈledʒɪsleɪtʃər/",
-                "part": "n.",
-                "translation": "立法机关；立法机构"
-              },
-              {
-                "word": "bipartisan",
-                "phonetic": "/ˌbaɪpɑːrˈtɪzən/",
-                "part": "adj.",
-                "translation": "两党共同支持的"
-              },
-              {
-                "word": "underrepresentation",
-                "phonetic": "/ˌʌndəreprɪzenˈteɪʃn/",
-                "part": "n.",
-                "translation": "代表不足；代表人数过低"
-              },
-              {
-                "word": "disparity",
-                "phonetic": "/dɪˈspærəti/",
-                "part": "n.",
-                "translation": "差距；不平等"
-              },
-              {
-                "word": "allocate",
-                "phonetic": "/ˈæləkeɪt/",
-                "part": "v.",
-                "translation": "分配；配置"
-              },
-              {
-                "word": "alleviate",
-                "phonetic": "/əˈliːvieɪt/",
-                "part": "v.",
-                "translation": "减轻；缓解"
-              },
-              {
-                "word": "reshape",
-                "phonetic": "/ˌriːˈʃeɪp/",
-                "part": "v.",
-                "translation": "重塑；改变形态"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The expansion would be carried out by redrawing parliamentary voting boundaries to accommodate more seats, using population figures from the 2011 census.",
-                "analysis": [
-                  "主句 use The expansion would be carried out 为被动语态，强调扩充议会的实施方式。",
-                  "by redrawing parliamentary voting boundaries 表示程序手段。",
-                  "to accommodate more seats 是目的状语，说明划区与席位扩容的关系。",
-                  "using population figures from the 2011 census 是独立分词补充数据来源。",
-                  "would 表示报道中的计划性或可能性，而非已完成事实。"
-                ],
-                "translation": "扩容将通过重新划分议会选区来容纳更多席位，并使用 2011 年人口普查数据。"
-              },
-              {
-                "original": "Opposition parties say redrawing voting boundaries strictly according to population will benefit the faster-growing northern states while reducing the relative influence of southern states.",
-                "analysis": [
-                  "says 后接一个直接宾语从句，表明这是反对党的主张而非确定事实。",
-                  "strictly according to population 是方式状语，限定划区依据。",
-                  "while 引导并列对比，突显北方受益与南方影响力下降。",
-                  "benefit 和 reduce 是平行结构，形成地区利益分配的双向变化。",
-                  "句中 should 对应 population allocation 与 region representation 两种原则之间的张力。"
-                ],
-                "translation": "反对党表示，严格按照人口重新划分选区将使人口增长更快的北方邦受益，同时削弱南方邦的相对影响力。"
-              },
-              {
-                "original": "Increasing the size of Parliament could ease that burden, but would not necessarily address the differences in representation between states.",
-                "analysis": [
-                  "主句中两个 could 与 would 通过并列结构形成可能性对比。",
-                  "but 引导转折，区分“缓解议员负担”和“解决州际代表差异”。",
-                  "that burden 指前文提到的每位议员 270万选民的压力。",
-                  "not necessarily 表示否定程度有限，保留其他改革可能。",
-                  "句式适合讨论政策只解决部分问题而不是全部问题。"
-                ],
-                "translation": "扩大议会规模可能减轻这一负担，但不一定能解决各邦之间代表性差异的问题。"
               }
             ]
           }
