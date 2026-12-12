@@ -1,6 +1,503 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-11T19:58:00+08:00",
+  "updatedAt": "2026-12-12T20:15:00+08:00",
   "issues": [
+    {
+      "date": "2026-12-12",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 GPT-6.3 Astra、Copilot 新模型与报告口径，以及 GitHub Desktop 的提交工作流；配额、地区和额外费用以官方页面为准。",
+        "updates": [
+          {
+            "event": "OpenAI 发布 GPT-6.3 Astra 旗舰模型",
+            "summary": "GPT-6.3 Astra 是 OpenAI 面向复杂任务的新旗舰模型，重点增强编程、视觉与音频理解、专业工作和长时自主执行；可直接感知运动和声音，并在 Codex 与 Responses API 中提供 persistent mode。",
+            "howTo": "登录 chatgpt.com，在可用模型列表中选择 GPT-6.3 Astra；代码、动画或音视频任务可在 ChatGPT 或开发者入口尝试，API 用户可使用 Responses API。",
+            "impact": "学生可用它拆解复杂问题、构建程序原型、分析录音或视频，并让任务持续执行；仍需核对事实、代码和多媒体分析。",
+            "free": "官方未说明 ChatGPT 或 API 的免费配额、地区覆盖或账户资格；公开说明主要适用于 Plus、Pro、Business 和 API 用户。",
+            "category": "OpenAI 模型发布",
+            "source": {
+              "name": "OpenAI 官方新闻",
+              "published": "2026-12-11",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            }
+          },
+          {
+            "event": "GPT-6.3 Astra 已进入 GitHub Copilot",
+            "summary": "GitHub Copilot 已在多款客户端中逐步提供 GPT-6.3 Astra，用于代理编程、长任务和终端工作；官方称早期测试中较 GPT-6.2 Astra 使用更少 token 和步骤。",
+            "howTo": "在 VS Code、Visual Studio、Copilot CLI、Copilot app、github.com、移动端或 JetBrains 模型选择器中查找该模型；企业和组织可在模型策略中启用或禁用。",
+            "impact": "课程项目可尝试让它规划复杂改动、调试终端任务或审查代码；合并前应核对补丁、权限变更和测试结果。",
+            "free": "官方明确适用于 Copilot Pro+、Max、Business 和 Enterprise，按 provider list pricing 计费；Free、地区、精确配额官方未说明。",
+            "category": "GitHub Copilot 新模型",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-11",
+              "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+            }
+          },
+          {
+            "event": "GitHub 修正 Copilot 使用报告口径",
+            "summary": "GitHub 将 Copilot code review 从 cloud agent 活动中剔除，并把每次 code review 统一计为一次 session；修正数据从 2026-12-10 的报告开始生效，计费和请求 token 总量不变。",
+            "howTo": "在 Enterprise 或组织的 Copilot Usage Metrics 页面查看 exports、cloud agent 与 code review 字段；比较过去28天时需等待旧口径退出统计窗口。",
+            "impact": "项目组可更准确地区分助手、云端代理和代码审查使用，不会把一次 code review 误算成多个 session；预算趋势需保留历史口径差异。",
+            "free": "访问需相应 Enterprise 或组织权限并启用 metrics policy；地区、额外费用和其他账户资格官方未说明。",
+            "category": "GitHub Copilot 管理指标",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-11",
+              "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+            }
+          },
+          {
+            "event": "GitHub Desktop 4.0 增加账户身份与 Copilot 提交",
+            "summary": "GitHub Desktop 4.0 可为每个账户设置提交姓名和邮箱，并让 Copilot 根据选中的更改规划、拆分并创建多个聚焦提交及提交信息。",
+            "howTo": "下载或更新 GitHub Desktop 4.0，在 Accounts 设置中为账户选择仓库和提交身份；在 Changes 面板选择更改并启动 Copilot-assisted commits。",
+            "impact": "多人课程项目可避免个人邮箱带入工作仓库，也能让功能、修复和文档变更形成清晰提交历史；合并前仍应检查拆分和补丁。",
+            "free": "Desktop 免费下载和使用；Copilot 提交功能要求能访问 GitHub Copilot，配额、地区和各计划费用官方未说明。",
+            "category": "GitHub Desktop / Copilot",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-10",
+              "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "Gemini Free 每月零元使用",
+            "summary": "Gemini 官方订阅页列出 Free 套餐，以 Google 帐号即可使用日常提问、写作、图像生成和编辑、Deep Research、Gemini Live 与 Canvas。",
+            "howTo": "登录 gemini.google 或官方 Gemini app，选择 Free 后直接提问、改写、做研究或生成图像。",
+            "impact": "适合英文摘要、课程提纲、创意构思和文献入口整理；引用、公式和事实仍需核验。",
+            "free": "官方列出 0 美元/月；精确配额、地区、支持模型和每项功能限制官方未统一说明。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Gemini 官方订阅页",
+              "published": "官方未说明",
+              "url": "https://gemini.google/subscriptions/"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月补全与聊天入口",
+            "summary": "GitHub Copilot Free 标价为 0 美元，官方列出每月 2,000 次补全、有限聊天和代理使用，并支持 VS Code、CLI、github.com 等入口。",
+            "howTo": "使用 GitHub 帐号登录 github.com/copilot 或支持 Copilot 的编辑器，选择 Free 并查看剩余补全与聊天额度。",
+            "impact": "适合课程编程、调试和代码解释；可先免费验证工作流，再决定是否升级。",
+            "free": "官方明确每月 2,000 次补全、不需要信用卡；地区、精确聊天与代理配额官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "GitHub Copilot 官方套餐页",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 为经审核学生汇集可领取的 GitHub 工具、云服务、学习资源和合作伙伴权益。",
+            "howTo": "登录教育福利页面提交学生身份和学校证明，经审核后逐项领取 pack 内权益。",
+            "impact": "适合课程项目、竞赛和作品集，可获得版本控制、开发环境、云部署或学习资源支持。",
+            "free": "官方面向经验证的学生；具体地区、到期时间、单项额度和资格官方未统一说明。",
+            "category": "verified student / education benefit",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Claude Free 网页、桌面与移动端免费使用",
+            "summary": "Claude 官方定价页列出 0 美元的 Free 计划，可在网页、桌面和移动端聊天、搜索、创建文件、运行代码并连接应用。",
+            "howTo": "登录 claude.ai 或官方应用选择 Free，先使用聊天、文件、Artifacts 和可用工具完成阅读、改写和代码练习。",
+            "impact": "适合英语改写、阅读摘要、编程入门和多格式资料整理；敏感资料和生成结论仍需人工核验。",
+            "free": "官方标价为 0 美元，明确有限用量每 5 小时和每周刷新；精确配额、地区和账户资格官方未说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "Claude 官方定价页",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "Notion Education 免费升级权益",
+            "summary": "Notion 官方定价页说明使用学校邮箱的学生与教师可获得 Plus 计划的教育免费权益，用于个人或小组的笔记、数据库与协作。",
+            "howTo": "用学校邮箱注册 Notion，并在教育福利入口申请；审查现有账号后可获得 Plus 对应功能。",
+            "impact": "适合课程笔记、论文资料、小组看板和阅读清单；可替代分散的文档与表格工具。",
+            "free": "官方说明 Thousands of school domains eligible；精确地域、到期规则和审核要求官方未统一说明。",
+            "category": "verified student / education benefit",
+            "source": {
+              "name": "Notion 官方定价页",
+              "published": "官方未说明",
+              "url": "https://www.notion.com/pricing"
+            }
+          },
+          {
+            "event": "Kaggle 免费云端 Notebook 与公开数据",
+            "summary": "Kaggle 官方页面提供可运行 AI 与机器学习代码的免费云端 Notebook，可连接公开数据集、分享工作并与社区协作。",
+            "howTo": "登录 Kaggle，打开 Code，选择 New Notebook，挂载公开数据集并运行或保存分析。",
+            "impact": "适合数据分析、机器学习作业、竞赛复现和小型实验，免去购买本地 GPU 的门槛。",
+            "free": "官方称提供免费云 Notebook 和 GPU 入口；精确配额、GPU 型号、地区和会话时长官方未统一说明。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Kaggle 官方 Notebooks 页面",
+              "published": "官方未说明",
+              "url": "https://www.kaggle.com/code"
+            }
+          },
+          {
+            "event": "DeepSeek-R1 开放模型权重与 MIT License",
+            "summary": "DeepSeek-R1 官方 Hugging Face 模型卡提供权重下载，并标注 MIT License；官方还列出多个基于 Qwen 和 Llama 的蒸馏模型。",
+            "howTo": "在 Hugging Face DeepSeek-R1 模型卡选择下载或使用兼容推理库加载；部署前阅读 License、使用建议和硬件要求。",
+            "impact": "适合课程中的推理模型对比、本地实验、微调和论文复现；可避免只依赖云端 API。",
+            "free": "权重和 MIT License 可免费获取；托管推理配额、地区、硬件成本和第三方平台费用官方未说明。",
+            "category": "downloadable open model weights with clear license",
+            "source": {
+              "name": "DeepSeek 官方 Hugging Face 模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Women drivers love these autorickshaws. So does Prince William’s Earthshot Prize",
+            "source": "NPR",
+            "published": "2026-12-12",
+            "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+            "readingTime": 10,
+            "topic": "environment, economics and gender",
+            "summary": "本文以印度女性自动人力车司机为切入点，报道马恒达为电动三轮车获颁 2026 年 Earthshot Prize 的清洁空气奖。文章先通过寡居母亲切换燃油车到电动车后收入翻倍，证明低碳交通可以同时降低油费、提高家庭收入；随后说明该企业已售出超过40万辆，并计划将奖金用于培训女性司机、维修员和充电设施。论证结构由个人故事上升到企业规模，再以性别偏见、充电和零配件供应等障碍收束。结论强调只有解决基础设施、培训和性别壁垒，电动车转型才能成为可持续的生计改善。",
+            "reason": [
+              "主题结合清洁能源、印度经济、性别就业与社会转型，符合考研英语中的社会经济议题。",
+              "文章采用个人案例、企业成就、制度障碍和解决方案的递进结构，适合训练主旨和段落关系。",
+              "阅读理解可考查收入变化、Earthshot 奖金用途、女性参与障碍及城市充电的因果关系。",
+              "词汇集中于 livelihood、gender prejudice、charging infrastructure、taxi sector 和 mobility 等抽象名词。",
+              "写作可借鉴把技术论证拆成经济收益、社会收益和基础设施三层，并以个人经历支撑宏观结论。"
+            ],
+            "vocabulary": [
+              {
+                "word": "breadwinner",
+                "phonetic": "/ˈbredwɪnə(r)/",
+                "part": "n.",
+                "translation": "家庭主要挣钱者"
+              },
+              {
+                "word": "ubiquitous",
+                "phonetic": "/juːˈbɪkwɪtəs/",
+                "part": "adj.",
+                "translation": "无处不在的；普遍的"
+              },
+              {
+                "word": "livelihood",
+                "phonetic": "/ˈlaɪvlihʊd/",
+                "part": "n.",
+                "translation": "生计；谋生手段"
+              },
+              {
+                "word": "male-dominated",
+                "phonetic": "/ˌmeɪl ˈdɒmɪneɪtɪd/",
+                "part": "adj.",
+                "translation": "由男性主导的"
+              },
+              {
+                "word": "conventional",
+                "phonetic": "/kənˈvenʃənəl/",
+                "part": "adj.",
+                "translation": "传统的；常规的"
+              },
+              {
+                "word": "infrastructure",
+                "phonetic": "/ˈɪnfrəstrʌktʃə(r)/",
+                "part": "n.",
+                "translation": "基础设施"
+              },
+              {
+                "word": "taxing",
+                "phonetic": "/ˈtæksɪŋ/",
+                "part": "adj.",
+                "translation": "费力的；令人疲惫的"
+              },
+              {
+                "word": "embrace",
+                "phonetic": "/ɪmˈbreɪs/",
+                "part": "v.",
+                "translation": "接受；采纳"
+              },
+              {
+                "word": "disruption",
+                "phonetic": "/dɪsˈrʌpʃən/",
+                "part": "n.",
+                "translation": "扰乱；中断"
+              },
+              {
+                "word": "household",
+                "phonetic": "/ˈhaʊshəʊld/",
+                "part": "n.",
+                "translation": "家庭；户"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The company has sold more than 400,000 electric autorickshaws over the last five years.",
+                "analysis": [
+                  "主干是 The company has sold more than 400,000 electric autorickshaws。",
+                  "现在完成时强调到报道时为止的累计成果。",
+                  "over the last five years 是时长状语，限定统计周期。",
+                  "more than 400,000 以量化数字增强论证力度。",
+                  "该句可用于描述一项技术在一定时间内的扩展规模。"
+                ],
+                "translation": "该公司在过去五年里已售出超过40万辆电动自动人力车。"
+              },
+              {
+                "original": "It is almost like driving a scooter, with some training.",
+                "analysis": [
+                  "主干是 It is almost like driving a scooter。",
+                  "like 引出类比，把新技术操作与熟悉交通工具相比较。",
+                  "with some training 是条件信息，说明培训仍是必要前提。",
+                  "almost 与 with 共同缓和绝对化表达。",
+                  "句式适合解释新技术为何降低使用门槛。"
+                ],
+                "translation": "经过一些培训，它几乎就像骑一辆踏板摩托车一样。"
+              },
+              {
+                "original": "This revolution is helping women break into a traditionally male-dominated profession.",
+                "analysis": [
+                  "主干是 This revolution is helping women break into a profession。",
+                  "现在进行时表示技术转型正在持续产生社会效果。",
+                  "traditionally male-dominated 是后置修饰 profession。",
+                  "break into 表示进入原本较难进入的行业。",
+                  "该句适合表达技术创新与性别包容的关系。"
+                ],
+                "translation": "这场变革正在帮助女性进入传统上由男性主导的行业。"
+              }
+            ]
+          },
+          {
+            "title": "I tried to lower my biological age by 10 years in 10 weeks - here is how",
+            "source": "BBC News",
+            "published": "2026-12-12",
+            "url": "https://www.bbc.com/news/articles/cqly4dgdplg3o",
+            "readingTime": 9,
+            "topic": "health and scientific evidence",
+            "summary": "BBC 作者描述自己用十周尝试降低生物年龄的个人实验。文章先区分运动、饮食和睡眠等基础干预与高价补充疗法，并引入睡眠、营养、血液和生理指标作为不同测量依据；作者依次尝试力量训练、蛋白质与纤维摄入、固定作息、睡眠监测以及高压氧、静脉营养和磁刺激等疗法。文章承认个人指标有所改善，但强调多项疗法证据有限，部分结果可能来自安慰剂，商业生物黑客并不等同于可证实的抗衰老科学。结尾以更健康的生活习惯和有限指标改善作为实证结论，而非宣称可以逆转年龄。",
+            "reason": [
+              "主题涉及健康生活方式、医学证据与媒体信息，贴合考研英语的健康科普议题。",
+              "文章以实验过程组织，同时不断区分证据强度和夸大宣传，论证层次清楚。",
+              "阅读理解可考查生物年龄与实际年龄的区别、各项干预的证据及安慰剂问题。",
+              "词汇重点包括 biological age、inflammatory、placebo、intervention、evidence 和 rejuvenation。",
+              "写作可借鉴先承认改善，再限制结论的平衡结构，也可用于批判伪科学。"
+            ],
+            "vocabulary": [
+              {
+                "word": "chronological",
+                "phonetic": "/ˌkrɒnəˈlɒdʒɪkəl/",
+                "part": "adj.",
+                "translation": "按时间计算的；实际年龄的"
+              },
+              {
+                "word": "biohacking",
+                "phonetic": "/ˈbaɪoʊˌhæking/",
+                "part": "n.",
+                "translation": "生物黑客；利用技术干预生理状态"
+              },
+              {
+                "word": "baseline",
+                "phonetic": "/ˈbeɪslaɪn/",
+                "part": "n.",
+                "translation": "基线；起始测量值"
+              },
+              {
+                "word": "fundamental",
+                "phonetic": "/ˌfʌndəˈmentəl/",
+                "part": "adj.",
+                "translation": "基本的；根本的"
+              },
+              {
+                "word": "inflammatory",
+                "phonetic": "/ɪnˈflæmətri/",
+                "part": "adj.",
+                "translation": "炎症性的；导致炎症的"
+              },
+              {
+                "word": "intervention",
+                "phonetic": "/ˌɪntəˈvenʃən/",
+                "part": "n.",
+                "translation": "干预措施"
+              },
+              {
+                "word": "placebo",
+                "phonetic": "/pləˈsiːboʊ/",
+                "part": "n.",
+                "translation": "安慰剂；无药理作用的对照"
+              },
+              {
+                "word": "plausible",
+                "phonetic": "/ˈplɔːzəbəl/",
+                "part": "adj.",
+                "translation": "貌似合理的；可信的"
+              },
+              {
+                "word": "quantify",
+                "phonetic": "/ˈkwɒntɪfaɪ/",
+                "part": "v.",
+                "translation": "量化；用数值表示"
+              },
+              {
+                "word": "emphasis",
+                "phonetic": "/ˈemfəsɪs/",
+                "part": "n.",
+                "translation": "强调；重点"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Exercise, nutrition and sleep are three of the most fundamental, evidence-backed influences on human health.",
+                "analysis": [
+                  "主干是 Exercise, nutrition and sleep are influences。",
+                  "三个并列名词由 and 连接。",
+                  "three of the most ... influences 界定基础干预的重要性。",
+                  "evidence-backed 是后置复合形容词，强调科学支持。",
+                  "句式适合把多个因素归纳为并列的关键变量。"
+                ],
+                "translation": "运动、营养和睡眠是对人体健康影响最大且有证据支持的三个因素。"
+              },
+              {
+                "original": "Plausible science and promising early research are a long way from proving I will actually live longer.",
+                "analysis": [
+                  "主干是 ... are a long way from proving。",
+                  "两个并列主语共同强调证据状态。",
+                  "a long way from 表示距离实际证明结论仍很远。",
+                  "actually 与 live longer 形成目标和现实效果的比较。",
+                  "该句适合区分初步研究与成熟结论。"
+                ],
+                "translation": "貌似合理的科学和有前景的早期研究，距离证明我真的会活得更久还很遥远。"
+              },
+              {
+                "original": "The emphasis is not so much about adding years to my life, as adding life to my years.",
+                "analysis": [
+                  "主干是否定结构 The emphasis is not so much ... as ...。",
+                  "两部分形成延长寿命和提高生活质量的对比。",
+                  "该结构把论证重心从寿命年数转向生命质量。",
+                  "about adding years 和 adding life to my years 构成修辞平衡。",
+                  "该句适合总结健康干预的真正价值。"
+                ],
+                "translation": "重点不在于延长生命的年数，而在于让生命中的每一年更有质量。"
+              }
+            ]
+          },
+          {
+            "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+            "source": "The Guardian",
+            "published": "2026-12-11",
+            "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+            "readingTime": 8,
+            "topic": "environment and extreme weather",
+            "summary": "文章报道热带气旋 Bertrand 在赤道以南仅约500公里处增强，成为南半球纬度最北的大型热带气旋。作者解释科里奥利效应随纬度降低而减弱，因此低纬度风暴难以维持旋转，而这次风暴异常地在两项自然限制下仍持续增强。文章随后补充东亚和东南亚的异常高温，并引用上海接近30摄氏度、香港创下多个12月纪录及多地气温显著偏高等数据。结论强调 El Niño 和异常暖空气共同造成区域天气反常，冷空气近期已使局部降温，但异常热浪和暴雨仍体现天气的不稳定性。",
+            "reason": [
+              "主题属于气候、极端天气与环境政策，具有考研英语社会议题价值。",
+              "文章先解释异常气旋，再用亚洲异常气温扩展影响范围，整体由特殊现象到区域证据。",
+              "阅读理解可考查科里奥利效应、气旋增强条件及 El Niño 与异常天气的关系。",
+              "词汇重点包括 meteorological、intensify、Coriolis effect、abnormal heat 和 tropical cyclone。",
+              "写作可借鉴用数字、地理原因和多地实例共同论证气候异常。"
+            ],
+            "vocabulary": [
+              {
+                "word": "oddity",
+                "phonetic": "/ˈɒdəti/",
+                "part": "n.",
+                "translation": "怪异现象；罕见事物"
+              },
+              {
+                "word": "intensify",
+                "phonetic": "/ɪnˈtensɪfaɪ/",
+                "part": "v.",
+                "translation": "增强；加剧"
+              },
+              {
+                "word": "proximity",
+                "phonetic": "/prɒkˈsɪməti/",
+                "part": "n.",
+                "translation": "接近；距离近"
+              },
+              {
+                "word": "Coriolis effect",
+                "phonetic": "/ˌkɔːriˈoʊlɪs/",
+                "part": "n.",
+                "translation": "科里奥利效应"
+              },
+              {
+                "word": "maintain",
+                "phonetic": "/meɪnˈteɪn/",
+                "part": "v.",
+                "translation": "维持；保持"
+              },
+              {
+                "word": "consecutive",
+                "phonetic": "/kənˈsekjətɪv/",
+                "part": "adj.",
+                "translation": "连续的"
+              },
+              {
+                "word": "attribute",
+                "phonetic": "/əˈtrɪbjuːt/",
+                "part": "v.",
+                "translation": "把……归因于"
+              },
+              {
+                "word": "abnormal",
+                "phonetic": "/æbˈnɔːməl/",
+                "part": "adj.",
+                "translation": "异常的；不正常的"
+              },
+              {
+                "word": "significantly",
+                "phonetic": "/sɪgˈnɪfɪkəntli/",
+                "part": "adv.",
+                "translation": "显著地"
+              },
+              {
+                "word": "remarkable",
+                "phonetic": "/rɪˈmɑːkəbəl/",
+                "part": "adj.",
+                "translation": "显著的；值得注意的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Bertrand was just over 500km south of the equator.",
+                "analysis": [
+                  "主干是 Bertrand was just over 500km south of the equator。",
+                  "just over 表示略多于，避免夸张。",
+                  "south of the equator 以地理位置解释异常。",
+                  "具体数字为后文科里奥利效应分析提供依据。",
+                  "该句可用于用精确数字说明罕见地理现象。"
+                ],
+                "translation": "Bertrand 位于赤道以南仅500多公里处。"
+              },
+              {
+                "original": "The Coriolis effect weakens towards the equator, making it harder for a cyclone to develop.",
+                "analysis": [
+                  "主干是 The Coriolis effect weakens。",
+                  "towards the equator 是方向和位置状语。",
+                  "making 引导结果分句，说明旋转和增强变难。",
+                  "making 结构清楚体现因果关系。",
+                  "该句可用于解释地理因素如何影响自然现象。"
+                ],
+                "translation": "科里奥利效应在接近赤道时减弱，使气旋更难形成。"
+              },
+              {
+                "original": "The unusual warmth has been attributed to El Niño and unusual weather patterns.",
+                "analysis": [
+                  "主干是 The unusual warmth has been attributed to El Niño and unusual weather patterns。",
+                  "现在完成时的被动语态强调归因结论。",
+                  "to 后并列 El Niño 和天气模式，说明两重原因。",
+                  "attributed to 表示谨慎归因而非绝对断言。",
+                  "句式适合在环境文章中呈现多重成因。"
+                ],
+                "translation": "这种异常暖和已被归因于厄尔尼诺现象和不寻常的天气模式。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-11",
       "status": "ready",
@@ -2532,490 +3029,6 @@ window.BRIEFING_DATA = {
                   "适合分析体育博彩和彩票的结构差异。"
                 ],
                 "translation": "体育投注可能存在技巧，这一点在彩票投注中并不存在。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦可直接尝试的实时 AI、Copilot 集成与账户用量变化；具体免费额度、地区和账户限制均以官方页面为准。",
-        "updates": [
-          {
-            "event": "Gemini 4 Live 与 Live Translate 开放实时语音和翻译更新",
-            "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate，用更低延迟提供实时语音、Live Translate 在 70 多种语言间翻译，并提供超过 2,000 种预设声音和可调整思考级别。官方称更新支持主动视频和智能眼镜场景。",
-            "howTo": "在 Gemini App、Google Translate 或 Google AI Studio 选择 Live/实时语音功能并开始对话；智能眼镜方面，官方说适用版本将于 12 月 10 日陆续推出。",
-            "impact": "学生可练口语对话、听力和跨语言讨论，也可在上课前用实时翻译整理术语；仍应核对专业术语、口音差异和隐私设置。",
-            "free": "官方未说明是否免费、具体配额、地区、账户类型或到期日；官方未说明使用这些实时能力是否会消耗付费 API 或产品额度。",
-            "category": "聊天助手 / 实时语音",
-            "source": {
-              "name": "Google Blog",
-              "published": "2026-12-02",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-            }
-          },
-          {
-            "event": "GitHub Copilot 新增 17 个外部服务连接器",
-            "summary": "GitHub 为 Copilot 添加 17 个公开预览连接器，覆盖 Azure DevOps、Trello、Cypress、Evernote、Todoist、Semgrep 等；连接后可在 Copilot App、CLI、VS Code 或 github.com 中跨会话调用相应服务。",
-            "howTo": "打开 Copilot 的 Customize 或连接器页面，选择目标服务并授权；CLI 中运行 /mcp，再切到 Connectors；VS Code 中进入 Agents 的 Customizations 后连接。",
-            "impact": "学生可在课程项目里让 Copilot 查询工单、读取测试失败、整理会议纪要或检查安全问题，但应先确认仓库权限、第三方账号和数据共享范围。",
-            "free": "官方说明连接器公开预览面向所有 Copilot 计划；部分服务另有账号要求，Business 或 Enterprise 管理员需启用预览策略并处理 MCP 白名单；配额、地区和期限官方未说明。",
-            "category": "开发工具 / MCP 集成",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-03",
-              "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
-            }
-          },
-          {
-            "event": "GitHub Copilot AI 用量 API 增加逐模型 Token 明细",
-            "summary": "GitHub REST API 的企业、组织和个人 AI 用量接口可返回每个模型的输入、输出、图像输入、图像输出、缓存读取和缓存写入 Token 数，不再只能下载汇总报告。",
-            "howTo": "在 Copilot 账单设置中查看个人或组织用量接口文档，调用对应的 enterprises、organizations 或 users REST 端点，并按 time period 或 model 字段筛选。",
-            "impact": "学生可以为课程项目制作每个模型的用量仪表盘，比较缓存和普通请求，也可用数据解释代理任务为何消耗更多配额。",
-            "free": "逐模型明细对 Copilot 个人账户以及 Business/Enterprise 管理员开放；Token 字段从 2026-12-01 起一般可用，早期客户可能只有部分历史；具体配额、地区和费用官方未说明。",
-            "category": "开发工具 / 账户用量",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-02",
-              "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "GitHub 官方定价页提供无需信用卡的 Copilot Free，包含每月 2,000 次代码补全、基础模型访问、社区支持和 Copilot Fusion Standard。",
-            "howTo": "登录 GitHub，打开 Copilot 定价页选择 Free；在 VS Code、JetBrains 或 Visual Studio 安装 Copilot，并确认已登录同一 GitHub 账户。",
-            "impact": "适合课程代码补全、调试和小型代理实验；合并前仍需人工审查改动、依赖和仓库机密。",
-            "free": "$0、无需信用卡、每月 2,000 次补全；聊天、代理和地区限制官方未统一说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Google AI Studio Gemini API 免费层",
-            "summary": "Google AI Studio 的 Gemini Developer API 免费层为入门项目提供部分模型的免费输入、输出 Token 和受限访问，付费前可在免费层原型开发。",
-            "howTo": "登录 Google AI Studio，创建 API key，选择官方定价页标记 Free Tier 的模型，并在控制台监控配额与请求。",
-            "impact": "适合提示工程、课程文本生成和小型代码原型；上线前应核对模型可用性、速率限制、数据用途和地区限制。",
-            "free": "官方说明免费且提供免费输入/输出 Token；具体 RPM、TPM、每日配额、地区和重置规则官方未统一说明，免费数据可能用于改进产品。",
-            "category": "免费 API / 原型开发",
-            "source": {
-              "name": "Google AI Studio 官方定价",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/pricing"
-            }
-          },
-          {
-            "event": "Notion Education Plan",
-            "summary": "Notion 为经认证的高校学生和教育者提供每年复核的免费 Education Plan，个人工作区可无限页块、文件上传、发布站点和使用 30 天版本历史。",
-            "howTo": "使用学校邮箱登录 Notion，打开 Education 页面领取，确认学校在 WHED 中被系统识别；后续每年使用学校邮箱复核一次。",
-            "impact": "适合论文资料库、课程笔记、社团协作和作品集；可集中管理跨学期任务与文献记录。",
-            "free": "免费、到期日官方未设固定期限，需认证学校及学校邮箱，个人学生证或其他身份证明官方不接受；地区例外官方未说明。",
-            "category": "学生教育 / 知识管理",
-            "source": {
-              "name": "Notion 官方 Education 页面",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/product/notion-for-education"
-            }
-          },
-          {
-            "event": "Hugging Face Inference Providers 免费入口",
-            "summary": "Hugging Face 提供统一的模型推理入口，可用一个 Hugging Face token 调用文本、图像、视频、语音等模型，并选择上游 provider。",
-            "howTo": "打开 Inference Providers 文档或 Playground，生成 Fine-grained token，再用官方 SDK、HTTP 或兼容 API 运行公开模型并监控上游用量。",
-            "impact": "适合比较开放模型、制作论文演示和小型多模态实验；可在不下载完整权重时测试推理效果。",
-            "free": "官方提供免费可试用的 Playground/文档入口，但上游 provider 和账单规则按所选服务计算；免费配额、地区、额度和重置官方未统一说明。",
-            "category": "免费模型推理入口",
-            "source": {
-              "name": "Hugging Face 官方文档",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/docs/inference-providers/index"
-            }
-          },
-          {
-            "event": "DeepSeek-R1 开放权重",
-            "summary": "DeepSeek 在 Hugging Face 发布 DeepSeek-R1、R1-Zero 和蒸馏模型；官方模型卡显示权重采用 MIT License，可下载用于研究、推理和微调。",
-            "howTo": "打开 DeepSeek-R1 模型卡并核对 LICENSE、硬件需求和版本，再用 Transformers、Ollama 或兼容框架加载合适的蒸馏模型。",
-            "impact": "适合数学推理、代码和本地部署实验；可比较显存、速度、推理质量与云端托管成本。",
-            "free": "权重与蒸馏模型可免费下载，许可证为 MIT；硬件、托管推理、下载配额、地区和具体商业限制官方未统一说明。",
-            "category": "开放权重 / 本地部署",
-            "source": {
-              "name": "Hugging Face - deepseek-ai",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
-            }
-          },
-          {
-            "event": "Qwen3-235B-A22B 开放权重",
-            "summary": "Qwen 官方发布 Qwen3-235B-A22B 的开放权重，支持思考模式切换、100 多种语言，并提供原生上下文及扩展上下文能力。",
-            "howTo": "打开官方模型卡下载权重，用 Transformers、SGLang、vLLM 或兼容推理工具部署，并在 /think 与 /no_think 模式间比较效果。",
-            "impact": "适合多语言翻译、复杂推理、工具调用和创意写作实验；可在本地或自建云端研究性能与显存。",
-            "free": "官方未说明免费推理配额、下载限额、地区或托管费用；特定商业场景可用性需逐项核对 LICENSE，官方未说明。",
-            "category": "开放权重 / 多语言",
-            "source": {
-              "name": "Hugging Face - Qwen",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 为通过学生身份验证的高校学生提供 Student Developer Pack，官方聚合开发工具、云资源、学习和证书等合作权益。",
-            "howTo": "登录 education.github.com/pack，按页面完成学生身份验证或学校邮箱验证，然后逐项领取合作资源并核对权益条款。",
-            "impact": "适合低成本搭建课程项目、部署演示、学习云开发和认证；可集中查看 Copilot 等教育资源。",
-            "free": "面向认证学生；单项权益的数量、地区、到期日、续期资格和是否可领取官方未统一说明。",
-            "category": "学生教育 / 开发者工具",
-            "source": {
-              "name": "GitHub Education 官方 Student Developer Pack",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-            "source": "The Guardian",
-            "published": "2026-12-03",
-            "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-            "readingTime": 6,
-            "topic": "society and politics",
-            "summary": "文章介绍冈比亚独特的弹珠投票制度及其在每次总统选举中的延续。作者先说明该制度源于1960年由英国殖民地举行的首次普选，当时约 5—10%的文盲率和国土南北跨河分散，使纸质计票难以实施；如今识字率已升至58%，弹珠投票却因透明、简单、成本低和熟悉度高而保留。文章随后描述投票、计票和监票过程，并追踪即将到来的三方角逐：在任者 Adama Barrow、其前盟友 Ousainou Darboe 和青年候选人 Talib Bensouda。结尾指出该制度几乎没有为某一候选人提供天然优势，但也因无法投空白票等局限。作者整体上把制度设计置于历史、识字率、地域治理和当前政治竞争中，强调低技术方案如何在现代选举中兼顾可审计性和社会熟悉度。",
-            "reason": [
-              "主题属于选举制度、公共治理与社会参与，贴近考研英语 II 对民主制度和技术可及性的命题。",
-              "文章采用“制度起源—历史设计问题—当代透明性—选举形势—制度优缺点”的递进结构，适合主旨、细节和态度题。",
-              "可能考查 low literacy、logistical difficulties、incumbency 和 protest vote 的逻辑关系，以及代词所指。",
-              "词汇覆盖 suffrage、institution、incumbency、mobilisation 和 transparency 等社会政治抽象词。",
-              "写作可借鉴先交代制度功能，再用数字和反方缺点组织“历史必要性—当代可行性—局限”的论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "suffrage",
-                "phonetic": "/ˈsʌfrɪdʒ/",
-                "part": "n.",
-                "translation": "选举权；投票权"
-              },
-              {
-                "word": "logistical",
-                "phonetic": "/ləˈdʒɪstɪkl/",
-                "part": "adj.",
-                "translation": "后勤的；协调安排的"
-              },
-              {
-                "word": "institute",
-                "phonetic": "/ˈɪnstɪtjuːt/",
-                "part": "v.",
-                "translation": "建立；制定"
-              },
-              {
-                "word": "transparency",
-                "phonetic": "/trænsˈpærənsi/",
-                "part": "n.",
-                "translation": "透明度；公开性"
-              },
-              {
-                "word": "affordability",
-                "phonetic": "/əˌfɔːdəˈbɪləti/",
-                "part": "n.",
-                "translation": "可负担性；经济可行性"
-              },
-              {
-                "word": "eligibility",
-                "phonetic": "/ˌelɪdʒəˈbɪləti/",
-                "part": "n.",
-                "translation": "资格；合格条件"
-              },
-              {
-                "word": "oust",
-                "phonetic": "/aʊst/",
-                "part": "v.",
-                "translation": "罢免；赶下台"
-              },
-              {
-                "word": "incumbency",
-                "phonetic": "/ɪnˈkʌmbənsi/",
-                "part": "n.",
-                "translation": "在职优势；现任身份"
-              },
-              {
-                "word": "mobilisation",
-                "phonetic": "/ˌməʊbəlaɪˈzeɪʃn/",
-                "part": "n.",
-                "translation": "动员；调动"
-              },
-              {
-                "word": "dispute",
-                "phonetic": "/dɪˈspjuːt/",
-                "part": "n.",
-                "translation": "争议；纠纷"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage.",
-                "analysis": [
-                  "主干是 The voting system dates back to 1960，核心在于制度的起源。",
-                  "unique to 引出的限制性信息强调制度具有地域特殊性。",
-                  "when 引导时间状语从句，说明制度起源于何种政治事件。",
-                  "the then British colony 是时间修饰名词短语，表明当时的殖民地身份。",
-                  "universal suffrage 明确制度所对应的普选概念。"
-                ],
-                "translation": "这种投票制度是这个西非小国独有的，最早可以追溯到1960年，当时的英国殖民地举行了首次普选。"
-              },
-              {
-                "original": "Literacy rates now stand at 58%, according to the World Bank and Unesco, but the practice of dropping marbles into drums has endured.",
-                "analysis": [
-                  "主句通过 now stand at 58% 将识字率数字化。",
-                  "according to World Bank and Unesco 表示数据来源，但不替代作者判断。",
-                  "but 引出转折，说明识字率提高并未使制度消失。",
-                  "of dropping marbles into drums 是 practice 的后置修饰成分，概括投票方式。",
-                  "has endured 使用现在完成时，强调制度在时代变化中持续存在。"
-                ],
-                "translation": "根据世界银行和联合国教科文组织的数据，识字率现已达到58%，但将弹珠投入票箱的做法仍在延续。"
-              },
-              {
-                "original": "One reason for this is transparency: after voting ends, the ballot drums are opened as party representatives, local monitors and international observers watch closely.",
-                "analysis": [
-                  "One reason for this is ... 用冒号引出透明性解释。",
-                  "冒号后的从句具体说明公开计票的监看机制。",
-                  "after voting ends 是时间状语从句，界定计票发生的时点。",
-                  "party representatives、local monitors 和 international observers 构成三层监督主体。",
-                  "整个句子体现制度虽简便，却能通过外部监督建立公众信任。"
-                ],
-                "translation": "制度得以延续的原因之一是透明度：投票结束后，票箱在政党代表、本地监督员和国际观察员的密切监看下被打开。"
-              }
-            ]
-          },
-          {
-            "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
-            "source": "NPR",
-            "published": "2026-12-03",
-            "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
-            "readingTime": 7,
-            "topic": "education and culture",
-            "summary": "NPR 文章针对中年人生方向转变提出一个非强迫性的目标探索框架。作者介绍 Designing Your Life 的理念，说明人生目的不等于野心或单一成就，而应是方向感、意义感和与更大事物的连接。文章依次建议重访优势、参加 VIA Character Strength Test，再用 Odyssey worksheet 设计当前轨迹、替代路径和彻底偏离的“Wildcard”三种未来方案；如果其中两种都没有吸引力，作者建议在小规模方式中实践。结尾强调研究表明更强的目的感与更好的睡眠、寿命和认知健康相关。整体结构把抽象的人生意义拆成可练习、可比较和可调整的步骤，既有健康依据，也为中年职业转型提供低风险实验方法。",
-            "reason": [
-              "主题涉及终身学习、职业转型和健康生活，贴近考研英语 II 对教育与个人发展的命题。",
-              "文章采用“概念澄清—工具介绍—三种路径—小规模实验—健康结论”的递进结构，适合主旨和例证题。",
-              "可能考查 purpose、ambition、strength 和 trajectory 的区别，以及 three 5-year life paths 如何支持论证。",
-              "词汇覆盖 daunting、capacious、reimagine、trajectory 和 cultivate 等抽象表达。",
-              "写作可借鉴先否定单一路径，再用工具和具体步骤把抽象建议落地。"
-            ],
-            "vocabulary": [
-              {
-                "word": "daunting",
-                "phonetic": "/ˈdɔːntɪŋ/",
-                "part": "adj.",
-                "translation": "令人却步的；使人畏惧的"
-              },
-              {
-                "word": "capacious",
-                "phonetic": "/kəˈpeɪʃəs/",
-                "part": "adj.",
-                "translation": "宽广的；容量大的"
-              },
-              {
-                "word": "reimagine",
-                "phonetic": "/ˌriːɪˈmædʒɪn/",
-                "part": "v.",
-                "translation": "重新构想；重新设想"
-              },
-              {
-                "word": "ambitious",
-                "phonetic": "/æmˈbɪʃəs/",
-                "part": "adj.",
-                "translation": "有雄心的；宏大的"
-              },
-              {
-                "word": "reacquaint",
-                "phonetic": "/ˌriːəˈkweɪnt/",
-                "part": "v.",
-                "translation": "重新熟悉；重新了解"
-              },
-              {
-                "word": "signature strengths",
-                "phonetic": "/ˈsɪgnətʃə streŋθs/",
-                "part": "n. phr.",
-                "translation": "核心优势；标志性强项"
-              },
-              {
-                "word": "cultivate",
-                "phonetic": "/ˈkʌltɪveɪt/",
-                "part": "v.",
-                "translation": "培养；发展"
-              },
-              {
-                "word": "trajectory",
-                "phonetic": "/trəˈdʒektəri/",
-                "part": "n.",
-                "translation": "轨迹；发展方向"
-              },
-              {
-                "word": "radical",
-                "phonetic": "/ˈrædɪkl/",
-                "part": "adj.",
-                "translation": "根本性的；彻底的"
-              },
-              {
-                "word": "iterative",
-                "phonetic": "/ˈɪtərətɪv/",
-                "part": "adj.",
-                "translation": "迭代的；逐步改进的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Purpose doesn’t have to be huge and ambitious. The idea of a life purpose or a calling can be daunting.",
-                "analysis": [
-                  "第一句否定了把人生目的等同于宏大成就的常见预设。",
-                  "第二句承接说明这种宏大观念为何令人却步。",
-                  "purpose、life purpose 和 calling 构成概念并列，便于比较抽象名称。",
-                  "The idea of ... can be daunting 使用“判断评估主语 + 表心理感受形容词”结构。",
-                  "该句为下文将目的定义为日常意义感作铺垫。"
-                ],
-                "translation": "人生目标不必宏大而有雄心。人生目的或使命感这一想法可能令人望而却步。"
-              },
-              {
-                "original": "Purpose is something in reach for all of us: if you wake up with a sense that your life has direction, that something you’re doing is meaningful, and with a sense of connection to something bigger than yourself, well, that feeling is purpose.",
-                "analysis": [
-                  "冒号后解释前半句中的 purpose 具体指什么。",
-                  "三个 that 从句并列，分别描述方向感、意义感和归属感。",
-                  "that something you’re doing is meaningful 是名词从句嵌套在感官结构中。",
-                  "if 引导条件分句，well 强化结论性语气。",
-                  "well 使原本抽象的定义更口语化，也体现文章面向普通读者的风格。"
-                ],
-                "translation": "人生目标是人人都能触及的东西：如果你醒来时能感到生活有方向、正在做的事有意义，并感到与自身之外的事物相连，那么这种感觉就是目标。"
-              },
-              {
-                "original": "Life #1: the path you’re on now. Life #2: an alternative path. Life #3: the Wildcard!",
-                "analysis": [
-                  "三个并列短语用编号与冒号形成清晰的图示化结构。",
-                  "Life #1 表示现实路径，是后续比较的基准。",
-                  "Life #2 是替代方案，体现渐进式或迭代式转变。",
-                  "Life #3 的 Wildcard 强调彻底偏离和突破资源限制。",
-                  "感叹号使工具描述具有鼓励性，而不改变它作为测试工具的本质。"
-                ],
-                "translation": "人生方案一：你现在走的道路。人生方案二：一条替代道路。人生方案三：不按常理出牌！"
-              }
-            ]
-          },
-          {
-            "title": "Scottish Budget: 'Landlord tax' to be introduced, Gilruth announces",
-            "source": "BBC News",
-            "published": "2026-12-03",
-            "url": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o",
-            "readingTime": 5,
-            "topic": "economics and public policy",
-            "summary": "BBC 报道苏格兰公布2027—28年度预算，新增房东税并提高私人飞机税。财政大臣 Jenny Gilruth 计划把房产收入所得税上调6个百分点，以弥补租房者政策所需资金，理由是有房东获得可观利润而部分租房者承受生活压力。文章还指出私人飞机税将于2028年4月从英国税率提高至五倍，短途伦敦航班预估税额约750英镑，长途航班约6000英镑。作者同时交代收入税门槛将随通胀调整、冻结高收入门槛可能把部分人推入更高税阶，以及预算需要应对650万英镑的实际削减和税收预测下调。反对党、研究机构和苏格兰差异化税制都被纳入，文章呈现税收再分配、预算约束与政策可行性的多方角力。",
-            "reason": [
-              "主题属于财政政策、税收分配和公共支出，贴近考研英语 II 对经济治理和社会公平的命题。",
-              "文章采用“新税宣布—政策理由—具体数字—反对或替代意见—财政约束”的倒金字塔与递进结构。",
-              "可能考查 levy、threshold、real-terms cut、block grant 和 shortfall 等经济词汇及数字关系。",
-              "词汇覆盖 allowance、threshold、revenue、modelling、revaluation 和 settlement 等预算表达。",
-              "写作可借鉴用具体税率、预算规模和反对意见构造“问题—措施—成本—争议”的经济议论文。"
-            ],
-            "vocabulary": [
-              {
-                "word": "levy",
-                "phonetic": "/ˈlevi/",
-                "part": "n./v.",
-                "translation": "征收；税款"
-              },
-              {
-                "word": "renter",
-                "phonetic": "/ˈrentər/",
-                "part": "n.",
-                "translation": "租房者；承租人"
-              },
-              {
-                "word": "threshold",
-                "phonetic": "/ˈθreʃhəʊld/",
-                "part": "n.",
-                "translation": "门槛；起征点"
-              },
-              {
-                "word": "real-terms",
-                "phonetic": "/ˈriːəl tɜːmz/",
-                "part": "adj.",
-                "translation": "按实际价值计算的；剔除通胀的"
-              },
-              {
-                "word": "block grant",
-                "phonetic": "/blɒk grɑːnt/",
-                "part": "n.",
-                "translation": "一次性拨款；统筹拨款"
-              },
-              {
-                "word": "modelling",
-                "phonetic": "/ˈmɒdəlɪŋ/",
-                "part": "n.",
-                "translation": "模型分析；模型预测"
-              },
-              {
-                "word": "shortfall",
-                "phonetic": "/ˈʃɔːtfɔːl/",
-                "part": "n.",
-                "translation": "短缺；不足额"
-              },
-              {
-                "word": "settlement",
-                "phonetic": "/ˈsetlmənt/",
-                "part": "n.",
-                "translation": "拨款安排；和解方案"
-              },
-              {
-                "word": "revaluation",
-                "phonetic": "/ˌriːvæljuˈeɪʃn/",
-                "part": "n.",
-                "translation": "重新估值；重估"
-              },
-              {
-                "word": "inflation-linked",
-                "phonetic": "/ɪnˈfleɪʃn lɪŋkt/",
-                "part": "adj.",
-                "translation": "与通胀挂钩的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "A “landlord tax” is to be introduced in Scotland, the government has announced.",
-                "analysis": [
-                  "主语是 A landlord tax，核心是政府宣布将征收房东税。",
-                  "be to be introduced 表示被提议或计划实施，尚未等同于已经生效。",
-                  "插入成分 the government has announced 是新闻报道常见的归因结构。",
-                  "引号中的 landlord tax 是报道性简称，而非官方税种的正式名称。",
-                  "该句适合训练新闻标题和导语中被动语态与归因表达。"
-                ],
-                "translation": "苏格兰政府宣布，将在苏格兰引入一种“房东税”。"
-              },
-              {
-                "original": "The government has pledged real-terms increases for colleges, police and the fire service, with extra funding for the NHS and councils.",
-                "analysis": [
-                  "主干是 The government has pledged real-terms increases for ...。",
-                  "for colleges, police and the fire service 指明新增支出的主要对象。",
-                  "real-terms 表示扣除通胀后的实际增长，不等于名义增长。",
-                  "with extra funding for the NHS and councils 是分词式附加状语，补充公共领域投入。",
-                  "该句体现预算通过多个部门分配而非只削减或只征税。"
-                ],
-                "translation": "政府承诺对学院、警察和消防部门提供按实际价值计算的增长，并为 NHS 和地方议会追加资金。"
-              },
-              {
-                "original": "Economists have pointed out that the government is getting less in real-terms next year because it received extra money this year.",
-                "analysis": [
-                  "主句 economists have pointed out 引入专家异议和解释。",
-                  "that 从句说明预算数字在实际价值上低于表面印象。",
-                  "less in real-terms 表示扣除通胀或基准变化后的实际下降。",
-                  "because 引导原因，解释今年一次性教育拨款造成明年数据失真。",
-                  "该句适合分析新闻报道中的数据争议和因果关系。"
-                ],
-                "translation": "经济学家指出，由于政府今年获得了额外资金，明年按实际价值计算得到的资金反而会减少。"
               }
             ]
           }
