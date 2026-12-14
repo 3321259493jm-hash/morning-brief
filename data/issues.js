@@ -1,6 +1,477 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-13T17:56:42+08:00",
+  "updatedAt": "2026-12-14T18:36:25+08:00",
   "issues": [
+    {
+      "date": "2026-12-14",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦编程模型、决策型模型与 Gemini 应用连接；配额、地区、费用与企业策略以官方页面为准。",
+        "updates": [
+          {
+            "event": "GPT-6.3 Astra 在 GitHub Copilot 正式开放",
+            "summary": "GitHub 官方宣布 GPT-6.3 Astra 可用于 Copilot 的代理编程、长任务和终端工作；官方称早期测试中它以更少的 token 和步骤完成终端任务，并在代码审查中发现更多真实问题。",
+            "howTo": "在支持的 VS Code、Copilot CLI、GitHub coding agent、GitHub Copilot app 或 github.com 等入口打开模型选择器，选择 GPT-6.3 Astra；若未见到该模型，需等待渐进式部署或由企业管理员检查策略。",
+            "impact": "学生可用它处理跨文件重构、终端自动化、代码审查和较长的课程项目；仍应要求输出附带改动位置，并运行测试确认结果。",
+            "free": "官方未说明 Copilot Free 是否可用；该模型面向 Pro+、Max、Business 和 Enterprise 用户，按供应商统一价格计费，Gradual rollout 和地区或精确配额官方未说明。",
+            "category": "GitHub Copilot 模型更新",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-12-11",
+              "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+            }
+          },
+          {
+            "event": "GitHub Copilot 增加决策模型",
+            "summary": "Copilot SDK 与所有 Copilot 客户端开始提供决策模型公共预览，可一次处理是非题、多选题和概率评分，适合路由、升级判断和结构化分类。",
+            "howTo": "在 Copilot SDK 中调用 decisions.ask 与 models.list；在 Copilot CLI 中可用 copilot -p 配合 --decision 和管道输入。决策模型不出现在交互式模型选择器中。",
+            "impact": "学生写自动评分、issue 分类或代理工作流时，可用它替代冗长的聊天回合，但应保留原始文本、阈值和人工复核。",
+            "free": "官方称公共预览覆盖所有 Copilot 套餐；配额、地区、企业策略和计费规则官方未说明。",
+            "category": "GitHub Copilot 编程工具更新",
+            "source": {
+              "name": "GitHub Changelog",
+              "published": "2026-12-12",
+              "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+            }
+          },
+          {
+            "event": "Gemini 新增 70+ 连接应用",
+            "summary": "Gemini 官方公布新增日程、待办、会议纪要、域名、房产、健康和药品比较等连接应用，用户可在聊天中通过 @ 提及或直接点名应用来交接任务。",
+            "howTo": "在 Gemini 设置中连接 Any.do、ReadAI、GoDaddy、Hublocal、Realtor.com、Calm 或 Cost Plus Drugs 等应用；也可在对话中写出应用名或使用 @ 提及。",
+            "impact": "学生可用已授权连接整理日程、制作会议纪要或比较药品与健康选项，但涉及账号、住址和医疗信息时应先检查权限与隐私。",
+            "free": "官方未说明哪些地区、账号或套餐可用，也未说明应用可能产生的订阅费、配额或数据处理限制。",
+            "category": "Gemini 应用生态更新",
+            "source": {
+              "name": "Google 官方博客",
+              "published": "2026-12-10",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "Gemini Free 零元长期网页与应用入口",
+            "summary": "Gemini 官方订阅页列出 0 美元/月的 Free 套餐，包含网页及移动端的 Gemini app、图像生成与编辑、Deep Research、Gemini Live、Canvas 和 Notebook 等入口。",
+            "howTo": "登录含 Google Account 的 Gemini 应用或网页，保持 Free 套餐即可在兼容功能中使用。",
+            "impact": "适合课程资料整理、英文改写、阅读摘要、基础图像构思和研究提纲；功能与地区差异仍需现场核验。",
+            "free": "官方明确标价为 0 美元/月；精确地域、每项功能配额、动态限额和到期规则官方未说明。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Gemini 官方订阅页",
+              "published": "官方未说明",
+              "url": "https://gemini.google/subscriptions/"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月补全与有限代理入口",
+            "summary": "GitHub Copilot 官方套餐页提供 0 美元 Free 计划，每月包含 2,000 次补全，并可访问 Copilot CLI、代理模式和 Fusion Standard。",
+            "howTo": "登录 GitHub 账号，在 Copilot 页面或支持的编辑器中选择 Free 计划并查看剩余额度。",
+            "impact": "适合课程编程、代码解释、调试、项目原型与小型代理任务。",
+            "free": "官方明确为 0 美元、每月 2,000 次补全且无需信用卡；聊天、代理精确配额、地区和账户资格官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "GitHub Copilot 官方套餐页",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "经 GitHub Education 审核的学生可领取开发工具、云资源、学习内容和合作伙伴权益，并可查看 Copilot 等体验包。",
+            "howTo": "使用学生身份登录 GitHub Education，提交学校信息和证明并完成审核；通过后逐项领取 pack 内权益。",
+            "impact": "适合课程项目、作品集、云部署、竞赛和准备开发认证。",
+            "free": "官方说明面向经验证学生；资格、地区、每项额度、有效期和审核要求官方未统一说明。",
+            "category": "verified student / education benefit",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Kaggle 免费云端 Notebook 与公开数据",
+            "summary": "Kaggle 官方页面提供免费云端 Notebook、公开数据集、社区分享和运行 AI/ML代码的入口。",
+            "howTo": "登录 Kaggle，进入 Code，创建或复制 Notebook，挂载公开数据集并运行。",
+            "impact": "适合数据分析作业、机器学习实验、公开数据复现和竞赛准备。",
+            "free": "官方称可免费使用并提供 GPU；精确 GPU 型号、会话时长、配额、地区和到账规则官方未统一说明。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Kaggle 官方 Notebooks 页面",
+              "published": "官方未说明",
+              "url": "https://www.kaggle.com/code"
+            }
+          },
+          {
+            "event": "Hugging Face 免费 Hub 与 ZeroGPU 空间",
+            "summary": "Hugging Face 官方定价页列出免费账号与免费的 CPU/ZeroGPU Space 算力入口，可用于共享模型、数据集和实验应用。",
+            "howTo": "注册账号，在 Spaces 中选择公开或 ZeroGPU 应用；开发者也可把模型或数据集发布到 Hub。",
+            "impact": "适合复现开源模型、做小型演示、共享课程项目和运行免费实验。",
+            "free": "官方列出 ZeroGPU 为免费，且说明其最高显存可达 96 GB；精确排队、单次运行时长、地区和配额官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "Hugging Face 官方定价页",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "Google Colab 免费云端 Notebook",
+            "summary": "Google 官方 Colab 登录入口提供在浏览器中运行 Python 和机器学习 Notebook 的云端工具。",
+            "howTo": "在 Google Colab 登录账号，新建 notebook，上传或挂载数据并运行代码；可在文件中安装所需 Python 包。",
+            "impact": "适合课程数据分析、深度学习实验、图表处理和小型模型复现。",
+            "free": "官方未说明精确免费配额、GPU 型号、地区、会话时长或付费升级限制。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Google Colaboratory 官方入口",
+              "published": "官方未说明",
+              "url": "https://colab.research.google.com/signup"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+            "source": "BBC",
+            "published": "2026-12-14",
+            "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+            "readingTime": 8,
+            "topic": "economics and energy transition",
+            "summary": "文章报道 BP 将以36亿美元把北海剩余资产出售给 Serica，结束逾60年的英国海域经营。文章先交代交易规模、资产范围和BP的战略撤退，再说明北海油气正因税负高、油气储量减少及全球资本竞争而失去吸引力；它引用BP首席执行官和前战略高管的观点，指出重组可简化业务，却可能引发就业、税收和能源安全问题。文章还把气候评估纳入讨论：环境组织认为继续开发难以兼容减排目标，而官方数据显示，拟议项目只占未来十年天然气需求的一小部分。整体结论不是简单支持退出或继续开采，而是强调资本、税收、就业与气候目标之间的结构性冲突。",
+            "reason": [
+              "主题是能源企业战略与经济转型，贴合考研英语商业、经济和环境议题。",
+              "结构以交易事实开篇，再对比企业、政府、地方就业和环保组织立场，适合训练“现象—原因—争议—影响”的阅读框架。",
+              "阅读理解可考查北海退出的直接原因、Serica的角色、税收政策及 Rosebank 等后续影响。",
+              "词汇覆盖 assets、hostile environment、windfall tax、productive life 和 exploration 等经济与能源表达。",
+              "写作可借鉴用数字和多方观点论证产业转型中的取舍，而非只呈现单一立场。"
+            ],
+            "vocabulary": [
+              {
+                "word": "asset",
+                "phonetic": "/ˈaset/",
+                "part": "n.",
+                "translation": "资产；财产"
+              },
+              {
+                "word": "exit",
+                "phonetic": "/ˈeksɪt/",
+                "part": "n./v.",
+                "translation": "退出；撤出"
+              },
+              {
+                "word": "hostile",
+                "phonetic": "/ˈhɒstaɪl/",
+                "part": "adj.",
+                "translation": "敌意的；不利的"
+              },
+              {
+                "word": "windfall tax",
+                "phonetic": "/ˈwɪndfɔːl tæks/",
+                "part": "n.",
+                "translation": "暴利税；意外利润税"
+              },
+              {
+                "word": "exploration",
+                "phonetic": "/ˌekspləˈreɪʃn/",
+                "part": "n.",
+                "translation": "勘探；探索"
+              },
+              {
+                "word": "supply chain",
+                "phonetic": "/səˈplaɪ tʃeɪn/",
+                "part": "n.",
+                "translation": "供应链"
+              },
+              {
+                "word": "untapped",
+                "phonetic": "/ˌʌnˈtæpt/",
+                "part": "adj.",
+                "translation": "未开发的；尚未利用的"
+              },
+              {
+                "word": "productive life",
+                "phonetic": "/prəˈdʌktɪv laɪf/",
+                "part": "n.",
+                "translation": "生产寿命；有效开采期"
+              },
+              {
+                "word": "portfolio",
+                "phonetic": "/pɔːtˈfəʊliəʊ/",
+                "part": "n.",
+                "translation": "投资组合；业务组合"
+              },
+              {
+                "word": "transitional",
+                "phonetic": "/trænˈzɪʃənəl/",
+                "part": "adj.",
+                "translation": "过渡性的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "BP’s sale of the operation ... was announced in July following a review by the then new chief executive, Meg O’Neill.",
+                "analysis": [
+                  "主干是 sale was announced",
+                  "介词短语 in July限定宣布时间",
+                  "following引出先前已完成的review",
+                  "by Meg O’Neill说明review的实施者",
+                  "句中把交易与管理层审查相联系"
+                ],
+                "translation": "在当时新上任的首席执行官梅格·奥尼尔完成一次审查后，BP于7月宣布出售该业务。"
+              },
+              {
+                "original": "Butler said the North Sea is a hostile environment for oil and gas businesses because of high taxes.",
+                "analysis": [
+                  "主干是 Butler said",
+                  "宾语从句用 the North Sea is a hostile environment",
+                  "for oil and gas businesses限定受影响主体",
+                  "because of high taxes给出主因",
+                  "句子体现引用观点与因果解释的组合"
+                ],
+                "translation": "巴特勒表示，由于税负高，北海对石油和天然气企业而言是一个不利环境。"
+              },
+              {
+                "original": "The following year, as BP attempted to move the rig to a new site, the Sea Gem collapsed.",
+                "analysis": [
+                  "主句是 the Sea Gem collapsed",
+                  "the following year交代时间背景",
+                  "as引导时间同时发生的动作",
+                  "move the rig表达转移钻井平台",
+                  "句中由当代交易扩展到历史事故"
+                ],
+                "translation": "第二年，当BP试图将钻井平台迁往新地点时，Sea Gem平台发生坍塌。"
+              }
+            ]
+          },
+          {
+            "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+            "source": "The Guardian",
+            "published": "2026-12-14",
+            "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+            "readingTime": 9,
+            "topic": "society and international relations",
+            "summary": "文章报道人权组织敦促欧盟在与海湾国家建立贸易及安全关系时，把人权作为核心议题，而不是交易的附带考虑。文章首先交代欧盟—海湾合作委员会会议的地缘政治背景，随后列举政治犯、劳工虐待、死刑、战争罪指控及被指受压制的言论自由。作者援引Human Rights Watch的统计和对欧盟作用的批评，并说明海湾国家否认相关指控及欧盟尚未回应。文章最后指出欧盟在外交分歧与经济安全利益间的张力，提出以具体人权要求约束双边协议这一论点。",
+            "reason": [
+              "主题涉及人权、外交合作与经济利益，适合考研英语社会与国际关系议题。",
+              "文章采用会议背景—组织诉求—具体证据—官方回应缺口的清晰递进结构。",
+              "阅读理解可考查EU应优先何种原则、人权组织援引哪些例证，以及报道为何保留对当事方的中立表达。",
+              "词汇覆盖 afterthought、leverage、bilateral、migrant workers 和 freedom of expression 等高频表达。",
+              "写作可借鉴用具体数字、引语和反对观点建立有层次的论证。"
+            ],
+            "vocabulary": [
+              {
+                "word": "afterthought",
+                "phonetic": "/ˈɑːftəθɔːt/",
+                "part": "n.",
+                "translation": "事后想法；附带考虑"
+              },
+              {
+                "word": "volatility",
+                "phonetic": "/ˌvɒləˈtɪləti/",
+                "part": "n.",
+                "translation": "不稳定性；波动性"
+              },
+              {
+                "word": "leverage",
+                "phonetic": "/ˈliːvərɪdʒ/",
+                "part": "n.",
+                "translation": "影响力；杠杆作用"
+              },
+              {
+                "word": "bilateral",
+                "phonetic": "/baɪˈlætrəl/",
+                "part": "adj.",
+                "translation": "双边的"
+              },
+              {
+                "word": "plight",
+                "phonetic": "/plaɪt/",
+                "part": "n.",
+                "translation": "困境；苦境"
+              },
+              {
+                "word": "prisoner",
+                "phonetic": "/ˈprɪzənər/",
+                "part": "n.",
+                "translation": "囚犯"
+              },
+              {
+                "word": "migrant worker",
+                "phonetic": "/ˈmaɪɡrənt ˈwɜːrkər/",
+                "part": "n.",
+                "translation": "外来务工人员；移民劳动者"
+              },
+              {
+                "word": "counter-terrorism",
+                "phonetic": "/ˌkaʊntəˈterərɪzəm/",
+                "part": "n./adj.",
+                "translation": "反恐的；反恐措施"
+              },
+              {
+                "word": "freedom of expression",
+                "phonetic": "/ˈfriːdəm əv ɪkˈspreʃn/",
+                "part": "n.",
+                "translation": "表达自由"
+              },
+              {
+                "word": "shortcoming",
+                "phonetic": "/ˈʃɔːtkʌmɪŋ/",
+                "part": "n.",
+                "translation": "缺点；不足"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.",
+                "analysis": [
+                  "主干是 The EU was urged",
+                  "to press for human rights reforms是被动后接的不定式目的",
+                  "in the Gulf限定改革地区",
+                  "as引导与会议同时发生的背景",
+                  "句中以 as 连接人权诉求和安全会议"
+                ],
+                "translation": "正当欧洲部长与海湾地区官员会谈安全问题时，欧盟被敦促推动海湾地区的人权改革。"
+              },
+              {
+                "original": "Human rights should be the core of EU relations with GCC countries, but they have become less than an afterthought.",
+                "analysis": [
+                  "第一分句提出规范性判断",
+                  "second分句用转折说明现实偏离",
+                  "core of ...强调人权应占中心位置",
+                  "less than an afterthought是夸张式评价",
+                  "but构成政策应然与现实落差的逻辑"
+                ],
+                "translation": "人权应当成为欧盟与海湾合作委员会国家关系的核心，但现实中它甚至不如事后才考虑的附带事项。"
+              },
+              {
+                "original": "HRW claims the EU is failing to use its leverage to push for progress on human rights.",
+                "analysis": [
+                  "主干是 HRW claims",
+                  "宾语从句描述欧盟未能使用杠杆",
+                  "use its leverage是核心行为表达",
+                  "to push for progress说明影响力的目标",
+                  "句中保留了 advocacy group 的主体立场"
+                ],
+                "translation": "人权观察组织声称，欧盟未能利用其影响力推动人权进步。"
+              }
+            ]
+          },
+          {
+            "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+            "source": "NPR",
+            "published": "2026-12-14",
+            "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+            "readingTime": 7,
+            "topic": "environment and public safety",
+            "summary": "文章报道甘肃省与宁夏交界发生强震，至少62人遇难、121人受伤，救援人员在零下3摄氏度左右搜救被困者。报道先核对州地震监测机构和美国地质调查局的震级差异，再列出人员伤亡、救援力量、道路管制和紧急物资等具体数据。文章还说明当局派发冬季帐篷、炉具和大衣，并疏散居民、限制航拍和聚集，凸显灾害救援中的协调与寒冷风险。报道以官方来源为主，未把各方数据混为一谈，因此既呈现事件规模，也保留震级口径差异。",
+            "reason": [
+              "主题涉及自然灾害、公共安全与应急管理，适合考研英语健康、环境和社会治理主题。",
+              "结构先呈现灾害数据，再解释救援部署、气温与临时管制，适合训练事实型新闻的层次识别。",
+              "阅读理解可考查不同震级来源、伤亡分布、救援规模以及临时措施的目的。",
+              "词汇覆盖 magnitude、rubble、rescue team、evacuate 和 emergency shelter 等公共安全表达。",
+              "写作可借鉴按地点、时间、规模、措施和结果组织突发事件报道。"
+            ],
+            "vocabulary": [
+              {
+                "word": "earthquake",
+                "phonetic": "/ˈɜːθkweɪk/",
+                "part": "n.",
+                "translation": "地震"
+              },
+              {
+                "word": "magnitude",
+                "phonetic": "/ˈmæɡnɪtjuːd/",
+                "part": "n.",
+                "translation": "震级；重要性"
+              },
+              {
+                "word": "rubble",
+                "phonetic": "/ˈrʌbl/",
+                "part": "n.",
+                "translation": "瓦砾；碎石"
+              },
+              {
+                "word": "rescue team",
+                "phonetic": "/ˈreskjuː tiːm/",
+                "part": "n.",
+                "translation": "救援队"
+              },
+              {
+                "word": "evacuate",
+                "phonetic": "/ɪˈvækjueɪt/",
+                "part": "v.",
+                "translation": "疏散；撤离"
+              },
+              {
+                "word": "injury",
+                "phonetic": "/ˈɪndʒəri/",
+                "part": "n.",
+                "translation": "受伤；损伤"
+              },
+              {
+                "word": "temporary shelter",
+                "phonetic": "/ˈtemprəri ˈʃeltər/",
+                "part": "n.",
+                "translation": "临时住所；避难所"
+              },
+              {
+                "word": "emergency",
+                "phonetic": "/ɪˈmɜːdʒənsi/",
+                "part": "n./adj.",
+                "translation": "紧急情况；应急的"
+              },
+              {
+                "word": "instruct",
+                "phonetic": "/ɪnˈstrʌkt/",
+                "part": "v.",
+                "translation": "指示；要求"
+              },
+              {
+                "word": "restricted",
+                "phonetic": "/rɪˈstrɪktɪd/",
+                "part": "adj.",
+                "translation": "受限制的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 62 people and injuring 121.",
+                "analysis": [
+                  "主句是 A strong earthquake struck",
+                  "northwestern China’s Gansu province是地点补充",
+                  "early Monday限定发生时间",
+                  "killing ...是现在分词表示伴随结果",
+                  "and injuring并列伤亡统计"
+                ],
+                "translation": "周一早间，一次强烈地震袭击中国西北部甘肃省，造成至少62人死亡、121人受伤。"
+              },
+              {
+                "original": "Rescuers searched for people trapped in the rubble in freezing temperatures around 27 degrees Fahrenheit.",
+                "analysis": [
+                  "主干是 Rescuers searched",
+                  "for people trapped是搜寻对象",
+                  "in the rubble限定被困地点",
+                  "in freezing temperatures说明环境条件",
+                  "around 27 degrees Fahrenheit补充具体低温"
+                ],
+                "translation": "救援人员在大约华氏27度的严寒中搜寻困在瓦砾中的人员。"
+              },
+              {
+                "original": "China’s emergency management agency said authorities were sending relief items to Gansu and Ningxia.",
+                "analysis": [
+                  "主干是 agency said",
+                  "宾语从句 authorities were sending relief items表达进行中救援",
+                  "to Gansu and Ningxia限定物资流向",
+                  "emergency management agency是信息来源",
+                  "句中体现官方来源、物资与地区的因果关系"
+                ],
+                "translation": "中国应急管理部门表示，当局正在向甘肃和宁夏发送救灾物资。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-13",
       "status": "ready",
@@ -2532,490 +3003,6 @@ window.BRIEFING_DATA = {
                   "句末still helping体现即使门槛很低仍能持续产生作用。"
                 ],
                 "translation": "你做多少并不重要。即使只是一本没有文字的小书，也仍在帮助孩子认识整个世界。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦三项可执行的 AI 与开发更新，以及经官方页面复核仍可领取或使用的免费资源；未写明的价格、地区和配额保持标注为官方未说明。",
-        "updates": [
-          {
-            "event": "OpenAI 将 Dots 的可用范围扩大到 Plus 和新地区",
-            "summary": "OpenAI 宣布 Dots 在 Plus、Pro、Business 与 Enterprise 等计划间扩展：Plus 用户可在全球使用，欧洲经济区、英国和瑞士用户获得更多计划支持；同时新增任务活动视图、移动端入口与经审批的支付、登录操作。",
-            "howTo": "登录 chatgpt.com/dots/start 试用或创建 Dot；在 ChatGPT 的工作区或移动端入口启用；连接邮箱、日历等应用前逐项审批权限，重要操作仍需用户确认。",
-            "impact": "学生可让 Dot 代办课程日程、文件整理、求职跟进和重复表格工作，但在交易、付款或发送邮件前应保留人工确认步骤。",
-            "free": "Dots 对 Plus、Pro、Business 和 Enterprise 的具体资格已列出；是否面向免费版、各计划配额、地区例外及使用期限官方未统一说明。",
-            "category": "产品更新 / 代理助手",
-            "source": {
-              "name": "OpenAI 官方博客",
-              "published": "2026-12-02",
-              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-            }
-          },
-          {
-            "event": "Google 发布 Gemini 4 Live 与 Live Translate",
-            "summary": "Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate：前者更快、支持复杂工具调用、自定义声音与实时视觉，后者面向 70 多种语言的实时语音翻译并改善回声抑制。",
-            "howTo": "在 Google AI Studio 的 Live 页面或 Gemini Live API 选择 Gemini 4 Live；开发者可调用语音、翻译、视觉和声音配置；Gemini 4 Live 已进入 Gemini app 和部分实验入口，Live Translate 正在 Google Translate 与 Google Meet 中推出。",
-            "impact": "适合口语练习、跨语言远程会议、实时字幕和有声资料整理；学生可先用短对话测试延迟、翻译准确度和声音设置，再决定是否接入课程项目。",
-            "free": "官方未说明具体免费配额、地区、API 计费、Google Workspace 资格或模型何时全量上线；使用页面会随所选版本和账户展示可用性。",
-            "category": "模型发布 / 实时语音",
-            "source": {
-              "name": "Google AI 官方博客",
-              "published": "2026-12-02",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-            }
-          },
-          {
-            "event": "GitHub Copilot Code Review 新增依赖风险扫描",
-            "summary": "GitHub 在 Copilot Code Review 公测中增加依赖漏洞和许可证合规扫描：拉取请求新增或更新包时，可标出已审核的漏洞、严重度、首个修复版本以及不在常用许可名单内的许可证。",
-            "howTo": "打开仓库或组织 Settings，进入 Copilot 的 Code review，分别开启 Dependency vulnerabilities 和 License compliance；提交拉取请求后查看 Copilot 的行内评论并核对首个修复版本。",
-            "impact": "学生和开源贡献者可在合并前发现高风险依赖及许可证冲突，减少盲目接受自动生成依赖的概率；仍需人工核对建议与项目约束。",
-            "free": "该功能面向 Pro、Pro+、Max、Business 和 Enterprise，使用会增加 AI credits；公测地区、配额、何时正式发布和具体价格官方未说明。",
-            "category": "开发工具 / 代码审查",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-03",
-              "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "GitHub 官方定价页提供无需信用卡的 Copilot Free，可在 GitHub、VS Code、Visual Studio、JetBrains 等环境使用基础代码补全和代理功能。",
-            "howTo": "登录 GitHub，打开 github.com/features/copilot/plans，选择 Free 并按提示安装 VS Code、JetBrains 或其他支持的扩展。",
-            "impact": "适合课程编程、调试和小型代理实验；合并代码前应人工检查依赖、许可证和仓库机密。",
-            "free": "$0、无需信用卡；官方列出每月 2,000 次补全、有限聊天和代理使用，以及相应模型；地区、重置细节及更多配额官方未统一说明。",
-            "category": "免费编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Microsoft Copilot Web/App 免费入口",
-            "summary": "Microsoft Copilot 提供网页、桌面和移动入口，可进行聊天、搜索和内容创建；官方页面将基础体验与 Microsoft 365 付费能力区分。",
-            "howTo": "访问 copilot.microsoft.com 或下载官方 Windows、macOS、iOS、Android 应用；登录 Microsoft 账户后使用 Chat、Search 和 Create。",
-            "impact": "适合课程资料检索、文本改写、日程和文档草稿；涉及作业与考试时应保留原始来源并核对事实。",
-            "free": "官方提供可用的登录体验，但免费版精确配额、地区、模型和计费限制官方未统一说明；Microsoft 365 计划另行收费。",
-            "category": "免费网页 / 长期应用",
-            "source": {
-              "name": "Microsoft Copilot 官方页面",
-              "published": "官方未说明",
-              "url": "https://copilot.microsoft.com/"
-            }
-          },
-          {
-            "event": "Google AI Studio Gemini API 免费层",
-            "summary": "Google AI Studio 为部分 Gemini 模型提供免费原型访问，含免费输入和输出 Token，并可直接在控制台创建 API Key。",
-            "howTo": "登录 AI Studio，打开 Gemini Developer API 定价页选择 Free tier 支持的模型，创建 API Key 后在提示词、代码或多模态应用中测试。",
-            "impact": "适合提示工程、课题文本生成、代码原型和模型对比；上线前应核对所选模型的速率、配额与数据政策。",
-            "free": "免费模型的输入和输出不收费；具体 RPM、TPM、每日配额、地区和重置规则官方未统一说明，部分高级模型不在免费层。",
-            "category": "免费 API / 原型开发",
-            "source": {
-              "name": "Google AI Studio 官方定价",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/pricing"
-            }
-          },
-          {
-            "event": "Notion Education",
-            "summary": "Notion 为学生提供免费的学习与协作空间，可用模板管理课表、作业、俱乐部和作品集。",
-            "howTo": "访问 notion.com/product/notion-for-education，选择 Get Notion free，并按学校认证或学生资格提示注册。",
-            "impact": "适合论文资料库、课程笔记、社团协作和个人作品集；可把文献、任务和截止日期集中在一个工作区。",
-            "free": "官方提供学生与教育工作区入口；精确资格、地区例外、配额和到期日官方未统一说明。",
-            "category": "学生教育 / 知识管理",
-            "source": {
-              "name": "Notion 官方 Education 页面",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/product/notion-for-education"
-            }
-          },
-          {
-            "event": "Hugging Face 推理提供商与 Playground",
-            "summary": "Hugging Face 官方提供 Inference Providers 和 Playground，可用一个账户试用数千个文本、图像、视频与语音模型，并按需接入开放 API。",
-            "howTo": "在 huggingface.co/playground 测试模型；需要 API 时创建 fine-grained token，在官方 SDK 或 OpenAI-compatible HTTP 调用中选择 provider。",
-            "impact": "适合比较开放模型、制作课程演示和多模态实验；可先在 Playground 验证，再评估本地部署或托管成本。",
-            "free": "官方提供 Playground；具体免费额度、provider 费用、地区、重置规则和每模型配额官方未统一说明，计算与推理可能按 provider 单独计费。",
-            "category": "免费模型推理入口",
-            "source": {
-              "name": "Hugging Face 官方文档",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/docs/inference-providers/index"
-            }
-          },
-          {
-            "event": "DeepSeek-R1 开放权重",
-            "summary": "DeepSeek-R1 与多个蒸馏模型在 Hugging Face 提供可下载权重，官方模型卡标注 MIT License，可用于研究、微调或本地推理。",
-            "howTo": "打开 DeepSeek-R1 模型卡核对 LICENSE、硬件要求和使用建议；用 Transformers、Ollama 或兼容推理框架加载合适版本。",
-            "impact": "适合数学推理、代码和自建代理实验；可比较显存、速度和推理质量，同时保留本地数据。",
-            "free": "权重和模型卡为公开资源，许可证为 MIT；下载配额、托管推理费用、地区和硬件成本官方未统一说明。",
-            "category": "开放权重 / 本地部署",
-            "source": {
-              "name": "Hugging Face - deepseek-ai",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 将 Copilot、云、开发工具、课程资源和认证等合作权益聚合成 Student Developer Pack，并要求完成学生资格认证。",
-            "howTo": "登录 education.github.com/pack，选择 Sign up for Student Developer Pack，完成学校或学生身份验证后逐项领取合作优惠。",
-            "impact": "适合低成本搭建课程项目、部署演示、学习云开发和准备认证；可集中查看可用合作权益及领取入口。",
-            "free": "面向认证学生；每项权益的额度、地区、到期日、续期资格和领取条件官方未统一说明。",
-            "category": "学生教育 / 开发者工具",
-            "source": {
-              "name": "GitHub Education 官方 Student Developer Pack",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "The battle to boost children's speaking skills in the age of screens",
-            "source": "BBC News",
-            "published": "2026-12-06",
-            "url": "https://www.bbc.co.uk/news/articles/ck987pe8y623o",
-            "readingTime": 9,
-            "topic": "education",
-            "summary": "文章围绕英国新课程改革中的“口头表达能力（oracy）”展开，讨论屏幕、社交媒体、疫情停课和学校评估如何共同影响儿童的说听能力。政府计划把或acy目标纳入各学科，并在六年级评估口语水平；支持者认为结构化谈话、演讲比赛和家庭讨论能重建课堂中的表达与倾听习惯。文章也呈现分歧：社交视频既能训练呈现意识，又可能让儿童追求完美、规避失败；学校会议既能培养参与感，也可能变成高压问责。专家提醒，不同形式的屏幕互动并非全然有害，关键在于是否具有双向、动态和反思性。结论不是简单否定技术，而是主张把或acy置于课程和具体课堂活动中，同时避免把它转化为一种过早、粗暴的考试压力。",
-            "reason": [
-              "主题属于教育公平、课程改革和数字时代学习，贴近考研英语教育、社会与技术议题。",
-              "文章采用政策主张—支持案例—专家反对—政府回应的多方结构，适合主旨、观点和态度题。",
-              "可能考查 oracy、resilience、high-stakes、interactive 和 polarised 等词的语境含义，以及代词和转折逻辑。",
-              "具体词汇与句式兼顾抽象教育概念和日常场景，有助于摘要、同义替换和段落衔接训练。",
-              "写作可借鉴“承认技术积极作用，再指出实施风险，最后以证据限定结论”的平衡论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "oracy",
-                "phonetic": "/ˈɔːrəsi/",
-                "part": "n.",
-                "translation": "口头表达与倾听能力"
-              },
-              {
-                "word": "reform",
-                "phonetic": "/rɪˈfɔːm/",
-                "part": "n.",
-                "translation": "改革；改良"
-              },
-              {
-                "word": "controversially",
-                "phonetic": "/ˌkɒntrəˈvɜːʃəli/",
-                "part": "adv.",
-                "translation": "有争议地"
-              },
-              {
-                "word": "rehearse",
-                "phonetic": "/rɪˈhɜːs/",
-                "part": "v.",
-                "translation": "排练；反复练习"
-              },
-              {
-                "word": "resilience",
-                "phonetic": "/rɪˈzɪliəns/",
-                "part": "n.",
-                "translation": "恢复力；抗压能力"
-              },
-              {
-                "word": "polarised",
-                "phonetic": "/ˈpəʊləraɪzd/",
-                "part": "adj.",
-                "translation": "两极化的；分化的"
-              },
-              {
-                "word": "interactive",
-                "phonetic": "/ˌɪntərˈæktɪv/",
-                "part": "adj.",
-                "translation": "互动的；交互式的"
-              },
-              {
-                "word": "emphasis",
-                "phonetic": "/ˈemfəəsɪs/",
-                "part": "n.",
-                "translation": "强调；重点"
-              },
-              {
-                "word": "accountability",
-                "phonetic": "/əˌkaʊntəˈbɪləti/",
-                "part": "n.",
-                "translation": "问责制；责任制"
-              },
-              {
-                "word": "disruption",
-                "phonetic": "/dɪsˈrʌpʃn/",
-                "part": "n.",
-                "translation": "中断；扰乱"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The ability to communicate through speaking and listening - known as oracy - is a key feature in plans to reform what's taught in England's schools.",
-                "analysis": [
-                  "主干是 The ability is a key feature，核心是口语能力被列为改革重点。",
-                  "through speaking and listening限定 ability 的实现方式。",
-                  "known as oracy 是补充性过去分词短语，解释专业术语。",
-                  "in plans to reform what's taught 为名词 plans 的目的和范围后置修饰。",
-                  "整体句通过破折号插入定义，体现正式解释与政策表述。"
-                ],
-                "translation": "通过说与听进行交流的能力——即口头表达与倾听能力——是改革英格兰学校教学内容计划中的一个关键特征。"
-              },
-              {
-                "original": "Taking part in a school play is better for their communication skills than making TikTok videos, she says, because there is a greater chance to fail.",
-                "analysis": [
-                  "主句比较 school play 与 making TikTok videos 对沟通能力的效果。",
-                  "Taking part in a school play 是动名词主语，后接be better。",
-                  "she says插入句中，表明这是引述而非作者直接判断。",
-                  "because 引导原因从句，解释失败机会带来的学习价值。",
-                  "greater chance to fail 将风险暴露和技能成长相联系。"
-                ],
-                "translation": "她说，参加学校话剧演出比制作抖音视频更有利于沟通技巧，因为话剧中有更大的失败机会。"
-              },
-              {
-                "original": "The ability to come together and hash things out is something that isn't happening naturally.",
-                "analysis": [
-                  "主干是 The ability is something，强调共同讨论能力的缺失。",
-                  "come together and hash things out 是并列动词短语，前者重聚合后者重深入讨论。",
-                  "that isn't happening naturally 是关系从句，修饰先行项 something。",
-                  "否定结构将现象描述为并非自然发生，而需刻意培养。",
-                  "句子承接前文算法与社会分化，形成因果式批评。"
-                ],
-                "translation": "聚在一起、把事情讨论清楚的能力似乎并没有自然形成。"
-              }
-            ]
-          },
-          {
-            "title": "Do you need a back-up bank account? Why millions of people already have one",
-            "source": "BBC News",
-            "published": "2026-12-06",
-            "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
-            "readingTime": 7,
-            "topic": "economics and personal finance",
-            "summary": "文章以越来越多人持有多个银行账户为切入点，既解释预算管理和家庭财务分离的收益，也讨论备用账户在网络攻击或系统故障中的作用。调查数据表明近一半25至64岁的英国成年人拥有不止一个活期账户，而受访者分别通过固定支出账户、弹性支出账户和储蓄账户实现精细预算。专家强调，第二账户只有在余额充足并能通过借记卡等方式正常使用时才是真正的后备方案，单纯开户并不能消除系统性风险。文章没有把多账户化约为唯一优解：有的受访者认为账户越少越易控，传统银行和线上银行的组合也能兼顾人工服务与数字工具。整体结论是，账户数量应服从个人预算复杂度、应急需求和操作纪律，而不是盲目跟随趋势。",
-            "reason": [
-              "主题涉及个人理财、银行风险和数字基础设施，贴近考研英语经济与社会议题。",
-              "文章采用数据引入—个案—专家建议—反对意见的结构，适合细节题、例证题和态度题。",
-              "可能考查 account、outage、budget、resilience、fixed costs 和 variable spending 的语境含义。",
-              "词汇兼有金融术语、日常理财表达和抽象风险词，有利于长难句和同义替换训练。",
-              "写作可借鉴用数据与个案建立真实性，再用专家限定句避免绝对结论。"
-            ],
-            "vocabulary": [
-              {
-                "word": "current account",
-                "phonetic": "/ˈkʌrənt əˈkaʊnt/",
-                "part": "n.",
-                "translation": "活期账户"
-              },
-              {
-                "word": "fixed costs",
-                "phonetic": "/fɪkst kɒsts/",
-                "part": "n.",
-                "translation": "固定支出"
-              },
-              {
-                "word": "variable spending",
-                "phonetic": "/ˈveəriəbl ˈspendɪŋ/",
-                "part": "n.",
-                "translation": "弹性支出"
-              },
-              {
-                "word": "back-up",
-                "phonetic": "/ˈbæk ʌp/",
-                "part": "n.",
-                "translation": "备用方案；后备账户"
-              },
-              {
-                "word": "outage",
-                "phonetic": "/ˈaʊtɪdʒ/",
-                "part": "n.",
-                "translation": "停机；中断"
-              },
-              {
-                "word": "discipline",
-                "phonetic": "/ˈdɪsəplɪn/",
-                "part": "n.",
-                "translation": "自律；遵守规则"
-              },
-              {
-                "word": "guilt-free",
-                "phonetic": "/ˈgɪlt friː/",
-                "part": "adj.",
-                "translation": "不用内疚地支配的"
-              },
-              {
-                "word": "overdraft",
-                "phonetic": "/ˈoʊvədrɑːft/",
-                "part": "n.",
-                "translation": "透支额度"
-              },
-              {
-                "word": "easy-access",
-                "phonetic": "/ˌiːzi ˈækses/",
-                "part": "adj.",
-                "translation": "随时可取用的"
-              },
-              {
-                "word": "cyber-attack",
-                "phonetic": "/ˈsaɪbə rəˌtæk/",
-                "part": "n.",
-                "translation": "网络攻击"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Almost half (49%) of UK adults aged 25 to 64 have more than one current account, according to research from Kroo Bank.",
-                "analysis": [
-                  "主干是 Almost half have more than one current account，数据是论证核心。",
-                  "括号内49%具体化 almost half，增强信息精度。",
-                  "of UK adults aged 25 to 64限定统计人群的年龄范围。",
-                  "according to research from Kroo Bank指出数据来源。",
-                  "句子的功能是用调查数据建立“多账户已相当普遍”的事实。"
-                ],
-                "translation": "根据Kroo银行的研究，近一半（49%）25至64岁的英国成年人拥有一个以上的活期账户。"
-              },
-              {
-                "original": "A second current account with a different bank can provide another way to access money if your main provider experiences an outage, but simply opening one isn't enough.",
-                "analysis": [
-                  "主句说明不同银行的第二账户可能提供备用资金渠道。",
-                  "with a different bank限定账户的关键特征。",
-                  "if引导条件从句，说明只有在主账户发生故障时备用账户才发挥作用。",
-                  "but引出转折，否定单纯开户即可解决风险的看法。",
-                  "句子体现由资源手段到实际可用条件的逻辑收紧。"
-                ],
-                "translation": "如果主要银行账户服务中断，在另一家银行开设第二个活期账户可能提供另一种取款途径，但仅仅开户是不够的。"
-              },
-              {
-                "original": "The important thing is to think about what would work for you if you couldn't access your usual account, whether that's a second account, some emergency cash or another back-up.",
-                "analysis": [
-                  "主干是 The important thing is to think about，核心是个性化应急准备。",
-                  "what would work for you 是固定think about后的宾语从句。",
-                  "if引导假设条件，强调账户不可用时的情境。",
-                  "whether引出的并列选项说明解决方案不只有第二账户。",
-                  "句子通过多选项将结论从产品选择转向用户需求。"
-                ],
-                "translation": "重要的是设想如果无法使用平时的账户，什么方案对你有效，无论是第二个账户、一些应急现金还是其他备用方式。"
-              }
-            ]
-          },
-          {
-            "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-            "source": "The Guardian",
-            "published": "2026-12-05",
-            "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-            "readingTime": 8,
-            "topic": "business and economics",
-            "summary": "文章分析中国新能源汽车制造商为何可能把国内激烈的价格竞争带入英国市场。吉利汽车英国负责人认为，新品牌为了争夺份额会采用更激进的定价，而英国没有欧盟和美国那样的高额关税，且是一个富裕且正在成长的市场。中国品牌在英国已占到三分之一季度销量左右，过剩产能和国内的内卷式竞争为出口提供了动力；不过嘉年华、残值和融资条件可能限制大规模降价。文章以高折扣的比亚迪和持相反看法的奇瑞、Xpeng为例，说明市场结果取决于定价是否能维持产品残值和经销商收益。结论是英国消费者可能获得更低价格和更多选择，但这种乐观仍受品牌定位、二手车价值及长期市场策略制约。",
-            "reason": [
-              "主题属于中英贸易、汽车市场和消费经济，贴近考研英语商业与经济议题。",
-              "文章采用行业观点—市场数据—反方证据—后果预测的递进结构，适合主旨、态度和例证题。",
-              "可能考查 overcapacity、undercut、residual value、trepidation 和 outlet 等词的语境含义。",
-              "中英对比、数字和因果连接可用于推断市场趋势及人物观点。",
-              "写作可借鉴先陈述预测，再用互相冲突的数据和公司观点限制结论。"
-            ],
-            "vocabulary": [
-              {
-                "word": "overcapacity",
-                "phonetic": "/ˌoʊvə kəˈpæsəti/",
-                "part": "n.",
-                "translation": "产能过剩"
-              },
-              {
-                "word": "trepidation",
-                "phonetic": "/ˌtrepɪˈdeɪʃn/",
-                "part": "n.",
-                "translation": "惶恐；不安"
-              },
-              {
-                "word": "undercut",
-                "phonetic": "/ˌʌndərˈkʌt/",
-                "part": "v.",
-                "translation": "削价竞争；低于对手定价"
-              },
-              {
-                "word": "residual value",
-                "phonetic": "/rɪˈzɪdjuəl ˈvæljuː/",
-                "part": "n.",
-                "translation": "残值；二手保值价值"
-              },
-              {
-                "word": "outlet",
-                "phonetic": "/ˈaʊtlɛt/",
-                "part": "n.",
-                "translation": "销售出口；出路"
-              },
-              {
-                "word": "intense competition",
-                "phonetic": "/ɪnˈtens ˌkɒmpəˈtɪʃn/",
-                "part": "n.",
-                "translation": "激烈竞争"
-              },
-              {
-                "word": "market share",
-                "phonetic": "/ˈmɑːrkɪt ʃer/",
-                "part": "n.",
-                "translation": "市场份额"
-              },
-              {
-                "word": "aggressive",
-                "phonetic": "/əˈgresɪv/",
-                "part": "adj.",
-                "translation": "激进的；具有进攻性的"
-              },
-              {
-                "word": "infrastructure",
-                "phonetic": "/ˈɪnfrəstrʌktʃər/",
-                "part": "n.",
-                "translation": "基础设施"
-              },
-              {
-                "word": "accelerate",
-                "phonetic": "/əkˈseləreɪt/",
-                "part": "v.",
-                "translation": "加速"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war.",
-                "analysis": [
-                  "主干是 entrants could prompt manufacturers to drop prices，表达可能性而非确定结果。",
-                  "New Chinese entrants限定主体为新进入英国市场的汽车品牌。",
-                  "prompt...to drop prices是因果型结构，说明竞争压力可能带来的降价行为。",
-                  "as引导原因，指出降价压力源于国内激烈竞争向海外的输出。",
-                  "brutal electric vehicle price war是作者对国内竞争强度的定性。"
-                ],
-                "translation": "新的中国品牌进入英国汽车市场，可能促使制造商降价，因为它们正将本国激烈的电动汽车价格战带到海外。"
-              },
-              {
-                "original": "The UK is attractive for Chinese exporters because it is one of the wealthiest car markets in the world and has not imposed steep tariffs.",
-                "analysis": [
-                  "主句用 is attractive for 判断英国对出口商的吸引力。",
-                  "because引出两个并列原因：市场富裕和关税较低。",
-                  "one of the wealthiest car markets是范围比较结构。",
-                  "steep tariffs表示高额或大幅关税，与欧盟和美国形成隐含对比。",
-                  "句子解释市场进入动机，而非直接预测降价幅度。"
-                ],
-                "translation": "英国对中国出口商具有吸引力，因为这里是世界上最富有的汽车市场之一，而且没有征收高额关税。"
-              },
-              {
-                "original": "Residual values are very important, especially here, Lan said, adding that lowering prices would be very damaging for them.",
-                "analysis": [
-                  "主句采用说话人Lan引导结构，表达他对残值的判断。",
-                  "Residual values在句首突出汽车保值能力这一论证核心。",
-                  "very important和especially here通过强调程度加强地域针对性。",
-                  "adding that引出补充原因，说明降价可能损害品牌利益。",
-                  "direct speech形式呈现反对价格战的观点。"
-                ],
-                "translation": "兰表示，残值非常重要，尤其是在这里，并补充说降价对他们而言会造成很大伤害。"
               }
             ]
           }
