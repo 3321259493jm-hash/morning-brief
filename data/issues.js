@@ -1,6 +1,352 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-17T03:07:46+08:00",
+  "updatedAt": "2026-12-18T10:00:37+08:00",
   "issues": [
+    {
+      "date": "2026-12-18",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 GitHub Copilot 云端个性化、代码质量排查与拉取请求协作；配额、地区和套餐资格以官方页面为准。",
+        "updates": [
+          {
+            "event": "Copilot 可通过 dotfiles 同步云端个性化",
+            "summary": "GitHub 新增将个人 skills、自定义 agents 和自定义 instructions 放进 dotfiles 仓库并同步到 Copilot 云端会话的能力；GitHub.com、GitHub Mobile 和其他云端客户端可共享这些个性化配置。",
+            "howTo": "在个人 dotfiles 仓库中放入 `.copilot` 目录及相应 skills、agents 和 instructions；打开 Copilot 在云端设置，选择该仓库并启用“Sync your customizations to the cloud”，随后在 github.com 的 Customize 页面或 agent picker 中查看。",
+            "impact": "学生可把课程代码规范、常用审查规则和项目提示模板随项目同步，减少重复配置，也能在 github.com 与移动端使用一致的工作方式；提交前仍需检查 agent 权限和生成的变更。",
+            "free": "官方称现已在 github.com 和 GitHub Enterprise Cloud 可用，GitHub Enterprise Server 3.25 将支持；具体哪些套餐、用户配额、地区和额度限制官方未说明。",
+            "category": "GitHub Copilot 个性化",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-17",
+              "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+            }
+          },
+          {
+            "event": "GitHub MCP 新增代码质量发现列表工具",
+            "summary": "GitHub MCP server 的 `list_code_quality_findings` 工具可让 AI agents 列出、排序和翻页查看仓库中的开放或关闭代码质量发现，并与现有详情工具衔接。",
+            "howTo": "在 GitHub MCP server 配置中启用 `code_quality` toolset；仓库需已启用 GitHub Code Quality，并向 agent 提问“列出开放的代码质量发现”或“显示最近 10 条并修复第一条”。",
+            "impact": "课程项目或开源仓库可让 agent 汇总重复、复杂度或可维护性问题，再逐项核对修复方案；生成补丁后仍应运行测试并人工审查。",
+            "free": "官方说明可用于 GitHub Team 和 Enterprise Cloud，不支持 Enterprise Server；价格、配额、地区和其他套餐资格官方未统一说明。",
+            "category": "GitHub MCP 与代码质量",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-17",
+              "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+            }
+          },
+          {
+            "event": "拉取请求 Overview 支持重跑检查与管理评审",
+            "summary": "GitHub 为拉取请求 Overview 公测页新增从页面直接重跑失败的 Checks、从评审卡片 dismiss review，以及查看描述编辑历史、反馈 Copilot review 和恢复分支等操作。",
+            "howTo": "打开拉取请求并选择新 Overview，展开 Checks 后对失败任务使用 Re-run job；有权限时可从 review 卡片的 More actions 菜单选择 Dismiss review 并填写原因。",
+            "impact": "学生在小组项目或课程作业中可减少页面切换，快速重跑构件、整理评审意见并追踪描述变化；dismiss 权限和重跑资格仍需遵守仓库设置。",
+            "free": "官方称该页面在 GitHub Free、Team 和 Enterprise plans 公测；精确配额、地区限制和企业策略官方未说明。",
+            "category": "GitHub 协作更新",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-17",
+              "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free 每月补全与基础入口",
+            "summary": "GitHub 官方套餐页提供 Copilot Free，并列出每月 2,000 次代码补全及支持的编程与聊天入口。",
+            "howTo": "登录 GitHub，在 Copilot 套餐页选择 Free，并在支持的编辑器或 github.com 使用；在账户页面查看剩余用量。",
+            "impact": "适合课程项目代码补全、调试和代码解释；生成内容仍需人工审查。",
+            "free": "官方明确为 $0/月、每月 2,000 次补全且无需信用卡；聊天配额、地区、年龄资格和额度重置规则官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "GitHub Copilot 官方套餐页",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "经 GitHub Education 审核的学生可领取开发工具、云资源、学习课程和合作伙伴权益。",
+            "howTo": "登录 GitHub Education，提交学校与学生身份信息申请 Student Developer Pack；审核通过后逐项领取合作伙伴权益。",
+            "impact": "适合课程项目、作品集、云部署和竞赛准备；每项合作伙伴权益可能有独立资格和期限。",
+            "free": "官方说明面向经审核的学生；具体地区、学校资格、额度、有效期和审核要求官方未统一说明。",
+            "category": "verified student / education benefit",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Gemini API Free 等级",
+            "summary": "Google 官方文档说明 Gemini API Free 等级按 RPM、TPM 和 RPD 限制可用，配额可在 Google AI Studio 查看。",
+            "howTo": "登录 Google AI Studio 创建项目和 API key，在实时配额页面查看模型限额，再按官方文档调用 Gemini API。",
+            "impact": "适合课程原型、摘要、翻译和小型应用验证；开发时应处理 429 限流并核对模型实际配额。",
+            "free": "官方存在 Free 等级；具体模型 RPM、TPM、RPD、地区资格和配额重置以 AI Studio 实时显示为准。",
+            "category": "new-user API credits",
+            "source": {
+              "name": "Google Gemini API 官方文档",
+              "published": "官方未说明",
+              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+            }
+          },
+          {
+            "event": "Claude Free 网页、桌面与移动端",
+            "summary": "Anthropic 官方定价页列出 Claude Free 为 $0，并可在网页、桌面和移动端使用有限的聊天、文件、搜索和代码功能。",
+            "howTo": "登录 Claude并选择 Free，在网页、桌面或移动应用中进行阅读、改写、构思或代码练习。",
+            "impact": "适合英语改写、资料梳理和编程入门；敏感资料、引用与结论仍需人工核验。",
+            "free": "官方标价为 $0，Free 有每 5 小时和每周的限制；精确配额、地区、年龄限制和重置规则官方未说明。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Claude 官方定价页",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "Hugging Face 免费 Hub 与 ZeroGPU",
+            "summary": "Hugging Face 官方定价页列出公开仓库、Spaces 和 ZeroGPU 的免费入口，并明确 ZeroGPU 为免费计算。",
+            "howTo": "注册 Hugging Face 账号，在 Spaces 中创建公开应用或运行支持 ZeroGPU 的项目，按官方文档确认框架与排队限制。",
+            "impact": "适合复现开源模型、制作课程演示、共享数据集或运行小型多模态实验。",
+            "free": "官方列出免费 Hub 与 ZeroGPU；具体配额、排队、会话时长、地区和额度重置规则官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "Hugging Face 官方定价页",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "Kimi K2.5 可下载开放权重",
+            "summary": "Moonshot AI 在 Hugging Face 的官方模型卡提供 Kimi-K2.5 权重，并标注 Modified MIT License。",
+            "howTo": "访问 Moonshot AI 官方 Hugging Face 模型仓库，在兼容环境下载权重或打开仓库中的运行说明；使用前阅读 LICENSE 和模型卡限制。",
+            "impact": "适合本地或托管环境中的视觉理解、跨模态推理和 agentic 工具实验；硬件需求和部署成本需自行测试。",
+            "free": "官方模型卡提供可下载权重并标注 Modified MIT License；托管推理配额、地区、商用限制细节和硬件成本官方未统一说明。",
+            "category": "downloadable open model weights with clear license",
+            "source": {
+              "name": "Moonshot AI 官方 Hugging Face 模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/moonshotai/Kimi-K2.5"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "My £83 a year pension forecast was a shock - it’s never too late to start saving",
+            "source": "BBC",
+            "published": "2026-12-17",
+            "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+            "readingTime": 9,
+            "topic": "economics and retirement",
+            "summary": "文章以一位女性打开养老金年度结算通知、发现退休年金只有每年83英镑为切入点，先说明个人在育儿和兼职工作中中断或忽视储蓄的经历，再用咨询、合并旧养老金和持续投资三个步骤展示补救过程。随后报道把个案上升到制度层面：约1800万英国成年人未存养老，1500万人存得不足，职业中断、兼职和低薪使女性更容易依赖国家养老金。文章还引用养老金顾问和专业人士，强调追踪旧账户、复利、定期小额供款和尽早开始都能改变退休准备程度；结论不是人人都能补上既有差距，而是财富积累与可负担退休生活高度依赖长期行动和制度支持。",
+            "reason": [
+              "主题涉及养老财政、性别差距、个人理财和社会保障，符合考研英语经济与社会议题。",
+              "文章采用个案—制度数据—专家建议—再次个案的递进结构，便于分析例证与概括之间的关系。",
+              "阅读理解可考查复利、职业中断、养老金追踪、男女差距及个人补救与公共问题的区分。",
+              "词汇覆盖pot、consolidate、under-saving、career breaks、compound interest等金融与政策表达。",
+              "写作可借鉴用具体数字和个人经历铺垫，再用官方数据说明结构性问题并给出可操作建议。"
+            ],
+            "vocabulary": [
+              {
+                "word": "pension pot",
+                "phonetic": "/ˈpenʃən pɒt/",
+                "part": "n.",
+                "translation": "养老金账户结余"
+              },
+              {
+                "word": "consolidate",
+                "phonetic": "/kənˈsɒlɪdeɪt/",
+                "part": "v.",
+                "translation": "合并；整合"
+              },
+              {
+                "word": "under-saving",
+                "phonetic": "/ˌʌndəˈseɪvɪŋ/",
+                "part": "n.",
+                "translation": "储蓄不足"
+              },
+              {
+                "word": "auto-enrolment",
+                "phonetic": "/ˌɔːtəʊ ɪnˈrəlmənt/",
+                "part": "n.",
+                "translation": "自动参保；自动加入养老金计划"
+              },
+              {
+                "word": "career break",
+                "phonetic": "/kəˈrɪə breɪk/",
+                "part": "n.",
+                "translation": "职业中断"
+              },
+              {
+                "word": "compound interest",
+                "phonetic": "/ˈkɒmpaʊnd ˈɪntrəst/",
+                "part": "n.",
+                "translation": "复利"
+              },
+              {
+                "word": "contribution",
+                "phonetic": "/ˌkɒntrɪˈbjuːʃən/",
+                "part": "n.",
+                "translation": "缴款；贡献"
+              },
+              {
+                "word": "reliant",
+                "phonetic": "/rɪˈlaɪənt/",
+                "part": "adj.",
+                "translation": "依赖的"
+              },
+              {
+                "word": "retirement prospect",
+                "phonetic": "/rɪˈtaɪəmənt ˈprɒspekt/",
+                "part": "n.",
+                "translation": "退休前景"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "That would give her just £83 a year in her retirement.",
+                "analysis": [
+                  "句子主干是 That would give her £83 a year。",
+                  "That回指前文的约2000英镑养老金账户结余。",
+                  "would表示以当前账户价值推算未来年金，体现假设与条件。",
+                  "介词短语 in her retirement限定供款所能支持的时间段。",
+                  "数字和年金之间形成鲜明对比，是新闻导语中常用的冲击性表达。"
+                ],
+                "translation": "照这样的数额估算，她退休后每年只能得到83英镑。"
+              },
+              {
+                "original": "The sooner we start, the more options we'll have when we reach retirement.",
+                "analysis": [
+                  "句首使用The sooner... the more...的相关比较结构。",
+                  "start与reach retirement构成时间上的先后关系。",
+                  "options表示退休后可选择的生活和财务方案。",
+                  "句中以顾问建议把长期储蓄与未来自由联系起来。",
+                  "该句适合写作中论证“越早行动、选择越多”的因果关系。"
+                ],
+                "translation": "开始得越早，我们退休时能够拥有的选择就越多。"
+              },
+              {
+                "original": "Starting at 40 or 50 still gives you years of potential growth.",
+                "analysis": [
+                  "主干是 Starting at 40 or 50 gives you years。",
+                  "动名词短语作主语，表达特定年龄开始储蓄这一行为。",
+                  "still强调即使起步较晚，仍然存在改进空间。",
+                  "potential growth兼指复利和长期资金增长。",
+                  "句式适合用来提出具有鼓励意义但不夸大效果的建议。"
+                ],
+                "translation": "即使在40岁或50岁才开始，仍然有多年的潜在增长时间。"
+              }
+            ]
+          },
+          {
+            "title": "“Demonic activity is alive and well”: the exorcists of the Caribbean",
+            "source": "The Guardian",
+            "published": "2026-12-17",
+            "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+            "readingTime": 10,
+            "topic": "culture and health",
+            "summary": "文章报道加勒比地区天主教和新教驱魔实践如何与传统宗教、殖民历史及现代精神健康体系交织。报道先描写圣卢西亚神父Lambert St Rose声称驱除恶魔的经历，并说明国际驱魔组织正呼吁教区配备受训人员；随后引用牙买加精神科医生Wendel Abel强调，没有证据显示驱魔本身是有效治疗，失神状态也可能由压力、癫痫、物质滥用或精神疾病引起。文章在宗教信仰与科学证据之间呈现不同的解释标准，也说明许多社区会先求助宗教人士，或者同时接受宗教与精神科帮助。结论并非简单否定文化信念，而是主张尊重信仰、识别危险症状，并让医疗与精神干预协同，而不是互相取代。",
+            "reason": [
+              "主题涉及宗教、文化、精神健康和证据标准，适合考研英语文化与社会议题。",
+              "文章由个案引入，再引入教会政策、文化结构、医学证据和安全风险，形成多层论证。",
+              "阅读理解可考查宗教解释与医学解释的分歧、文化背景、协作模式及拒绝治疗的危险。",
+              "词汇覆盖deliverance、possession、dissociative disorders、dysfunction、persecutory等抽象表达。",
+              "写作可借鉴在尊重文化差异的同时区分信仰体验与临床证据，并提出协作性解决方案。"
+            ],
+            "vocabulary": [
+              {
+                "word": "deliverance",
+                "phonetic": "/dɪˈlɪvə.rəns/",
+                "part": "n.",
+                "translation": "解脱；驱除（邪灵）"
+              },
+              {
+                "word": "possession",
+                "phonetic": "/pəˈzeʃən/",
+                "part": "n.",
+                "translation": "附体；被精神力量控制"
+              },
+              {
+                "word": "exorcist",
+                "phonetic": "/ˈeksɔːsɪst/",
+                "part": "n.",
+                "translation": "驱魔者"
+              },
+              {
+                "word": "dissociative",
+                "phonetic": "/dɪˈsəʊʃiətɪv/",
+                "part": "adj.",
+                "translation": "分离性的；解离的"
+              },
+              {
+                "word": "dysfunction",
+                "phonetic": "/dɪsˈfʌŋkʃən/",
+                "part": "n.",
+                "translation": "功能障碍"
+              },
+              {
+                "word": "precede",
+                "phonetic": "/prɪˈsiːd/",
+                "part": "v.",
+                "translation": "先于；在…之前发生"
+              },
+              {
+                "word": "persecutory",
+                "phonetic": "/pəˈsjuːkətəri/",
+                "part": "adj.",
+                "translation": "被迫害妄想的"
+              },
+              {
+                "word": "discern",
+                "phonetic": "/dɪˈsɜːn/",
+                "part": "v.",
+                "translation": "辨别；识别"
+              },
+              {
+                "word": "indigenous",
+                "phonetic": "/ɪnˈdɪdʒənəs/",
+                "part": "adj.",
+                "translation": "本土的；原住的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "There are no comprehensive figures showing how many exorcisms are performed across the Caribbean.",
+                "analysis": [
+                  "句子主干是 there are no figures，使用存在句强调资料缺失。",
+                  "comprehensive修饰 figures，说明现有数据既不完整也缺乏统一统计。",
+                  "showing引导非谓语从句，说明这些数据本应揭示的对象。",
+                  "across the Caribbean限定报道范围，避免把个案推断为全区事实。",
+                  "句式常用于区分可信事实与地区传闻。"
+                ],
+                "translation": "目前没有全面的数据可以显示整个加勒比地区执行了多少次驱魔仪式。"
+              },
+              {
+                "original": "From a scientific point of view, there’s not any evidence base to support the fact that exorcism is an effective form of treatment.",
+                "analysis": [
+                  "主干是 there’s not any evidence base。",
+                  "From a scientific point of view限定作者所呈现的证据立场。",
+                  "support the fact后接that从句，说明证据所需证明的核心主张。",
+                  "not...any与effective的否定搭配清楚区分信仰观点和治疗证据。",
+                  "该句适合写作中通过限定视角避免绝对否定文化实践。"
+                ],
+                "translation": "从科学角度来看，目前没有证据基础支持驱魔是一种有效治疗形式这一说法。"
+              },
+              {
+                "original": "Rather than dismiss those beliefs, he advocates collaboration.",
+                "analysis": [
+                  "Rather than引导否定比较，突出不应直接否认信仰。",
+                  "dismiss作动词表示轻率驳斥；collaboration表示多方合作。",
+                  "主语he回指精神科医生，体现专家对文化敏感性的立场。",
+                  "句式以but或rather than形成观点转折，是议论文常见结构。",
+                  "该句可用于论证尊重文化与保障医疗安全并行。"
+                ],
+                "translation": "他主张的不是驳斥这些信仰，而是推动各方合作。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-17",
       "status": "ready",
@@ -2755,377 +3101,6 @@ window.BRIEFING_DATA = {
                   "句型适合通过两个具体限制说明制度不足为何危及安全。"
                 ],
                 "translation": "在这种情况下，护理并不安全，因为患者没有呼叫铃，工作人员也无法充分观察并及时介入。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦可直接试用的 GitHub Copilot 文件协作与代码审查筛选，以及 ChatGPT 新增的风险干预；免费限制以官方页面为准。",
-        "updates": [
-          {
-            "event": "GitHub Copilot 应用新增 Office 文件画布",
-            "summary": "GitHub Copilot 应用进入公开预览后，可从 Word、Excel 和 PowerPoint 文件继续协作：用户可创建或修改文件、要求 Copilot 分析已有内容，并在会话旁边的画布中实时查看修改。",
-            "howTo": "在 GitHub Copilot 应用中，让 Copilot 创建 Word、Excel 或 PowerPoint 文件，或提供 OneDrive/SharePoint 链接；以 Microsoft 帐号登录并在画布中逐项检查修改。",
-            "impact": "学生可把课程报告、表格分析或答辩稿放进同一工作流中草拟和审阅，尤其适合小组同步；文件权限仍受 Microsoft 365 设置约束，成品仍需核对事实和格式。",
-            "free": "官方称该能力处于公开预览；个人套餐默认启用，企业与商业套餐默认关闭。精确地区、配额、用户资格和是否另行收费官方未说明。",
-            "category": "Copilot 办公协作",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-10",
-              "url": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
-            }
-          },
-          {
-            "event": "Copilot code review 正式提供严重程度筛选",
-            "summary": "GitHub 为 Copilot code review 增加仓库级评论严重程度设置。管理员可保留全部评论、只显示中高严重度，或只显示高严重度，以减少次要建议干扰。",
-            "howTo": "在仓库设置中找到 Copilot code review 的过滤选项，选择显示全部、中高或仅高严重度评论；未更改设置时仍保持当前默认行为。",
-            "impact": "课程项目或开源小组可先突出阻断构建、安全或逻辑风险，再由成员分别处理低优先级建议；合并前仍应人工复核所有被筛掉的评论。",
-            "free": "官方未说明各 GitHub 套餐是否需要额外付费、配额、地区限制或 Copilot code review 的资格；具体以仓库可见设置为准。",
-            "category": "GitHub 代码审查",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-09",
-              "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
-            }
-          },
-          {
-            "event": "ChatGPT 增加暴力风险对话干预",
-            "summary": "OpenAI 为 ChatGPT 新增面向潜在暴力伤害的上下文干预，包括对话内警告、结束有关对话，以及在某些情况下暂时暂停账户，配合现有拒绝、停用和危机支持机制。",
-            "howTo": "正常使用 ChatGPT；若出现安全警告，应停止继续扩展危险计划并使用页面提供的危机支持、专业人员或可信联系人渠道。账户暂停期间需按通知流程等待人工或平台审核。",
-            "impact": "学生遇到安全拦截时应理解这是对高风险互动的保护，不应尝试绕过；处理自身或他人的暴力风险时，应优先联系可信人士和本地专业机构。",
-            "free": "官方未说明这些干预是否覆盖所有地区、账户级别或年龄组，也未说明暂停时长、配额或申诉方式的统一规则。",
-            "category": "AI 安全与合规",
-            "source": {
-              "name": "OpenAI 官方博客",
-              "published": "2026-12-09",
-              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "Gemini 免费版网页与应用访问",
-            "summary": "Google 官方订阅页列出每月 0 美元、需使用 Google 帐号的 Gemini Free。",
-            "howTo": "登录 gemini.google，用网页或官方移动应用选择 Free 套餐进行日常提问、写作、总结和构思。",
-            "impact": "适合学生做初稿、概念解释和作业提纲；事实、公式与引文仍需回到原始资料核验。",
-            "free": "官方标价为 $0/月、使用需 Google 帐号；具体免费配额、地区、年龄限制和支持模型官方未说明。",
-            "category": "免费 AI 助手",
-            "source": {
-              "name": "Gemini 官方订阅页",
-              "published": "官方未说明",
-              "url": "https://gemini.google/subscriptions/"
-            }
-          },
-          {
-            "event": "GitHub Copilot Free 免费使用",
-            "summary": "GitHub 官方列出面向个人的 Copilot Free 计划，可在支持的编辑器和应用中免费使用部分 Copilot 功能，不需要先付费订阅。",
-            "howTo": "使用 GitHub 帐号登录并打开 Copilot 产品或 GitHub 支持的编辑器，选择 Free 计划；触发补全或聊天前先查看账户中的剩余配额。",
-            "impact": "适合课程编程、调试和代码解释练习；仍需人工审查生成代码、许可证和安全问题。",
-            "free": "官方列出 Free 计划及有限月度配额，但精确地区、年龄资格、补全与聊天配额及功能差异官方未统一说明。",
-            "category": "免费 AI 编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack 免费学生工具",
-            "summary": "GitHub Education 为符合资格的学生提供 Student Developer Pack，可领取合作伙伴提供的免费开发工具、学习资源和云端产品权益。",
-            "howTo": "访问 GitHub Education 的 Student Pack 页面，用年满要求的 GitHub 帐号提交学生身份和学校证明，经审核通过后逐项领取权益。",
-            "impact": "适合课程项目、竞赛和个人作品集，能把版本控制、云部署、域名和开发服务整合进一次性项目。",
-            "free": "官方称该计划面向学生并提供多项免费权益；是否具备资格须经 GitHub 验证，具体地区、时限、每项额度和到期规则官方未统一说明。",
-            "category": "Verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Kaggle 免费云端 Notebook 与公开数据",
-            "summary": "Kaggle 官方提供网页端免费云 Notebook，可运行 Python、使用公开数据集并保存或分享分析；官方页面标明 Notebook 可直接分配计算资源。",
-            "howTo": "登录 Kaggle，打开 Code 或 Notebooks，选择免费环境，新建 Notebook 后上传公开或私有数据集并运行代码。",
-            "impact": "学生可用于数据分析、机器学习课程作业和竞赛复现，不必先购买本地 GPU。",
-            "free": "官方称 Notebook 免费且提供 GPU 云计算入口；每日或每周精确配额、GPU 型号、地区和会话时长官方未统一说明。",
-            "category": "免费数据与计算工具",
-            "source": {
-              "name": "Kaggle 官方 Notebooks 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/code"
-            }
-          },
-          {
-            "event": "DeepSeek-R1 开放模型权重",
-            "summary": "DeepSeek 官方发布 DeepSeek-R1 模型权重，Hugging Face 模型卡标注 MIT License，可下载用于兼容环境的研究或应用开发。",
-            "howTo": "在 Hugging Face 官方 DeepSeek-R1 模型卡下载权重或使用兼容推理库加载；部署前先阅读并遵守 MIT License 与模型卡说明。",
-            "impact": "适合在课程中比较推理模型、做本地化实验或研究资源使用，但部署硬件需求、推理速度和精确安全限制需自行测定。",
-            "free": "权重与许可证可免费获取；官方未说明各托管推理服务的配额、地区、硬件成本或托管服务价格。",
-            "category": "可下载开放模型权重",
-            "source": {
-              "name": "DeepSeek 官方 Hugging Face 模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
-            }
-          },
-          {
-            "event": "Google Colab 免费云端 Notebook",
-            "summary": "Google Colab 提供浏览器内运行 Python Notebook 的免费入口，可挂载存储、连接公开数据并运行机器学习和分析任务。",
-            "howTo": "登录 Google 帐号，打开 Colab 新建 Notebook，选择免费的 CPU 运行时，上传或挂载数据并执行代码。",
-            "impact": "适合课程数据分析、机器学习实验和论文复现；可先用免费资源验证方案，再评估是否需要付费资源。",
-            "free": "官方提供免费版入口；空闲容量、GPU/TPU 可用性、会话时长、配额和地区限制官方未统一说明。",
-            "category": "免费数据与计算工具",
-            "source": {
-              "name": "Google Colab 官方页面",
-              "published": "官方未说明",
-              "url": "https://colab.research.google.com/"
-            }
-          },
-          {
-            "event": "Claude Free 网页、桌面与移动端",
-            "summary": "Claude 官方定价页列出 $0 的 Free 套餐，可在网页、桌面和移动端使用聊天及相关功能。",
-            "howTo": "登录 Claude并选择 Free，在网页、桌面或移动应用中整理材料、改写文本和进行代码练习。",
-            "impact": "适合阅读摘要、英语改写和编程入门；敏感资料、生成结论与引用仍须人工核验。",
-            "free": "官方标价为 $0；免费使用有有限配额，精确地区、年龄限制和配额官方未说明。",
-            "category": "免费 AI 助手",
-            "source": {
-              "name": "Claude 官方定价页",
-              "published": "官方未说明",
-              "url": "https://claude.com/pricing"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "This California city already had a soda tax. Voters just agreed to double it",
-            "source": "NPR",
-            "published": "2026-12-10",
-            "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-            "readingTime": 8,
-            "topic": "economics, health and public policy",
-            "summary": "文章以伯克利市中学生购买含糖饮料的消费选择为切入点，报道选民决定把既有苏打税从每 12盎司含糖饮料 12 美分提高到 24 美分。支持者援引研究称，提高价格和牙科、健康与营养教育的组合可降低糖摄入、改善体重、口腔健康和妊娠结果；反对者则认为罚款性税收最重要的效果是伤害家庭预算和商铺经营。文章进而说明税收收入的一半用于低收入社区的健康与牙科服务，另一半用于公立学校营养课和种植园；结论呈现的是一种政策权衡：公共健康收益、税收再分配和消费者负担并存。",
-            "reason": [
-              "主题同时涉及健康、消费、地方税收和教育，符合考研英语常见的社会经济议题。",
-              "文章以个人购买场景进入，再用健康研究、企业反对和税收用途展开，形成清晰的总分结构。",
-              "阅读理解可考查税收目的、证据支持程度、两方立场及健康政策与经济负担的关系。",
-              "重点词汇集中在 taxation、sugar consumption、behavior change、revenue 和 public health。",
-              "写作可借鉴用具体个体、量化税额和多方证据说明政策实施中的收益与代价。"
-            ],
-            "vocabulary": [
-              {
-                "word": "penalize",
-                "phonetic": "/ˈpiːnəlaɪz/",
-                "part": "v.",
-                "translation": "处罚；以罚款方式施压"
-              },
-              {
-                "word": "proponent",
-                "phonetic": "/prəˈpəʊnənt/",
-                "part": "n.",
-                "translation": "支持者；倡导者"
-              },
-              {
-                "word": "intake",
-                "phonetic": "/ˈɪnteɪk/",
-                "part": "n.",
-                "translation": "摄入量"
-              },
-              {
-                "word": "oral health",
-                "phonetic": "/ˈɔːrəl helθ/",
-                "part": "n.",
-                "translation": "口腔健康"
-              },
-              {
-                "word": "revenue",
-                "phonetic": "/ˈrevənjuː/",
-                "part": "n.",
-                "translation": "财政收入；收益"
-              },
-              {
-                "word": "low-income",
-                "phonetic": "/ləʊ ˈɪnkʌm/",
-                "part": "adj.",
-                "translation": "低收入的"
-              },
-              {
-                "word": "behavior change",
-                "phonetic": "/bɪˈheɪvjə tʃeɪndʒ/",
-                "part": "n.",
-                "translation": "行为改变"
-              },
-              {
-                "word": "affordability",
-                "phonetic": "/əˌfɔːdəˈbɪləti/",
-                "part": "n.",
-                "translation": "可负担性"
-              },
-              {
-                "word": "initiative",
-                "phonetic": "/ɪˈnɪʃətɪv/",
-                "part": "n.",
-                "translation": "提案；倡议"
-              },
-              {
-                "word": "constrain",
-                "phonetic": "/kənˈstreɪn/",
-                "part": "v.",
-                "translation": "限制；约束"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Kopman said his purchase was driven by the caffeine content, but he was hit with some sticker shock when he looked at how much sugar was in it.",
-                "analysis": [
-                  "主干是 Kopman said his purchase was driven...，后接宾语从句表达他购买饮料的动因。",
-                  "but 引出转折，由关注咖啡因转向被糖含量的具体数字震惊。",
-                  "when 引导时间从句，说明消费者发现糖含量这一动作发生的节点。",
-                  "sticker shock 是习语，表示价格或数字超出预期，衬托个人预算压力。",
-                  "句式可用于把抽象政策影响落到一个具体受众身上。"
-                ],
-                "translation": "科普曼说促使他购买这罐饮料的是咖啡因含量，但他看到其中的糖含量时，还是感到相当震惊。"
-              },
-              {
-                "original": "This kind of behavior change is exactly the outcome proponents of soda taxes hope for.",
-                "analysis": [
-                  "主干是 behavior change is exactly the outcome，强调政策支持者的预期目标。",
-                  "This kind of 指向前文学生表示会更少购买苏打饮料这一具体行为。",
-                  "proponents of soda taxes 是名词短语，说明政策支持者的身份。",
-                  "hope for 是及物介词搭配，后接 outcome，表现目标而非已证实事实。",
-                  "该句适合区分政策的预期效果与现实成效。"
-                ],
-                "translation": "这种行为改变正是苏打税支持者所期待的结果。"
-              },
-              {
-                "original": "Education is more important than penalizing.",
-                "analysis": [
-                  "主干是 Education is more important，使用比较结构直接表达反对税收的立场。",
-                  "than penalizing 中动名词作比较对象，省略具体施罚主体。",
-                  "句中将教育与惩罚性收费并列比较，突出政策手段的优先选择。",
-                  "该观点与前文支持税收营收用于教育形成观点交叉，而非单向论证。",
-                  "句式适合写作中提出以支持性措施替代惩罚性措施。"
-                ],
-                "translation": "教育比处罚更重要。"
-              }
-            ]
-          },
-          {
-            "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-            "source": "The Guardian",
-            "published": "2026-12-10",
-            "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-            "readingTime": 9,
-            "topic": "culture, consumer protection and environment",
-            "summary": "调查报道指出，多家国际时尚零售商将真实鸵鸟羽毛标注为人造羽毛出售，使消费者误以为产品不涉及动物屠宰或活拔羽毛。报道引用调查和动物保护组织的证据，描述鸵鸟被戴袋罩住、羽毛被拔下以及部分长期用于羽毛贸易的养殖流程；部分零售商已下架商品或表示正在核查，行业组织则承认问题并暂停某场认证。文章还引用产品标签的民意调查和南非羽毛出口数据，说明标签透明度不仅是信息准确问题，也关系到动物福利、消费者选择和全球供应链责任。",
-            "reason": [
-              "主题联系时尚消费、动物福利、商业透明与供应链监管，具有较强现实和写作价值。",
-              "文章先展示调查结论，再用零售商、动物组织、行业机构和民调分层论证。",
-              "阅读理解可考查误导性标签的影响、证据来源、各方立场和零售责任。",
-              "重点词汇包括 live plucking、nonconformity、transparent labelling、misleading和supply chain。",
-              "写作可借鉴用调查数据、权威机构和受影响群体共同支撑消费者保护论点。"
-            ],
-            "vocabulary": [
-              {
-                "word": "embellished",
-                "phonetic": "/ɪmˈbelɪʃt/",
-                "part": "adj.",
-                "translation": "有装饰的"
-              },
-              {
-                "word": "live plucking",
-                "phonetic": "/laɪv ˈplʌkɪŋ/",
-                "part": "n.",
-                "translation": "活拔羽毛"
-              },
-              {
-                "word": "misleading",
-                "phonetic": "/ˌmɪsˈliːdɪŋ/",
-                "part": "adj.",
-                "translation": "误导性的"
-              },
-              {
-                "word": "certification",
-                "phonetic": "/ˌsɜːtɪfɪˈkeɪʃən/",
-                "part": "n.",
-                "translation": "认证；证明"
-              },
-              {
-                "word": "supply chain",
-                "phonetic": "/səˈplaɪ tʃeɪn/",
-                "part": "n.",
-                "translation": "供应链"
-              },
-              {
-                "word": "disclose",
-                "phonetic": "/dɪsˈkləʊz/",
-                "part": "v.",
-                "translation": "披露；公开"
-              },
-              {
-                "word": "nonconformity",
-                "phonetic": "/ˌnɒnkənˈfɔːməti/",
-                "part": "n.",
-                "translation": "不符合项；违规行为"
-              },
-              {
-                "word": "regulation",
-                "phonetic": "/ˌreɡjuˈleɪʃən/",
-                "part": "n.",
-                "translation": "规章；监管规则"
-              },
-              {
-                "word": "welfare",
-                "phonetic": "/ˈwelfeər/",
-                "part": "n.",
-                "translation": "福利；健康状况"
-              },
-              {
-                "word": "labelling",
-                "phonetic": "/ˈleɪbəlɪŋ/",
-                "part": "n.",
-                "translation": "标签标识"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Seven leading fashion retailers have been selling products made with real ostrich feathers labelled as fake.",
-                "analysis": [
-                  "主干是 retailers have been selling products，使用现在完成进行时强调持续性。",
-                  "Seven leading fashion retailers 是主体限定词，既点明规模又保持对报道范围的明确。",
-                  "made with real ostrich feathers 是过去分词短语，说明产品材质来源。",
-                  "labelled as fake 是非限制性补充，揭示虚假标签与真实材质的矛盾。",
-                  "句式适合新闻导语中以数字和矛盾事实概括调查结论。"
-                ],
-                "translation": "调查发现，七家大型时尚零售商一直在出售标注为人造羽毛、实际却是真鸵鸟羽毛的产品。"
-              },
-              {
-                "original": "If a major global retailer cannot distinguish a real ostrich feather from a synthetic one, it has no way of knowing how ostriches are treated in its supply chain.",
-                "analysis": [
-                  "首句由 If 引导条件从句，提出零售商连真伪羽毛都无法识别的前提。",
-                  "主句中的 no way of knowing 是否定结果，强调供应链透明度的缺口。",
-                  "distinguish ... from 是固定搭配，突出真假识别能力不足。",
-                  "从句和主句形成因果链，显示标签问题会延伸为动物福利监管问题。",
-                  "句中可用于写作中论证形式合规不能替代实质供应链管理。"
-                ],
-                "translation": "如果一家大型全球零售商无法区分真正的鸵鸟羽毛与合成羽毛，它就无法知道供应链中的鸵鸟受到何种待遇。"
-              },
-              {
-                "original": "This misleading labelling denies them the opportunity to shop in alignment with their values.",
-                "analysis": [
-                  "主干是 labelling denies them the opportunity，动词 deny 后接双宾语结构。",
-                  "misleading 是前置修饰语，明确标签信息的不准确性质。",
-                  "shop in alignment with their values 表达消费者按个人伦理选择商品的权利。",
-                  "them 指前文关心动物保护的消费者，体现文章的人物视角。",
-                  "句式可用于把商业误导与消费者自主选择权联系起来。"
-                ],
-                "translation": "这种误导性标签剥夺了消费者根据自身价值观进行购物选择的机会。"
               }
             ]
           }
