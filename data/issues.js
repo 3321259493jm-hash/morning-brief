@@ -1,6 +1,352 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-18T10:00:37+08:00",
+  "updatedAt": "2026-12-19T09:57:39+08:00",
   "issues": [
+    {
+      "date": "2026-12-19",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 GitHub Copilot 新模型、移动端治理与工作流安全；配额、地区和套餐资格以官方页面为准。",
+        "updates": [
+          {
+            "event": "Gemini Helium 正式进入 GitHub Copilot",
+            "summary": "Google Gemini Helium 现已正式提供于 GitHub Copilot，适合多步工具调用和代理式编程；可在 Copilot 应用、CLI、VS Code及多个其他客户端的模型选择器中选择。",
+            "howTo": "在 GitHub Copilot 支持的客户端打开模型选择器并选择 Gemini Helium；可先用多步改动、终端任务或跨文件重构测试，若未显示需等待或确认组织策略。",
+            "impact": "学生可用它规划和执行较复杂的课程项目改动，比较不同模型的工具调用与补丁质量；提交前仍需运行测试并审查权限变更。",
+            "free": "官方列出可用于 Copilot Pro、Pro+、Max、Business 和 Enterprise，按 provider list pricing 的用量计费；年付 premium request 套餐不含该模型，免费额度、地区和精确配额官方未说明。",
+            "category": "Gemini / GitHub Copilot 模型更新",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-18",
+              "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+            }
+          },
+          {
+            "event": "GitHub Mobile Copilot 获得独立企业策略",
+            "summary": "Copilot in GitHub Mobile 现在可由 enterprise AI controls 单独管理；管理员可在保留 GitHub.com 可用性的同时关闭移动端访问。",
+            "howTo": "Copilot Business 或 Enterprise 管理员进入 Enterprise 的 AI controls，找到 Copilot in the cloud 下的 GitHub Mobile 子策略并设置为关闭或启用。",
+            "impact": "学校或团队可按设备和工作场景限制移动端 AI，保留桌面端协作；不会改变用户在 GitHub.com 上的已授权策略。",
+            "free": "官方说明面向 Copilot Business 或 Enterprise 管理员；具体定价、地区、组织资格和配额官方未说明。",
+            "category": "GitHub Copilot 治理更新",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-18",
+              "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+            }
+          },
+          {
+            "event": "GitHub Apps 支持 Actions workload federation",
+            "summary": "GitHub Apps 公测版 workload federation 可让受信任的 Actions 工作流用 OIDC 令牌换取短期安装令牌，减少私钥和静态 secret 的存储与轮换。",
+            "howTo": "组织管理员在 GitHub App 中创建 workload federation policy，限定仓库、工作流文件、分支和事件；工作流升级 actions/create-github-app-token 至 v3.5.0 或更高，并设置 id-token: write。",
+            "impact": "课程项目可用短期凭据访问组织资源，降低泄漏静态私钥的风险；迁移后应删除旧 secret，并用最小仓库与权限逐项验证。",
+            "free": "官方称为 public preview，并限制私有 GitHub Apps 与同组织工作流；价格、配额、地区和正式版期限官方未说明。",
+            "category": "GitHub Actions 安全更新",
+            "source": {
+              "name": "GitHub 官方更新日志",
+              "published": "2026-12-18",
+              "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "Copilot Free 每月补全与有限代理入口",
+            "summary": "GitHub Copilot Free 标价为 $0，并提供每月 2,000 次补全、有限聊天与代理使用以及 Copilot Fusion Standard。",
+            "howTo": "登录 GitHub 后在 Copilot 套餐页选择 Free，在 VS Code、CLI 或 github.com 等支持入口使用；在账户用量页面查看剩余额度。",
+            "impact": "适合课程项目代码补全、调试和代码解释；生成补丁仍需人工审查。",
+            "free": "官方明确为 $0、每月 2,000 次补全且无需信用卡；地区、聊天与代理配额和重置细节官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "GitHub Copilot 官方套餐页",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini API Free 等级与实时限额",
+            "summary": "Gemini API 的免费等级按模型限制 RPM、TPM 和 RPD；配额与项目使用情况可在 Google AI Studio 查看。",
+            "howTo": "在 Google AI Studio 创建项目和 API key，在 Rate limits 页面核对具体模型限额，再按官方文档调用 Gemini API。",
+            "impact": "适合摘要、翻译和小型课程原型；应在代码中处理 429 限流，并确认当前模型配额。",
+            "free": "官方提供 Free 等级；精确 RPM、TPM、RPD、地区资格和模型配额由 AI Studio 实时限额或官方文档显示，官方未给统一固定数值。",
+            "category": "new-user API credits",
+            "source": {
+              "name": "Google Gemini API 官方文档",
+              "published": "官方未说明",
+              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+            }
+          },
+          {
+            "event": "Hugging Face 免费 Hub 与 ZeroGPU",
+            "summary": "Hugging Face 官方定价页列出公开 Hub 仓库、免费 CPU/ZeroGPU Spaces 和免费推出的基础共享计算入口。",
+            "howTo": "注册 Hugging Face 账号，在 Spaces 创建公开应用或运行带 ZeroGPU 标签的项目，并按官方限制选择硬件。",
+            "impact": "适合复现开源模型、制作课程演示和共享数据集；可先免费验证，再决定是否升级或购买硬件。",
+            "free": "官方列出 ZeroGPU 为 $0；精确配额、排队、会话时长和地区官方未统一说明。",
+            "category": "daily/monthly replenishing free generations or calls",
+            "source": {
+              "name": "Hugging Face 官方定价页",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "Claude Free 网页、桌面与移动端",
+            "summary": "Claude Free 为 $0，可在网页、桌面和移动端进行有限聊天、网页搜索、文件创建、代码运行和应用连接。",
+            "howTo": "登录 claude.ai 或官方应用选择 Free，在聊天中上传资料或使用 Artifacts 完成阅读、改写和代码练习。",
+            "impact": "适合英语改写、资料梳理和编程入门；引用、敏感数据和结论仍需人工核验。",
+            "free": "官方标价为 $0，明确有每 5 小时和每周使用限制；精确配额、地区、年龄资格和重置规则官方未说明。",
+            "category": "long-term free web/app access",
+            "source": {
+              "name": "Claude 官方定价页",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 为经审核学生汇集开发工具、云资源、学习课程和合作伙伴权益。",
+            "howTo": "登录 GitHub Education 提交学校与学生身份，经审核后在 Pack 页面逐项领取合作伙伴优惠或课程资源。",
+            "impact": "适合课程项目、作品集、云部署和竞赛准备；可集中管理版本控制、开发环境与学习资源。",
+            "free": "官方面向经审核的学生；地区、学校资格、每项额度、有效期和审核要求官方未统一说明。",
+            "category": "verified student / education benefit",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Kimi K2.5 可下载开放权重",
+            "summary": "Moonshot AI 官方 Hugging Face 模型卡提供 Kimi-K2.5 权重、运行方式和 Modified MIT License。",
+            "howTo": "访问 moonshotai/Kimi-K2.5 模型卡下载权重或使用兼容推理库加载，部署前阅读 License 和硬件要求。",
+            "impact": "适合视觉理解、跨模态推理和 agent 工具实验；可在本地或托管环境比较推理与部署成本。",
+            "free": "官方提供可下载权重和 Modified MIT License；托管推理配额、地区、商用限制细节和硬件成本官方未统一说明。",
+            "category": "downloadable open model weights with clear license",
+            "source": {
+              "name": "Moonshot AI 官方 Hugging Face 模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/moonshotai/Kimi-K2.5"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+            "source": "BBC",
+            "published": "2026-12-18",
+            "url": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo",
+            "readingTime": 8,
+            "topic": "education, culture and gender",
+            "summary": "文章从一段 1971 年被重新传播的 BBC 采访切入：两名当时的中学生批评女性就业机会与职业声望不足，并直言要等长大后证明自己。报道随后追踪其中一位 Polly Weitzman 的职业轨迹，说明她从爱丁堡大学毕业后成为律师合伙人，并在公职通讯监管领域担任总法律顾问，2021年获 OBE；文章用她的回忆把个人成就与家庭、学校和时代支持联系起来。结构依次为旧访谈争议、个人职业发展、长期制度变化、当事人的当下反思。结论既肯定个人突破，也指出这段影像之所以引发共鸣，是因为男女职业机会不均的历史仍需在教育、家庭和公共机构中持续检视。",
+            "reason": [
+              "主题涉及性别、教育机会、职业身份和社会变迁，贴合考研英语的文化与社会议题。",
+              "文章以历史影像、个人履历和记者访谈递进，适合训练个案与制度意义的关系。",
+              "阅读理解可考查旧访谈语境、职业成就、OBE 意义、支持系统及“挑战现状”的含义。",
+              "词汇覆盖 status quo、inequality、career、public sector、glass ceiling 等抽象表达。",
+              "写作可借鉴用复古影像与最新成就形成跨度，再讨论个人努力与制度支持的相互作用。"
+            ],
+            "vocabulary": [
+              {
+                "word": "status quo",
+                "phonetic": "/ˌsteɪtəskwəʊ/",
+                "part": "n.",
+                "translation": "现状；既有秩序"
+              },
+              {
+                "word": "inequality",
+                "phonetic": "/ˌɪnɪˈkwɒləti/",
+                "part": "n.",
+                "translation": "不平等"
+              },
+              {
+                "word": "challenge",
+                "phonetic": "/ˈtʃælɪndʒ/",
+                "part": "v./n.",
+                "translation": "质疑；挑战"
+              },
+              {
+                "word": "public sector",
+                "phonetic": "/ˌpʌblɪk ˈsektə(r)/",
+                "part": "n.",
+                "translation": "公共部门"
+              },
+              {
+                "word": "appointed",
+                "phonetic": "/əˈpɔɪntɪd/",
+                "part": "adj./v.",
+                "translation": "被任命的；委任"
+              },
+              {
+                "word": "belief",
+                "phonetic": "/bɪˈliːf/",
+                "part": "n.",
+                "translation": "信念；信任"
+              },
+              {
+                "word": "glass ceiling",
+                "phonetic": "/ˌglɑːs ˈsiːlɪŋ/",
+                "part": "n.",
+                "translation": "职业晋升中的隐形障碍"
+              },
+              {
+                "word": "achieve",
+                "phonetic": "/əˈtʃiːv/",
+                "part": "v.",
+                "translation": "实现；取得成就"
+              },
+              {
+                "word": "corporate",
+                "phonetic": "/ˈkɔːpərət/",
+                "part": "adj.",
+                "translation": "公司的；企业的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "You always see these men telling you what the news is, I’ve never seen a lady.",
+                "analysis": [
+                  "主干是 You see men telling you...和 I’ve never seen a lady。",
+                  "always 与强调媒体中男性长期占据新闻话语位置。",
+                  "telling you what the news is是现在分词短语作宾语补足语。",
+                  "never seen与现在完成时表示至今未见女性出现在该位置。",
+                  "句子通过对比建立性别可见性与职业机会不均的具体例证。"
+                ],
+                "translation": "你总能看到这些男性告诉你新闻是什么，我却从未见过一位女性。"
+              },
+              {
+                "original": "If we were allowed to try, we would prove that we could do men’s jobs.",
+                "analysis": [
+                  "主句是 we would prove，if从句使用过去时间虚拟结构表示机会受限。",
+                  "were allowed强调当时缺乏尝试机会，而非能力不足。",
+                  "that从句说明“证明”的具体内容是能够胜任男性职业。",
+                  "if...would体现反事实逻辑，突出制度限制的因果作用。",
+                  "句式适合表达“去除障碍后才能检验潜能”的论点。"
+                ],
+                "translation": "如果允许我们尝试，我们会证明自己能胜任男性的工作。"
+              },
+              {
+                "original": "I’m proud of my legal and public policy career and hope that I’ve helped to challenge the status quo.",
+                "analysis": [
+                  "主干是 I’m proud和 I hope。",
+                  "of引出的career和public policy限定成就领域。",
+                  "challenge the status quo是名词性宾语从句hope后接的that从句核心。",
+                  "完成时’ve helped表示长期职业对现状的累积影响。",
+                  "句子把个人职业成就与公共制度变革连接起来。"
+                ],
+                "translation": "我为自己的法律和公共政策事业感到自豪，并希望自己曾帮助过挑战现状。"
+              }
+            ]
+          },
+          {
+            "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+            "source": "NPR",
+            "published": "2026-12-18",
+            "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+            "readingTime": 10,
+            "topic": "economics and social policy",
+            "summary": "文章报道美国参议院以88票对9票通过长期停滞的农业与食品法案，并给出两年缓冲，以推迟州政府分担联邦食品援助资金的安排。报道先说明该法案是2018年以来首个完整农法案，随后解释原定改革把部分SNAP成本转移给州政府，可能迫使预算紧张地区缩减资格或撤出项目。文章引用民主党、州机构、反饥饿组织和共和党人的不同立场：支持者认为两年可用于降低申报差错而不牺牲援助，反对者担心拖延仍无法解决即将到来的成本压力。结论是法案赢得了短期呼吸空间，但尚未解决运营资金削减、工作要求和申请程序负担，可能继续影响低收入家庭。",
+            "reason": [
+              "主题涉及社会保障、联邦州关系、农业政策和家庭福利，符合考研英语经济与社会议题。",
+              "文章采用立法通过、政策背景、争议各方和未决影响的递进结构，适合训练因果与立场分析。",
+              "阅读理解可考查投票数字、成本分担、两年延缓、申报差错与援助覆盖面的区别。",
+              "词汇覆盖 funding model、cost-sharing、eligibility、work requirements、administrative burden等公共政策表达。",
+              "写作可借鉴用数字、主要争议和利益方立场解释政策妥协，并区分短期缓解与结构性问题。"
+            ],
+            "vocabulary": [
+              {
+                "word": "concession",
+                "phonetic": "/kənˈseʃən/",
+                "part": "n.",
+                "translation": "让步；妥协"
+              },
+              {
+                "word": "cost-sharing",
+                "phonetic": "/ˈkɒstˌʃeərɪŋ/",
+                "part": "n.",
+                "translation": "成本分担"
+              },
+              {
+                "word": "eligibility",
+                "phonetic": "/ˌelɪdʒəˈbɪləti/",
+                "part": "n.",
+                "translation": "资格；合格条件"
+              },
+              {
+                "word": "work requirements",
+                "phonetic": "/wɜːk rɪˈkwaɪəmənts/",
+                "part": "n.",
+                "translation": "工作要求"
+              },
+              {
+                "word": "administrative burden",
+                "phonetic": "/ədˌmɪnɪstreɪtɪv ˈbɜːdən/",
+                "part": "n.",
+                "translation": "行政负担"
+              },
+              {
+                "word": "payment error",
+                "phonetic": "/ˈpeɪmənt ˈerə(r)/",
+                "part": "n.",
+                "translation": "支付差错"
+              },
+              {
+                "word": "funding model",
+                "phonetic": "/ˈfʌndɪŋ ˈmɒdəl/",
+                "part": "n.",
+                "translation": "资金模式"
+              },
+              {
+                "word": "breathing room",
+                "phonetic": "/ˈbriːðɪŋ ruːm/",
+                "part": "n.",
+                "translation": "缓冲时间；喘息空间"
+              },
+              {
+                "word": "anti-hunger",
+                "phonetic": "/ˌæntiˈhʌŋgər/",
+                "part": "adj.",
+                "translation": "反饥饿的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "For the first time ever, states will be required to pay for a portion of food aid.",
+                "analysis": [
+                  "主干是 states will be required to pay。",
+                  "For the first time ever强调这是前所未有的政策变化。",
+                  "a portion限定州政府只需承担援助的一部分。",
+                  "of food aid明确资金流向，避免与一般州财政混淆。",
+                  "句子是政策转变的核心，解释联邦与地方责任重新分配。"
+                ],
+                "translation": "州政府将首次被要求承担一部分食品援助资金。"
+              },
+              {
+                "original": "This measure gives states more time to implement the cost-sharing requirement.",
+                "analysis": [
+                  "主干是 This measure gives states time。",
+                  "more time是直接宾语补充，说明政策功能是延迟执行。",
+                  "to implement引导目的状语，限定州政府需要完成的动作。",
+                  "the cost-sharing requirement回指州政府承担部分援助成本。",
+                  "句子用支持者立场把争议表述为实施时间问题。"
+                ],
+                "translation": "这项措施让各州有更多时间实施成本分担要求。"
+              },
+              {
+                "original": "The legislation does not go far enough and more work is needed.",
+                "analysis": [
+                  "前半句主干是 the legislation does not go far enough。",
+                  "far enough表示现有政策目标没有达到批评者要求的程度。",
+                  "and连接并列否定对政策的批评和后续行动建议。",
+                  "more work is needed强调仅靠法案无法解决援助结构问题。",
+                  "逻辑关系为短期妥协之后仍需继续改革。"
+                ],
+                "translation": "该立法还不够深入，仍需要更多工作。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-18",
       "status": "ready",
@@ -2717,390 +3063,6 @@ window.BRIEFING_DATA = {
                   "句式适合在环境文章中呈现多重成因。"
                 ],
                 "translation": "这种异常暖和已被归因于厄尔尼诺现象和不寻常的天气模式。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦 Copilot 工具编排与图像生成，以及 Gemini 的应用连接和图像创作能力；配额与地区限制以官方页面为准。",
-        "updates": [
-          {
-            "event": "GitHub Copilot 支持“程序化工具调用”公开预览",
-            "summary": "GitHub 为 Copilot CLI、Copilot 应用、VS Code 和 Copilot SDK 增加程序化工具调用。模型可写短 JavaScript 程序，通过 run_program 串联工具、循环处理项目并过滤大量结果，减少每次工具调用后的模型往返。",
-            "howTo": "在 CLI 运行 /settings programmaticToolCalling on 后重启；应用需 v1.7.0+ 并开启 Settings → Experimental；VS Code 需开启 chat.copilot.programmaticToolCalling.enabled；SDK 需设置 tools.programmaticToolCalling.enabled。",
-            "impact": "学生处理批量文件、聚合项目数据或多步代码任务时，可减少中间回复和上下文噪声，但仍需逐项核对权限提示、代码逻辑和程序输出。",
-            "free": "公开预览适用于所有 GitHub Copilot 计划，企业和商业组织需遵循现有组织策略；官方未说明配额、地区、版本覆盖之外的额外费用。",
-            "category": "GitHub Copilot 工具编排",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-10",
-              "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
-            }
-          },
-          {
-            "event": "GitHub Copilot 图像生成功能正式上线",
-            "summary": "Copilot 图像生成现已 GA，可在聊天中描述需求生成项目用图，预览并反复修改，保存到项目；生成内容使用 GPT Image 2.5 Flare，也可选择显示“Made with AI”水印。",
-            "howTo": "在 Copilot Pro、Pro+、Business 或 Enterprise 中打开 VS Code、Copilot 应用、CLI、或 github.com 的 Copilot 会话，在聊天里描述原型图、README 插图等需求并迭代修改。",
-            "impact": "课程海报、原型图和 README 配图可直接在开发工作流中生成和微调，适合快速展示；仍需核对文字、版权来源和图像准确性。",
-            "free": "可用账户限于 Copilot Pro、Pro+、Business 或 Enterprise；图像生成与模型会话分开计费并消耗 AI credits，精确配额、地区及每账号是否另收费官方未说明。",
-            "category": "Copilot 图像生成",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-10",
-              "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
-            }
-          },
-          {
-            "event": "Gemini 新增 70 多个应用连接能力",
-            "summary": "Gemini 可连接日程、待办、会议纪要、域名、商店、健康和药价等应用，用户无需逐个切换即可下达日常任务；新增工具包括 any.do、ReadAI、GoDaddy、Hublocal、Calm 和 Cost Plus Drugs。",
-            "howTo": "在 Gemini 设置中连接可用应用，或在聊天中输入 @ 或直接写出应用名下达任务；Apple Health 等健康应用接入即将面向 Gemini app 和 Search 推出。",
-            "impact": "学生可集中安排日程、整理会议、比对药价或检查项目域名，但涉及健康、药品和日程决策时应核对官方来源，不应将模型结果视为专业诊断。",
-            "free": "官方称当前已上线应用连接并列出支持类别，但未说明免费或付费用户资格、地区、应用数据权限配额或每项连接的费用。",
-            "category": "Gemini 应用连接",
-            "source": {
-              "name": "Google Gemini 官方博客",
-              "published": "2026-12-10",
-              "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
-            }
-          },
-          {
-            "event": "Google Flow 接入 Nano Banana 3 与新图像编辑器",
-            "summary": "Nano Banana 3 已进入 Google Flow，新增精确对象选择、自然透明、层分离、批量编辑和多轮一致性；可按 1K/2K 原生生成、下载透明 PNG 并放大到 8K。",
-            "howTo": "登录支持的 Google Flow 页面，选择 Nano Banana 3、上传最多 14 张参考图或使用 Style Packs，在交互式编辑器中分离图层、调整文字、颜色或批量编辑最多 5 张图。",
-            "impact": "适合课程海报、产品展示和短片分镜快速迭代；透明背景、层分离和文字控制可减少后期重复工作，最终版仍需核对版权和事实标识。",
-            "free": "官方未说明 Google Flow 中使用 Nano Banana 3 的免费额度、地区、账号资格、最大生成次数或是否需付费。",
-            "category": "Gemini 图像创作",
-            "source": {
-              "name": "Google 官方博客",
-              "published": "2026-12-08",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "Gemini Free 月度免费使用",
-            "summary": "Gemini 官方订阅页列出 Free 套餐，价格为每月 $0，可用 Google 帐号进行日常提问、写作和创意构思。",
-            "howTo": "登录 gemini.google，选择 Free 套餐，在网页或官方应用中提交提问、改写和创意任务。",
-            "impact": "适合学生做初稿、概念解释和作业提纲；事实、公式和引用仍需回到可靠来源核验。",
-            "free": "官方列出 $0/月及需 Google 帐号；精确免费配额、地区、年龄限制、模型与功能限制官方未说明。",
-            "category": "免费 AI 助手",
-            "source": {
-              "name": "Gemini 官方订阅页",
-              "published": "官方未说明",
-              "url": "https://gemini.google/subscriptions/"
-            }
-          },
-          {
-            "event": "GitHub Copilot Free 免费套餐",
-            "summary": "GitHub 官方套餐页列出面向个人的 Copilot Free，可在支持的编辑器和应用中使用部分 Copilot 功能，无需先付费订阅。",
-            "howTo": "使用 GitHub 帐号登录 Copilot 产品或支持 Copilot 的编辑器，选择 Free，并在触发补全或聊天前查看账户配额。",
-            "impact": "适合课程编程、调试和代码解释练习；生成代码仍需人工审查安全、许可证和可维护性。",
-            "free": "官方列出 Free 及有限月度配额；精确地区、资格、补全与聊天配额及功能差异官方未统一说明。",
-            "category": "免费 AI 编程助手",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 为通过审核的学生提供 Student Developer Pack，可逐项领取合作伙伴开发工具、学习资源和云端权益。",
-            "howTo": "访问 GitHub Education 的 Student Developer Pack 页面，用符合年满要求的 GitHub 帐号提交学生身份，经审核通过后领取权益。",
-            "impact": "适合课程项目、竞赛和作品集，把版本控制、云部署、域名和开发服务整合进项目。",
-            "free": "官方面向通过资格审核的学生；具体地区、时限、每项额度、到期规则和年龄要求官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Claude Free 网页、桌面与移动端",
-            "summary": "Claude 官方定价页列出 $0 的 Free 套餐，可在网页、桌面和移动端使用聊天与相关功能。",
-            "howTo": "注册或登录 Claude并选择 Free，在网页、桌面或移动应用中整理材料、改写文本和进行代码练习。",
-            "impact": "适合阅读摘要、英语改写和编程入门；敏感资料、生成结论与引用仍须人工核验。",
-            "free": "官方标价为 $0；免费使用有有限配额，精确地区、年龄限制和配额官方未说明。",
-            "category": "免费 AI 助手",
-            "source": {
-              "name": "Claude 官方定价页",
-              "published": "官方未说明",
-              "url": "https://claude.com/pricing"
-            }
-          },
-          {
-            "event": "Notion Free 免费个人版",
-            "summary": "Notion 官方定价页列出 Free 计划，面向个人可创建笔记、任务、数据库和协作页面。",
-            "howTo": "注册 Notion 帐号并选择 Free，在网页或应用中新建课程笔记、阅读清单或项目看板。",
-            "impact": "适合学生整理讲义、论文资料和小组任务；多人协作、文件上传和高级功能是否够用需看账号内限制。",
-            "free": "官方列出 $0 的 Free 计划；精确地区、块内容、文件上传、成员上限和功能配额官方未统一说明。",
-            "category": "免费学习与知识管理工具",
-            "source": {
-              "name": "Notion 官方定价页",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/pricing"
-            }
-          },
-          {
-            "event": "Google Colab 免费云端 Notebook",
-            "summary": "Google Colab 官方提供浏览器内运行 Python Notebook 的入口，可挂载数据、保存文件并运行机器学习和分析任务。",
-            "howTo": "登录 Google 帐号，打开 Colab 新建 Notebook，选择可用运行时，上传或挂载公开数据并执行代码。",
-            "impact": "适合课程数据分析、机器学习实验和论文复现，可先用免费资源验证方案再评估付费资源。",
-            "free": "官方提供免费版入口；GPU/TPU 可用性、空闲容量、会话时长、配额和地区限制官方未统一说明。",
-            "category": "免费数据与计算工具",
-            "source": {
-              "name": "Google Colab 官方页面",
-              "published": "官方未说明",
-              "url": "https://colab.research.google.com/"
-            }
-          },
-          {
-            "event": "DeepSeek-R1 开放模型权重",
-            "summary": "DeepSeek 官方发布 DeepSeek-R1 模型权重，Hugging Face 模型卡标注 MIT License，可下载用于兼容环境的研究或应用开发。",
-            "howTo": "在 Hugging Face 官方 DeepSeek-R1 模型卡下载权重或使用兼容推理库加载，部署前阅读模型卡与 MIT License。",
-            "impact": "适合在课程中比较推理模型、做本地化实验或研究资源使用；硬件、推理速度、安全限制需自行测定。",
-            "free": "权重和 MIT License 可免费获取；托管推理配额、地区、硬件成本和第三方服务价格官方未说明。",
-            "category": "可下载开放模型权重",
-            "source": {
-              "name": "DeepSeek 官方 Hugging Face 模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "UK economy stalls in October but overall growth robust",
-            "source": "BBC News",
-            "published": "2026-12-11",
-            "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-            "readingTime": 9,
-            "topic": "economics and business",
-            "summary": "本文报道英国经济在十月零增长，而随后三个月仍按季增长0.6%。国家统计局将十月归因于生产和建筑业增长抵消了占主导地位的服务业下降，同时指出 AI 与计算机编程、咨询对三个月表现贡献最大。文章转而比较分析人士、央行和商界对通胀、房地产贷款、能源成本及利率的预测：短期停滞并不等于经济全面失速，但消费者支出可能放缓，央行仍可能进一步加息。结论区分了月度波动与季度韧性，并强调能源冲击、AI 投资和货币政策共同塑造增长前景。",
-            "reason": [
-              "主题属于考研英语常见的宏观经济、产业结构与政策取向。",
-              "文章先给出数据，再通过官方机构、商界分析和政策背景分层解释，逻辑清楚。",
-              "阅读理解可考查月度与季度增长的区别、因果关系、AI 对经济的作用及利率预测。",
-              "词汇重点涉及 stagnate、robust、momentum、inflation、interest rates 与 resilience。",
-              "写作可借鉴用数字、转折词和多方证据平衡短期问题与长期趋势。"
-            ],
-            "vocabulary": [
-              {
-                "word": "stagnate",
-                "phonetic": "/stæɡˈneɪt/",
-                "part": "v.",
-                "translation": "停滞；不发展"
-              },
-              {
-                "word": "robust",
-                "phonetic": "/rəʊˈbʌst/",
-                "part": "adj.",
-                "translation": "强劲的；稳健的"
-              },
-              {
-                "word": "volatile",
-                "phonetic": "/ˈvɒlətaɪl/",
-                "part": "adj.",
-                "translation": "易变的；不稳定的"
-              },
-              {
-                "word": "offset",
-                "phonetic": "/ˈɒfset/",
-                "part": "v.",
-                "translation": "抵消；补偿"
-              },
-              {
-                "word": "momentum",
-                "phonetic": "/məˈmentəm/",
-                "part": "n.",
-                "translation": "势头；动力"
-              },
-              {
-                "word": "subdued",
-                "phonetic": "/səbˈdjuːd/",
-                "part": "adj.",
-                "translation": "低迷的；不活跃的"
-              },
-              {
-                "word": "resilience",
-                "phonetic": "/rɪˈzɪliəns/",
-                "part": "n.",
-                "translation": "韧性；恢复力"
-              },
-              {
-                "word": "inflation",
-                "phonetic": "/ɪnˈfleɪʃən/",
-                "part": "n.",
-                "translation": "通货膨胀"
-              },
-              {
-                "word": "prediction",
-                "phonetic": "/prɪˈdɪkʃən/",
-                "part": "n.",
-                "translation": "预测"
-              },
-              {
-                "word": "temper",
-                "phonetic": "/ˈtempə/",
-                "part": "v.",
-                "translation": "缓和；调节"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The economy saw zero growth in October when a rise in output in the production and construction sectors was offset by a decline in the services sector.",
-                "analysis": [
-                  "主干是 The economy saw zero growth in October。",
-                  "when 引导时间状语从句，说明零增长发生时的产业变化。",
-                  "a rise in output 是生产和建筑业增长，后接介词短语明确行业范围。",
-                  "was offset by a decline 表示增长被服务业下降抵消，体现因果关系。",
-                  "句型可用于说明不同产业如何共同决定总体经济表现。"
-                ],
-                "translation": "十月经济出现零增长，因为生产和建筑部门产出的增长被服务业的下降抵消了。"
-              },
-              {
-                "original": "The economy grew robustly in the latest three months, although the pace eased slightly.",
-                "analysis": [
-                  "主干是 The economy grew robustly。",
-                  "in the latest three months 是时间状语，强调统计周期。",
-                  "although 引出让步从句，承认增长速度略有放缓。",
-                  "robustly 与 slightly eased 的搭配形成强弱对照。",
-                  "该句适合区分总体良好表现与局部放缓。"
-                ],
-                "translation": "最近三个月经济增长强劲，尽管增速略有放缓。"
-              },
-              {
-                "original": "A lot of the UK's solid economic performance is down to AI.",
-                "analysis": [
-                  "主干是 A lot of ... is down to AI。",
-                  "A lot of the UK's solid economic performance 是被归因的总体现象。",
-                  "be down to 表示结果在很大程度上归因于某因素。",
-                  "AI 后文由具体的计算机、咨询和数字服务扩张支撑。",
-                  "句式适合用来表达对某一增长因素或政策成果的归因。"
-                ],
-                "translation": "英国经济表现稳健在很大程度上归因于人工智能。"
-              }
-            ]
-          },
-          {
-            "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-            "source": "BBC News",
-            "published": "2026-12-11",
-            "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
-            "readingTime": 8,
-            "topic": "health and public policy",
-            "summary": "BBC 分析英格兰 120 家医院急诊科的走廊护理数据，发现十一月超过43000名患者在临时走廊或类似设置中等待45分钟以上，半数集中在26家信托机构。诺丁汉大学医院的比例最高；政府承诺两年内消除走廊护理，但多方受访者指出，缺少呼叫铃、护理观察不足和院外支持不足使患者，尤其是老弱和临终者处于不安全状态。文章结合患者个案、医院承诺、监管机构和卫生部回应，呈现的是医院运行压力与患者尊严之间的制度矛盾。",
-            "reason": [
-              "主题涉及公共卫生、老年照护、医疗公平和政府责任，贴合社会政策类考题。",
-              "文章以全国数据进入，再按机构集中度、个人案例和各方回应展开。",
-              "阅读理解可考查数据含义、走廊护理的安全风险、政府承诺和医院责任。",
-              "词汇重点包括 overwhelmed、palliative、dignity、eradicate、support和intervene。",
-              "写作可借鉴用数据、个案和专家观点共同论证公共服务中的制度问题。"
-            ],
-            "vocabulary": [
-              {
-                "word": "concentrate",
-                "phonetic": "/ˈkɒnsəntreɪt/",
-                "part": "v.",
-                "translation": "集中；聚集"
-              },
-              {
-                "word": "inappropriate",
-                "phonetic": "/ˌɪnəˈprəʊpriət/",
-                "part": "adj.",
-                "translation": "不适当的"
-              },
-              {
-                "word": "eradicate",
-                "phonetic": "/ɪˈrædɪkeɪt/",
-                "part": "v.",
-                "translation": "根除；消除"
-              },
-              {
-                "word": "palliative",
-                "phonetic": "/ˈpæliətɪv/",
-                "part": "adj.",
-                "translation": "姑息的；缓解症状的"
-              },
-              {
-                "word": "dignified",
-                "phonetic": "/ˈdɪɡnɪfaɪd/",
-                "part": "adj.",
-                "translation": "有尊严的"
-              },
-              {
-                "word": "acute",
-                "phonetic": "/əˈkjuːt/",
-                "part": "adj.",
-                "translation": "严重的；急性的"
-              },
-              {
-                "word": "vulnerable",
-                "phonetic": "/ˈvʌlnərəbl/",
-                "part": "adj.",
-                "translation": "脆弱的；易受伤害的"
-              },
-              {
-                "word": "intervene",
-                "phonetic": "/ˌɪntəˈviːn/",
-                "part": "v.",
-                "translation": "介入；干预"
-              },
-              {
-                "word": "compassionate",
-                "phonetic": "/kəmˈpæʃənət/",
-                "part": "adj.",
-                "translation": "富有同情心的"
-              },
-              {
-                "word": "intensive",
-                "phonetic": "/ɪnˈtensɪv/",
-                "part": "adj.",
-                "translation": "强化的；密集的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "In November, the services recorded more than 43,000 patients being left in makeshift settings for 45 minutes or longer.",
-                "analysis": [
-                  "主干是 the services recorded more than 43,000 patients。",
-                  "being left in makeshift settings 是现在分词的被动结构，说明患者所处状态。",
-                  "for 45 minutes or longer 是时长状语，强调等待或护理的持续时间。",
-                  "数据和情境共同强化了公共卫生压力的规模。",
-                  "句式适合用具体数字和最低时长描述公共服务问题。"
-                ],
-                "translation": "十一月，各急诊服务记录到超过4.3万名患者在临时场所被滞留45分钟或更久。"
-              },
-              {
-                "original": "It's not something we want in our hospitals, and it isn't right for our patients or for our staff.",
-                "analysis": [
-                  "主干是 It's not something we want，否定医院方面对走廊护理的接受。",
-                  "and 连接第二个否定判断，将不正当性同时施加于患者和员工。",
-                  "形式上重复两次代词和否定，增强道德与责任语气。",
-                  "该句承认问题存在，但没有直接说明根本原因或解决进度。",
-                  "句式可用于区分承认问题与提出有效解决措施。"
-                ],
-                "translation": "这不是我们希望在医院里看到的情况，也不符合患者或工作人员的利益。"
-              },
-              {
-                "original": "Care in these circumstances isn't safe, with no call bell for patients and staff unable to properly observe and intervene.",
-                "analysis": [
-                  "主干是 Care in these circumstances isn't safe。",
-                  "with 引导伴随状语，列出患者缺少呼叫铃和工作人员无法观察。",
-                  "and 连接两个受保护不足的环节，形成原因和结果。",
-                  "not safe 是直接判断，体现专家对医疗安全的关切。",
-                  "句型适合通过两个具体限制说明制度不足为何危及安全。"
-                ],
-                "translation": "在这种情况下，护理并不安全，因为患者没有呼叫铃，工作人员也无法充分观察并及时介入。"
               }
             ]
           }
