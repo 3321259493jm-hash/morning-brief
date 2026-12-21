@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-20T09:45:39+08:00",
+  "updatedAt": "2026-12-21T09:56:11+08:00",
   "issues": [
+    {
+      "date": "2026-12-21",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新聚焦 GitHub Copilot 的代码质量、指标和云端自定义能力；英文阅读关注原住民知识保护与跨境毒品技术。",
+        "updates": [
+          {
+            "event": "GitHub Copilot 在云端支持 dotfiles 同步",
+            "summary": "GitHub 更新了 Copilot 在云端的自定义能力，可将开发环境偏好通过 dotfiles 同步到 Copilot 工作环境。",
+            "howTo": "在 GitHub Copilot 支持的云端环境中配置你的 dotfiles 仓库，并在官方说明中确认同步方式；连接 GitHub 后检查编辑器、Shell 和其他开发偏好是否按预期载入。",
+            "impact": "学生在 Codespaces、云端代理或不同设备间做项目时可减少重复配置，也更容易复现课程和竞赛环境。",
+            "free": "官方未说明免费套餐、地区限制、配额或可用期限；官方未说明。",
+            "category": "GitHub Copilot 开发者更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-17",
+              "url": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+            }
+          },
+          {
+            "event": "GitHub MCP Server 新增代码质量发现工具",
+            "summary": "GitHub MCP Server 增加 list_code_quality_findings 工具，可让 AI agent 直接读取并分流仓库中的代码质量发现，减少手工查找告警的步骤。",
+            "howTo": "在支持 MCP 的客户端中接入 GitHub MCP Server，调用 list_code_quality_findings 读取仓库发现，再用 agent 帮助归类、复现或生成修复建议。",
+            "impact": "学生可把复杂作业仓库中的告警整理成任务清单；仍需人工核对修复建议，避免 agent 擅自修改依赖或测试逻辑。",
+            "free": "官方未说明免费额度、账号套餐、地区限制或配额；官方未说明。",
+            "category": "GitHub Copilot / MCP 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-17",
+              "url": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+            }
+          },
+          {
+            "event": "Copilot 使用指标 API 可查看应用版本",
+            "summary": "GitHub 为每位用户的 Copilot 使用指标报告新增最新应用版本字段，组织可看到 Copilot 客户端的版本分布。",
+            "howTo": "对已获授权的 Copilot 使用指标报告或其 API 响应进行检查，按用户和应用版本筛选数据，并与支持、兼容性或排障记录关联。",
+            "impact": "学生组织或实验室管理员可分析不同编辑器版本是否影响体验，但个人信息和指标使用应遵守组织数据政策。",
+            "free": "官方未说明报告或 API 的免费资格、地区限制或配额；官方未说明。",
+            "category": "GitHub Copilot 管理更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-17",
+              "url": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free 每月 2,000 次补全",
+            "summary": "GitHub 官方提供 Copilot Free套餐，包含每月 2,000 次代码补全和入门级模型；补全与下一个编辑建议不消耗 AI Credits。",
+            "howTo": "登录 GitHub，在 Copilot 定价页选择 Free并按向导安装支持的编辑器扩展；在设置中查看月度重置与配额。",
+            "impact": "适合先做小型课程作业、代码补全和入门项目；若超过月度补全额度或使用 agent、云端功能，官方说明需等待重置或支付额外用量。",
+            "free": "2,000 次代码补全/月；入门级模型；地区、账号资格和是否需信用卡官方未说明。",
+            "category": "长期免费 / 开发工具",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini API 免费层按模型和项目限流",
+            "summary": "Google AI for Developers 为 Gemini API 免费层提供可查询的请求、令牌和工具限额；配额按项目、模型、地区和使用层级变化。",
+            "howTo": "在 AI Studio创建项目并生成 API Key，在官方限额页查看当前模型的 RPM、TPM 或 RPD；配额重置时间以页面记录为准。",
+            "impact": "适合论文检索整理、资料问答和小型原型，建议先设置低并发并监控 429 限流，不要把免费配额当作生产量。",
+            "free": "提供 Free层，但具体 RPM、TPM、RPD、地区和每日重置以 AI Studio 当前配额为准；官方未统一说明固定额度。",
+            "category": "新用户 API 免费额度",
+            "source": {
+              "name": "Google Gemini API 官方文档",
+              "published": "官方未说明",
+              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+            }
+          },
+          {
+            "event": "Hugging Face 免费账号每月包含推理额度",
+            "summary": "Hugging Face 官网列出免费账号每月可获得 2 美元的 Inference Providers额度，并提供免费 CPU运行空间等资源。",
+            "howTo": "注册 Hugging Face账号，在 Inference Providers或 Spaces中选择支持免费额度的模型或应用；用量在账单或额度页面确认。",
+            "impact": "学生可无本地显卡运行小规模文本、图像或模型演示；额度耗尽后是否继续或降速以官方实时状态为准。",
+            "free": "Free：每月 2 美元 Inference Providers额度；地区、兑换条件和重置细节官方未说明。",
+            "category": "免费推理与模型平台",
+            "source": {
+              "name": "Hugging Face 官方定价",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack 免费工具集",
+            "summary": "经认证的学生可申请 GitHub Student Developer Pack，获得合作伙伴开发工具、GitHub工具和学习资源；具体权益随合作方页面更新。",
+            "howTo": "在 GitHub Education页面提交在读证明并等待审核，通过后在 Student Developer Pack中逐项领取；每项仍需核对合作方资格和期限。",
+            "impact": "适合课程项目、部署练习和开源贡献，可减少域名、云资源、软件或认证成本，但每项条款都应单独核查。",
+            "free": "官方面向学生；单项额度、地区、期限和资格以各合作方页面及当前 Pack为准。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Microsoft Copilot 网页可直接免费使用",
+            "summary": "Microsoft 官方提供 Copilot 网页入口，可登录或在支持地区直接进行聊天、搜索和生成任务。",
+            "howTo": "访问 copilot.microsoft.com，登录 Microsoft账号或直接开始聊天；在可用国家和地区选择对应语言，并在设置中核验对话和隐私选项。",
+            "impact": "学生可用于中英文提纲、资料归纳和日常写作练习；不应替代一手文献核查，也应避免上传敏感课程数据。",
+            "free": "官方未说明固定免费额度、地区限制、账号要求或每日配额；官方未说明。",
+            "category": "长期免费网页工具",
+            "source": {
+              "name": "Microsoft Copilot 官方页面",
+              "published": "官方未说明",
+              "url": "https://copilot.microsoft.com/"
+            }
+          },
+          {
+            "event": "DeepSeek-V3.2 模型权重采用 MIT License",
+            "summary": "DeepSeek 官方在 Hugging Face 发布 DeepSeek-V3.2模型权重及仓库说明，并标明 MIT License，可下载用于学习和兼容许可的再开发。",
+            "howTo": "打开 Hugging Face模型卡，阅读模型用途、许可证和运行说明；若本地显存不足，可先在兼容推理平台测试，再按许可证部署。",
+            "impact": "适合本地文本生成、代码实验和课程论文原型；部署硬件、推理成本和第三方托管收费由具体环境决定，官方未统一说明。",
+            "free": "模型权重和MIT License可下载；硬件、托管、地区和推理配额官方未说明。",
+            "category": "开源模型权重",
+            "source": {
+              "name": "Hugging Face DeepSeek 官方模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Kenya's Ogiek people accuse scientists of 'robbery' over study on self-medicating elephants",
+            "source": "The Guardian",
+            "published": "2026-12-20",
+            "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+            "readingTime": "8分钟",
+            "topic": "environment",
+            "summary": "本文报道肯尼亚奥吉克族指责科研人员在未充分征得当地社区同意的情况下，公开了关于埃尔贡山大象利用药用植物自愈的传统知识。文章先交代一项2026年9月发表的研究如何记录大象啃食或搜索植物、土壤及盐分的行为；随后呈现奥吉克人认为科研成果把公开的传统知识商业化和去脉络化的反对意见。报道还提到社区对免费优先被采用以及利益分配、物种保护和原住民研究治理的争论。结论并非否定动物行为研究，而是指出科学发表、知识产权和地方知情权之间需要建立更透明、更公平的协作机制。",
+            "reason": [
+              "主题涉及环境保护、原住民权利和科学伦理，适合考查社会治理与可持续发展类议题。",
+              "文章采用现象导入、研究证据、社区反应、科学解释和政策问题的递进结构，适合练习议论文主旨与因果推断。",
+              "可能考查主旨概括、作者态度、证据支持、人物立场及指代关系；作者把社区异议置于科学发现之外，易形成对立观点题。",
+              "重点词汇集中在consent、traditional knowledge、biopiracy、accountability等抽象表达，可用于研读抽象名词和被动语态。",
+              "可用于写“科研是否应尊重原住民数据主权”的英语作文，论证可包含知情同意、利益共享、共同发表和保护利用相结合。"
+            ],
+            "vocabulary": [
+              {
+                "word": "Indigenous",
+                "phonetic": "/ɪnˈdɪdʒənəs/",
+                "part": "adj.",
+                "translation": "原住的；土著的"
+              },
+              {
+                "word": "traditional knowledge",
+                "phonetic": "/trəˈdɪʃənəl ˈnɒlɪdʒ/",
+                "part": "phrase",
+                "translation": "传统知识"
+              },
+              {
+                "word": "consent",
+                "phonetic": "/kənˈsent/",
+                "part": "n.",
+                "translation": "同意；知情同意"
+              },
+              {
+                "word": "allegation",
+                "phonetic": "/ˌælɪˈgeɪʃən/",
+                "part": "n.",
+                "translation": "指控；说法"
+              },
+              {
+                "word": "biopiracy",
+                "phonetic": "/ˌbaɪoʊˈpaɪrəsi/",
+                "part": "n.",
+                "translation": "生物剽窃；未经授权利用生物资源或知识"
+              },
+              {
+                "word": "accountability",
+                "phonetic": "/əˌkaʊntəˈbɪləti/",
+                "part": "n.",
+                "translation": "问责；责任机制"
+              },
+              {
+                "word": "commercialisation",
+                "phonetic": "/kəˌmɜːʃəlaɪˈzeɪʃən/",
+                "part": "n.",
+                "translation": "商业化"
+              },
+              {
+                "word": "governance",
+                "phonetic": "/ˈgʌvənəns/",
+                "part": "n.",
+                "translation": "治理；管理机制"
+              },
+              {
+                "word": "safeguard",
+                "phonetic": "/ˈseɪfgɑːd/",
+                "part": "n./v.",
+                "translation": "保护措施；保障"
+              },
+              {
+                "word": "publication",
+                "phonetic": "/ˌpʌblɪˈkeɪʃən/",
+                "part": "n.",
+                "translation": "发表；出版物"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "A study documented how elephants on Mount Elgon, Kenya, were thought to use medicinal plants to treat ailments.",
+                "analysis": [
+                  "句子主干是 A study documented how elephants ... were thought to use medicinal plants。",
+                  "how引导宾语从句，说明研究所记录的行为方式。",
+                  "were thought to use是被动加不定式，弱化作者对机制的绝对判断。",
+                  "on Mount Elgon和to treat ailments分别限定地点和目的。",
+                  "逻辑上先建立科学发现，再引出后续社区权益争议。"
+                ],
+                "translation": "一项研究记录了肯尼亚埃尔贡山上的大象被认为如何使用药用植物治疗病症。"
+              },
+              {
+                "original": "The Indigenous Ogiek people say it involves the publication of traditional knowledge without consent.",
+                "analysis": [
+                  "主干是 The Indigenous Ogiek people say。",
+                  "it指向前文提到的科研成果公开或利用方式。",
+                  "involves the publication of ... 是核心宾语内容。",
+                  "without consent是条件缺失，强调知情同意问题。",
+                  "逻辑上把科学行为转化为社区可识别的权利和治理争议。"
+                ],
+                "translation": "奥吉克原住民表示，这涉及未经同意便发表传统知识。"
+              },
+              {
+                "original": "The dispute raises questions about accountability and fair benefit-sharing.",
+                "analysis": [
+                  "主干是 The dispute raises questions。",
+                  "about accountability and fair benefit-sharing并列说明争议的两个核心维度。",
+                  "raises questions rather than provides answers体现报道的开放结论。",
+                  "fair benefit-sharing是政策和研究治理中的复合术语。",
+                  "逻辑上由个案上升为制度性问题：谁负责、谁获益。"
+                ],
+                "translation": "这场争端提出了问责制和公平利益共享的问题。"
+              }
+            ]
+          },
+          {
+            "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+            "source": "BBC News",
+            "published": "2026-12-21",
+            "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+            "readingTime": "9分钟",
+            "topic": "health",
+            "summary": "BBC报道印度旁遮普邦的毒品走私正从地面方式转向无人机投送，跨境包裹可绕过传统地形拦截，并加重长期存在的海洛因成瘾危机。文章以边境村庄的现场取证为切入，引用执法机构和专家数据说明无人机拦截量、毒品缴获量及技术成本的变化。报道进一步展示青少年过量死亡、家庭恐惧和执法资源不足，把技术便利与社会代价并置。结论不是简单归咎于一种工具，而是强调跨境治理、边境执法、毒品治疗和社区支持必须同时推进。",
+            "reason": [
+              "主题融合公共卫生、跨境犯罪和新技术社会影响，符合考研英语社会与健康议题。",
+              "文章从现场案例进入，再以数字、专家意见、历史和政策分析展开，适合练习举例、对比和因果结构。",
+              "可能考查主旨、细节、态度、数字含义及作者为何采用现场叙事等常见题型。",
+              "词汇涉及drug trafficking、interception、recovery、degradation等，可练习名词化和被动句式。",
+              "可用于写科技在边境管理中的双重作用，论点可围绕技术升级、执法能力、社会治疗和国际合作展开。"
+            ],
+            "vocabulary": [
+              {
+                "word": "consignment",
+                "phonetic": "/kənˈsaɪnmənt/",
+                "part": "n.",
+                "translation": "一批货物；运送物"
+              },
+              {
+                "word": "interception",
+                "phonetic": "/ˌɪntəˈsepʃən/",
+                "part": "n.",
+                "translation": "拦截；截获"
+              },
+              {
+                "word": "smugglers",
+                "phonetic": "/ˈsmʌgləz/",
+                "part": "n.",
+                "translation": "走私者"
+              },
+              {
+                "word": "narcotics",
+                "phonetic": "/nɑːˈkɒtɪks/",
+                "part": "n.",
+                "translation": "麻醉药；违禁药物"
+              },
+              {
+                "word": "trafficking",
+                "phonetic": "/ˈtræfɪkɪŋ/",
+                "part": "n.",
+                "translation": "非法贩运"
+              },
+              {
+                "word": "transit point",
+                "phonetic": "/ˈtrænzɪt pɔɪnt/",
+                "part": "n.",
+                "translation": "中转地"
+              },
+              {
+                "word": "surge",
+                "phonetic": "/sɜːdʒ/",
+                "part": "v./n.",
+                "translation": "激增；高涨"
+              },
+              {
+                "word": "intercept",
+                "phonetic": "/ˌɪntəˈsept/",
+                "part": "v.",
+                "translation": "拦截；截住"
+              },
+              {
+                "word": "escalating",
+                "phonetic": "/ˈeskəleɪtɪŋ/",
+                "part": "adj.",
+                "translation": "不断升级的"
+              },
+              {
+                "word": "crisis",
+                "phonetic": "/ˈkraɪsɪs/",
+                "part": "n.",
+                "translation": "危机"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Smugglers in Pakistan had flown a drone over the border fence, dropping a package into an Indian field.",
+                "analysis": [
+                  "主干是 Smugglers had flown a drone。",
+                  "in Pakistan是地点状语，限定操控者所在范围。",
+                  "over the border fence是由介词短语构成的方式与地点修饰。",
+                  "dropping a package into an Indian field是现在分词独立结构，补充随后的动作。",
+                  "逻辑上呈现无人机投送毒品的具体过程。"
+                ],
+                "translation": "巴基斯坦的走私者让无人机飞越边境围栏，并将包裹投放到印度的一块田地里。"
+              },
+              {
+                "original": "The rise of drone smuggling across the India-Pakistan border is deepening it.",
+                "analysis": [
+                  "主干是 The rise is deepening it。",
+                  "drone smuggling是名词化表达，概括跨境走私方式。",
+                  "across the India-Pakistan border限定走私发生的地理范围。",
+                  "it指代前文的旁遮普邦长期毒品危机。",
+                  "逻辑关系是新型运输方式放大既有公共健康问题。"
+                ],
+                "translation": "印度—巴基斯坦边境无人机走私的增加正在加深这场危机。"
+              },
+              {
+                "original": "Drones have become cheaper, easier to operate, more user-friendly, more autonomous.",
+                "analysis": [
+                  "主干是 Drones have become。",
+                  "cheaper、easier、more user-friendly和more autonomous构成四项并列表语。",
+                  "四项形容词递进刻画无人机普及和技术门槛下降。",
+                  "时态为现在完成时，强调变化持续到当前。",
+                  "逻辑上解释为什么无人机走私难以遏制并持续存在。"
+                ],
+                "translation": "无人机变得更便宜、更易操作、更友好、也更具自主性。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-20",
       "status": "ready",
@@ -2441,490 +2799,6 @@ window.BRIEFING_DATA = {
                   "句中体现官方来源、物资与地区的因果关系"
                 ],
                 "translation": "中国应急管理部门表示，当局正在向甘肃和宁夏发送救灾物资。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦多模型编程路由、AI 能耗透明度与 Gemini 工作代理；配额、地区、收费与折扣以官方页面为准。",
-        "updates": [
-          {
-            "event": "GitHub 发布 Copilot Fusion，多模型按每轮任务路由",
-            "summary": "Copilot Fusion 是面向代理编程任务的模型编排系统，可按每一轮的复杂度选择模型、工作流和推理强度，并在单模型、级联、批判三种模式间切换；GitHub 公告称它已面向所有 Copilot 套餐正式开放。",
-            "howTo": "更新 Copilot 客户端，在支持的模型选择器中选择 Copilot Fusion，再在 Standard、High、Max 中选择任务强度；可在 Copilot CLI、编辑器和其他代理入口尝试。",
-            "impact": "学生做课程项目时，可用 Standard 处理日常改动，用 High 处理调试，用 Max 处理多步骤重构；应先核对测试、补丁与依赖变更。",
-            "free": "官方称所有 Copilot 套餐可用，但未说明 Free、地区和精确配额；官方表示模型调用按各模型标准费率计费，付费套餐在 2026-12-31 前可享模型成本 30% 折扣。",
-            "category": "GitHub Copilot 产品更新",
-            "source": {
-              "name": "The GitHub Blog",
-              "published": "2026-12-07",
-              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-            }
-          },
-          {
-            "event": "OpenAI 发布 ChatGPT 与 Codex 的水电用量估算方法",
-            "summary": "OpenAI 官方公布了如何估算典型 ChatGPT 与 Codex 查询的能耗、水资源和碳排放，并说明估算只适用于特定服务与时段，不能等同于所有 AI 请求。",
-            "howTo": "阅读该官方方法页面，按总查询量、模型、地区和服务类型区分，若要比较方案再将自身用量代入官方给出的估算框架。",
-            "impact": "学生写报告或做课题时，可引用官方口径讨论 AI 的环境成本，但需保留地区、方法假设和时间范围，不能把单个平均值泛化。",
-            "free": "该方法公开可读；官方未说明每个账户可用的查询配额、地区覆盖或额外费用。",
-            "category": "OpenAI 官方透明度更新",
-            "source": {
-              "name": "OpenAI 官方新闻",
-              "published": "2026-12-09",
-              "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-            }
-          },
-          {
-            "event": "Google 为 Gemini agent 增加 20+ 插件与 300+ 连接器",
-            "summary": "Google Cloud 官方说明 Gemini agent 可通过合作伙伴插件和连接器接入更多工作场景，目标是让代理获得更完整的业务上下文并跨应用执行任务。",
-            "howTo": "在支持的 Gemini 企业入口中查看 agent、插件或连接器目录，按组织策略启用所需应用，并在执行前审查权限与数据范围。",
-            "impact": "课程小组可用合规连接器整理跨工具资料、自动生成工作摘要或编排重复流程；仍需核实输出，并避免上传受限数据。",
-            "free": "官方未说明免费配额、地区、账户资格、插件费用或管理员批准要求。",
-            "category": "Gemini agent 产品更新",
-            "source": {
-              "name": "Google Cloud 官方博客",
-              "published": "2026-12-09",
-              "url": "https://cloud.google.com/blog/products/ai/bringing-context-to-gemini-agent-introducing-20-partner-plugins-and-300-connectors"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "Gemini Free 零元长期网页与应用入口",
-            "summary": "Gemini 官方订阅页列出 Free 套餐，用户可使用基础聊天、写作、图像与部分研究功能。",
-            "howTo": "登录 gemini.google 或 Gemini 官方应用，选择 Free 计划并直接使用可用工具。",
-            "impact": "适合英文改写、阅读摘要、提纲与基础图像构思；生成内容仍需事实核查。",
-            "free": "官方列出 0 美元/月；精确配额、地区和各功能限制官方未统一说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Gemini 官方订阅页",
-              "published": "官方未说明",
-              "url": "https://gemini.google/subscriptions/"
-            }
-          },
-          {
-            "event": "GitHub Copilot Free 每月补全与聊天入口",
-            "summary": "GitHub Copilot Free 面向个人开发者提供免费补全、聊天和代理入口，可在常用编辑器与 GitHub 上使用。",
-            "howTo": "使用 GitHub 账号登录 Copilot 页面或支持 Copilot 的编辑器，选择 Free 后查看剩余额度。",
-            "impact": "适合课程编程、调试、代码解释和小型项目原型。",
-            "free": "官方列出 0 美元，并说明每月 2,000 次补全；精确聊天、代理配额和地区官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "经审核学生可逐项领取 GitHub Education 汇集的开发工具、云服务、学习资源和合作伙伴权益。",
-            "howTo": "登录教育福利页面提交学生身份和学校证明，审核通过后逐项领取可用权益。",
-            "impact": "适合课程项目、竞赛、作品集和云部署练习。",
-            "free": "面向经验证学生；具体地区、到期时间、单项额度和资格官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Copilot Fusion 模型成本限时 30% 优惠",
-            "summary": "付费 GitHub Copilot 套餐在 2026-12-31 前使用 Copilot Fusion 时可享模型成本 30% 折扣。",
-            "howTo": "更新 Copilot 客户端，在模型选择器中选择 Copilot Fusion，并确认账户属于付费 Copilot 套餐。",
-            "impact": "适合需要长任务和多轮调试的课程项目，可先比较折扣前后用量与成本。",
-            "free": "官方说明优惠截至 2026-12-31；适用账户、地区、配额和折扣计算官方未统一说明。",
-            "category": "limited-time trial or discount",
-            "source": {
-              "name": "The GitHub Blog",
-              "published": "2026-12-07",
-              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-            }
-          },
-          {
-            "event": "Kaggle 免费云端 Notebook 与公开数据",
-            "summary": "Kaggle 提供免费云端 Notebook，可加载公开数据集、运行代码、保存分析并与社区协作。",
-            "howTo": "登录 Kaggle，进入 Code，创建 New Notebook，挂载公开数据集并运行。",
-            "impact": "适合数据分析、机器学习作业、竞赛复现和小型 GPU 实验。",
-            "free": "官方提供免费云 Notebook 和 GPU 入口；精确配额、GPU 型号、地区和会话时长官方未统一说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Kaggle 官方 Notebooks 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/code"
-            }
-          },
-          {
-            "event": "Claude Free 网页、桌面与移动端入口",
-            "summary": "Claude 官方定价页列出 0 美元 Free 计划，可在网页、桌面和移动端进行聊天、文件和代码任务。",
-            "howTo": "登录 claude.ai 或官方应用，选择 Free 后使用聊天、Artifacts 和可用工具。",
-            "impact": "适合英语改写、阅读摘要、编程入门和资料整理。",
-            "free": "官方标价 0 美元，并说明有限用量按 5 小时及每周刷新；精确配额、地区和账户资格官方未说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "Claude 官方定价页",
-              "published": "官方未说明",
-              "url": "https://claude.com/pricing"
-            }
-          },
-          {
-            "event": "Notion Education Plus 免费权益",
-            "summary": "Notion 的教育福利面向经审核学生和教师提供 Plus 计划对应功能，用于笔记、数据库与协作。",
-            "howTo": "使用学校邮箱注册 Notion，并在教育福利入口申请审核。",
-            "impact": "适合课程笔记、论文资料库、小组看板与阅读清单。",
-            "free": "官方说明面向符合资格的学生和教师；地区、有效期、审核要求和单项额度官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "Notion 官方定价页",
-              "published": "官方未说明",
-              "url": "https://www.notion.com/pricing"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Pride and Prejudice fans fired-up over feminist scene - how far is too far when reinventing a classic?",
-            "source": "BBC",
-            "published": "2026-12-13",
-            "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo",
-            "readingTime": 8,
-            "topic": "culture and adaptation",
-            "summary": "文章报道 Netflix 新版《傲慢与偏见》因增加了原著没有的女性主义独白而引发争议。作者先指出经典改编历来会因不同时代和观众而重塑角色，随后以观众、传记作者和评论者的反应说明分歧：支持者认为改写让描写更有深度，反对者则认为贝内特太太失去了喜剧愚人形象并偏离奥斯汀原意。文章还考察了角色关系、选角和角色化学反应等争论，表明改编争议不仅关乎情节忠实度，也涉及价值观迁移与受众期待。结论并未站队，而是提出经典作品何时应被保留、何时应被重写的开放问题。",
-            "reason": [
-              "主题涉及文化改编、性别视角和经典作品接受史，适合考研英语文化类议题。",
-              "结构从争议现象进入支持与反对，再以具体场景和人物修改展开，适合训练态度和例证关系。",
-              "阅读理解可考查独白是否出自原著、贝内特角色为何产生分歧，以及改编中的忠实度含义。",
-              "词汇覆盖 retelling、purist、reinterpretation、feminist 和 chemistry 等学术及媒体常用表达。",
-              "写作可借鉴用具体争议展示文化重构，并同时列出保守与开放立场。"
-            ],
-            "vocabulary": [
-              {
-                "word": "retelling",
-                "phonetic": "/riːˈtelɪŋ/",
-                "part": "n.",
-                "translation": "重新讲述；改编叙述"
-              },
-              {
-                "word": "purist",
-                "phonetic": "/ˈpjʊərɪst/",
-                "part": "n.",
-                "translation": "纯粹主义者；原味主义者"
-              },
-              {
-                "word": "reinterpretation",
-                "phonetic": "/ˌriːɪntɜːprəˈteɪʃn/",
-                "part": "n.",
-                "translation": "重新解释；新的诠释"
-              },
-              {
-                "word": "reinvent",
-                "phonetic": "/ˌriːɪnˈvent/",
-                "part": "v.",
-                "translation": "重塑；重新构想"
-              },
-              {
-                "word": "chemistry",
-                "phonetic": "/ˈkemɪstri/",
-                "part": "n.",
-                "translation": "（人物间的）默契或吸引力"
-              },
-              {
-                "word": "crass",
-                "phonetic": "/kræs/",
-                "part": "adj.",
-                "translation": "粗俗的；愚钝的"
-              },
-              {
-                "word": "savvy",
-                "phonetic": "/ˈsævi/",
-                "part": "adj.",
-                "translation": "精明的；懂行的"
-              },
-              {
-                "word": "reinterpret",
-                "phonetic": "/ˌriːɪntəˈprɪt/",
-                "part": "v.",
-                "translation": "重新解释"
-              },
-              {
-                "word": "diehard",
-                "phonetic": "/ˈdaɪhɑːd/",
-                "part": "n./adj.",
-                "translation": "顽固拥护者；顽固的"
-              },
-              {
-                "word": "contemporary",
-                "phonetic": "/kənˈtemprəri/",
-                "part": "adj.",
-                "translation": "当代的；同时代的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "But while some critics have praised it as a much-needed retelling of a beloved classic, others, particularly Jane Austen purists and fans, have been up in arms.",
-                "analysis": [
-                  "句子核心是 critics have praised 和 others have been up in arms，构成正反两派对比。",
-                  "while 引导让步状语，先承认支持者评价，再转到反对者立场。",
-                  "much-needed 修饰 retelling，体现支持者对新视角的需求。",
-                  "beloved classic 指作品受众基础，purists and fans 进一步限定反对群体。",
-                  "逻辑关系是让步转折，have been up in arms 是强烈反对的习语表达。"
-                ],
-                "translation": "但有些评论者称这是一部应运而生的经典重新演绎，而奥斯汀的原著派和其他粉丝则强烈反对。"
-              },
-              {
-                "original": "If you see her as savvy and not a fool, it changes the meaning of Darcy's reaction.",
-                "analysis": [
-                  "主干是 it changes the meaning of Darcy’s reaction。",
-                  "If you see ... 引导条件从句，提出角色解读变化。",
-                  "as ... and not ... 是并列方式状语，强调贝内特被理解为精明而非愚蠢。",
-                  "两个角色形象之间的因果关系决定 Darcy 反应的语义。",
-                  "该句可用于论证人物设定改变会连带改变叙事意义。"
-                ],
-                "translation": "如果把她看作精明而不是傻瓜，就会改变达西反应的意义。"
-              },
-              {
-                "original": "The series has reignited discussion about how far contemporary adaptations should stray from the original.",
-                "analysis": [
-                  "主干是 The series has reignited discussion。",
-                  "介词短语 about 引出讨论主题，即改编与原著的距离。",
-                  "how far 引导名词从句，形成程度疑问。",
-                  "contemporary adaptations 与 the original 形成新旧文本对照。",
-                  "其逻辑指向改编忠实度与创新性的平衡问题。"
-                ],
-                "translation": "该剧重新点燃了人们关于当代改编应在多大程度上偏离原著的讨论。"
-              }
-            ]
-          },
-          {
-            "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-            "source": "The Guardian",
-            "published": "2026-12-11",
-            "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-            "readingTime": 9,
-            "topic": "economics and cost of living",
-            "summary": "本文报道日本通胀挤压节庆消费，家庭和职场不得不削减蛋糕、聚会和外出就餐等支出。文章先将物价上涨与圣诞季消费收缩并列，再列举便利店和超市推出低价或朴素蛋糕的例证，同时追踪居酒屋需求下降及高价食材对餐饮经营的影响。结构由消费现象进入商家反应，最后通过企业与家庭的调整说明通胀如何改变日常生活中的社会仪式。结论是物价上涨不仅是宏观指数变化，也会通过产品选择、聚会规模和餐饮习惯重塑季节性生活。",
-            "reason": [
-              "主题聚焦通胀、消费与生活方式，符合考研英语经济社会议题。",
-              "文章采用现象、具体商家、行业影响和社会后果的递进结构，适合训练段落主旨。",
-              "阅读理解可考查平价蛋糕的用途、居酒屋困境以及节庆消费收缩的原因。",
-              "词汇覆盖 inflation、frugal、stripped-down、demand 和 cost of living 等高频表达。",
-              "写作可借鉴用具体商品和价格说明抽象通胀，并分析消费者与企业双重反应。"
-            ],
-            "vocabulary": [
-              {
-                "word": "surging",
-                "phonetic": "/ˈsɜːdʒɪŋ/",
-                "part": "adj.",
-                "translation": "急剧上升的"
-              },
-              {
-                "word": "inflationary",
-                "phonetic": "/ɪnˈfleɪʃənəri/",
-                "part": "adj.",
-                "translation": "通胀性的"
-              },
-              {
-                "word": "frugal",
-                "phonetic": "/ˈfruːɡl/",
-                "part": "adj.",
-                "translation": "节俭的"
-              },
-              {
-                "word": "stripped-down",
-                "phonetic": "/ˌstrɪpt ˈdaʊn/",
-                "part": "adj.",
-                "translation": "精简的；去掉多余装饰的"
-              },
-              {
-                "word": "indulgence",
-                "phonetic": "/ɪnˈdʌldʒəns/",
-                "part": "n.",
-                "translation": "放纵；奢侈享受"
-              },
-              {
-                "word": "consumer prices",
-                "phonetic": "/kənˈsjuːmə praɪsɪz/",
-                "part": "phr.",
-                "translation": "消费者物价"
-              },
-              {
-                "word": "declining demand",
-                "phonetic": "/dɪˈklaɪnɪŋ dɪˈmɑːnd/",
-                "part": "phr.",
-                "translation": "需求下降"
-              },
-              {
-                "word": "cost of living",
-                "phonetic": "/kɒst əv ˈlɪvɪŋ/",
-                "part": "phr.",
-                "translation": "生活成本"
-              },
-              {
-                "word": "tighten their belts",
-                "phonetic": "/ˈtaɪtn ðeə belts/",
-                "part": "phr.",
-                "translation": "勒紧裤带；节省开支"
-              },
-              {
-                "word": "soaring costs",
-                "phonetic": "/ˈsɔːrɪŋ kɒsts/",
-                "part": "phr.",
-                "translation": "飞涨的成本"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Surging consumer prices in the world’s fourth-biggest economy are forcing households and workplaces to tighten their belts.",
-                "analysis": [
-                  "主干是 consumer prices are forcing households and workplaces to tighten their belts。",
-                  "surging 作现在分词修饰 consumer prices，强调物价快速上升。",
-                  "in the world’s fourth-biggest economy 限定讨论范围为日本。",
-                  "notional subject是价格上升，后接 force 使 households and workplaces 发生反应。",
-                  "逻辑关系是原因推动行为改变，体现宏观通胀对微观支出的影响。"
-                ],
-                "translation": "世界第四大经济体中急剧上涨的消费者物价正迫使家庭和职场勒紧开支。"
-              },
-              {
-                "original": "Stores are offering stripped-down versions of items that once symbolised a brief period of indulgence.",
-                "analysis": [
-                  "主干是 Stores are offering stripped-down versions。",
-                  "of items 引出商家精简的商品类别。",
-                  "that once symbolised a brief period of indulgence 是定语从句，说明这些商品曾代表短暂奢侈。",
-                  "once 与 now 的隐含对比突出消费标准变化。",
-                  "逻辑上由物价压力引出商家推出低配、低价产品。"
-                ],
-                "translation": "商店正在提供精简版商品，这些商品曾象征短暂的奢侈享受。"
-              },
-              {
-                "original": "Inflation has hit food items and venues, taking the seasonal cheer out of parties and dining out.",
-                "analysis": [
-                  "主干是 Inflation has hit food items and venues。",
-                  "现在完成时强调通胀对节庆领域的持续影响。",
-                  "taking the seasonal cheer out of parties and dining out 是现在分词结果状语。",
-                  "food items and venues 分别体现商品和场所两方面。",
-                  "逻辑关系为通胀影响成本，继而削弱节庆气氛和外出消费。"
-                ],
-                "translation": "通胀冲击食品和消费场所，削弱了聚会和外出就餐中的节日气氛。"
-              }
-            ]
-          },
-          {
-            "title": "How poetry can help you when you have a beauty emergency",
-            "source": "NPR",
-            "published": "2026-12-12",
-            "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-            "readingTime": 7,
-            "topic": "culture and education",
-            "summary": "NPR 节目通过与诗歌播客主编的对话讨论诗歌如何进入日常生活。主持人在一部关于南非橄榄球队与纳尔逊·曼德拉的电影中回忆亨利的《Invictus》，说明诗句可能以记忆、仪式和朗读的方式保持在个人生活中。文章及访谈不仅将诗歌视为文学文本，也把它当作应对焦虑、身体形象和日常危机的声音工具。结构由个人回忆过渡到诗歌的朗读场景，再讨论诗歌如何提供情感表达和共同体话语。结论是诗歌的价值不只在历史经典或考试文本中，也存在于日常自我安抚和文化记忆中。",
-            "reason": [
-              "主题涉及诗歌、文化记忆和情感教育，适合考研英语文化与教育议题。",
-              "文章采用主持人回忆、诗歌朗读和访谈意义的递进结构，适合训练例证与主旨关系。",
-              "阅读理解可考查诗歌为何能进入记忆、朗读如何形成仪式，以及电影场景如何支撑观点。",
-              "词汇覆盖 ritual、spoken word、memory、prayer 和 identity 等抽象文化词汇。",
-              "写作可借鉴用个人经历引出文化产品，并用朗读、回忆和身份解释其教育价值。"
-            ],
-            "vocabulary": [
-              {
-                "word": "ritual",
-                "phonetic": "/ˈrɪtʃuəl/",
-                "part": "n.",
-                "translation": "仪式；固定习惯"
-              },
-              {
-                "word": "cousin",
-                "phonetic": "/ˈkʌzn/",
-                "part": "n.",
-                "translation": "近似或相关的事物；比喻用法"
-              },
-              {
-                "word": "spoken word",
-                "phonetic": "/ˈspəʊkən wɜːd/",
-                "part": "n.",
-                "translation": "口头朗读形式；朗诵"
-              },
-              {
-                "word": "emergency",
-                "phonetic": "/ɪˈmɜːdʒənsi/",
-                "part": "n.",
-                "translation": "紧急情况"
-              },
-              {
-                "word": "prayer",
-                "phonetic": "/preə(r)/",
-                "part": "n.",
-                "translation": "祷告"
-              },
-              {
-                "word": "captain",
-                "phonetic": "/ˈkæptɪn/",
-                "part": "n.",
-                "translation": "首领；掌控者"
-              },
-              {
-                "word": "memory",
-                "phonetic": "/ˈmeməri/",
-                "part": "n.",
-                "translation": "记忆"
-              },
-              {
-                "word": "identity",
-                "phonetic": "/aɪˈdentəti/",
-                "part": "n.",
-                "translation": "身份；认同"
-              },
-              {
-                "word": "master",
-                "phonetic": "/ˈmɑːstə(r)/",
-                "part": "v./n.",
-                "translation": "掌握；主人"
-              },
-              {
-                "word": "beautiful",
-                "phonetic": "/ˈbjuːtəfl/",
-                "part": "adj.",
-                "translation": "美的；可称作美好体验的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "And for me, that was William Ernest Henley’s “Invictus.”",
-                "analysis": [
-                  "主干是 that was William Ernest Henley’s “Invictus”。",
-                  "And 表示承接前文关于祈祷和诗歌仪式的讨论。",
-                  "for me 引出说话者的个人经验，形成主观视角。",
-                  "that 指代前文提到的留存于内心的诗歌。",
-                  "逻辑上这是从一般说明转向具体个人例证。"
-                ],
-                "translation": "对我来说，那首诗就是威廉·欧内斯特·亥利的《无敌》。"
-              },
-              {
-                "original": "I learned it way back in middle school, which was a long time ago.",
-                "analysis": [
-                  "主干是 I learned it。",
-                  "way back 是时间副词短语，强调记忆年代久远。",
-                  "in middle school 说明最初学习场景。",
-                  "which was a long time ago 是非限制性定语从句补充时间感。",
-                  "逻辑关系以旧有记忆说明诗句为何能长期留存。"
-                ],
-                "translation": "我在很久以前的中学时代就学会了这首诗。"
-              },
-              {
-                "original": "The poem just spilled out of my mouth, and for me, that was a moment of connection.",
-                "analysis": [
-                  "前半句主干是 The poem spilled out of my mouth。",
-                  "just 表示诗句在不经意间自然脱口而出。",
-                  "and 连接朗诵行为与其情感意义。",
-                  "for me 引出主观评价，that 指代记忆被触发的瞬间。",
-                  "逻辑关系是自动回忆自然生成文化和情感连接。"
-                ],
-                "translation": "那首诗就这样脱口而出，对我而言，那是一个产生连接的时刻。"
               }
             ]
           }
