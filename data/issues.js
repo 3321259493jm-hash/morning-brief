@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-21T09:56:11+08:00",
+  "updatedAt": "2026-12-22T11:44:37+08:00",
   "issues": [
+    {
+      "date": "2026-12-22",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新聚焦 Claude 与 Gemini 模型进 Copilot，以及 GPT-Ada 的受控试用；英文阅读关注环境治理与古代文化遗产。",
+        "updates": [
+          {
+            "event": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 正式开放",
+            "summary": "Anthropic 发布的 Claude Opus 5.6 和 Sonnet 5.6 已进入 GitHub Copilot 模型选择器；两者强调复杂 Agent 编码、长任务、知识工作和视觉工作能力，Sonnet 5.6 面向日常高频任务。",
+            "howTo": "在 GitHub Copilot 的模型选择器中查找 Claude Opus 5.6 或 Sonnet 5.6，可用于 VS Code、Visual Studio、Copilot CLI、云端 Agent、github.com、移动端、JetBrains、Xcode 和 Eclipse；若尚未显示，请等待逐步灰度或联系组织管理员确认策略。",
+            "impact": "学生可用 Sonnet 5.6 做代码审查和项目迭代，用 Opus 5.6处理跨文件重构或多步骤任务，但应保留人工测试与数据审查。",
+            "free": "Opus 5.6仅限 Copilot Pro+、Max、Business 和 Enterprise；Sonnet 5.6限 Pro、Pro+、Max、Business 和 Enterprise。具体额度、按请求计费和地区以官方定价及组织策略为准；官方未说明。",
+            "category": "GitHub Copilot / Claude 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-21",
+              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+            }
+          },
+          {
+            "event": "GPT-Ada 进入 GitHub Copilot 私有预览",
+            "summary": "OpenAI 的 GPT-Ada 已向少量组织开放私有预览，目标是处理复杂、长周期编码工作；它可质疑初始方案、探索替代方案并跨大型代码库协调多个 Agent。",
+            "howTo": "仅 Copilot 组织中的受邀用户可在模型选择器中选择 GPT-Ada；管理员需通过 Copilot 模型策略启用。组织可联系 GitHub 客户团队申请评估，是否获得访问取决于容量与用例。",
+            "impact": "适合课程或实验室测试大型仓库中的多步排障，但私有预览不保证个人可用，也不应在未获授权时把敏感仓库交给它。",
+            "free": "仅面向选定的 Copilot Business 和 Enterprise组织；具体配额、地区、费用和期限官方未说明。",
+            "category": "GitHub Copilot / OpenAI 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-21",
+              "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+            }
+          },
+          {
+            "event": "Gemini Helium 正式进入 GitHub Copilot",
+            "summary": "Google 的 Gemini Helium 已一般可用，可通过工具调用完成多步骤开发任务，适合在 Copilot 应用、CLI 和 VS Code 中处理有明确工具交互的工作流。",
+            "howTo": "在 Copilot Pro、Pro+、Max、Business 或 Enterprise的模型选择器中选择 Gemini Helium；支持逐步灰度，未看到模型时可稍后再试或让组织管理员核查策略。",
+            "impact": "学生可用于生成、运行和修正多步骤编码任务，例如补全测试、调用仓库工具和分解修复路径；仍需审查外部操作和生成结果。",
+            "free": "限指定付费或企业计划，并按 provider list pricing 的用量计费；年付 premium request 套餐不包括该模型，地区、配额和 Credit用量官方未说明。",
+            "category": "GitHub Copilot / Gemini 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-18",
+              "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "Claude Sonnet 5.6 成为 Free 计划默认模型",
+            "summary": "Claude 官方宣布 Sonnet 5.6 成为 claude.ai Free计划的新默认模型，同时2026年12月21日至2026年1月3日向符合资格的付费计划最多提供2倍用量。",
+            "howTo": "登录 claude.ai 直接使用；付费用户可在12月21日至1月3日的活动期间核对账户中的用量上限，是否符合“eligible paid plans”以官方页面显示为准。",
+            "impact": "学生可在日常阅读、写作和编程任务中直接试用默认模型；活动上限和地区口径需以账户页面与官方说明为准。",
+            "free": "Free账号可使用 Sonnet 5.6；付费计划活动期为12月21日至1月3日，最高提升至2倍。地区、准确配额和“eligible paid plans”的资格官方未说明。",
+            "category": "长期免费网页工具 / 限时用量提升",
+            "source": {
+              "name": "Anthropic 官方公告",
+              "published": "2026-12-21",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月 2,000次补全",
+            "summary": "GitHub Copilot Free提供每月2,000次代码补全和访问基础模型，不要求信用卡；官方定价页另列学生与付费计划差异。",
+            "howTo": "在 GitHub 注册 Copilot Free，安装支持的编辑器或通过官网进入Copilot；在 Copilot设置中查看补全用量与计费状态。",
+            "impact": "适合课程作业和小型项目的代码补全与基础问答；补全额度之外的 Agent 和高级模型可能按计费或套餐规则处理。",
+            "free": "Free：每月2,000次补全；无需信用卡；地区、账号资格、模型可用性和重置细节官方未统一说明。",
+            "category": "长期免费 / 开发工具",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini API Free层按项目动态限流",
+            "summary": "Gemini API的Free层可在AI Studio中生成并调用API Key；官方实时文档按项目、模型、地区和使用层级提供RPM、TPM和RPD等限流。",
+            "howTo": "打开 Google AI Studio创建项目并查看当前模型限额；在代码中按官方 REST 或 SDK格式调用，触发429时降低并发并遵守重置时间。",
+            "impact": "适合文献摘要、翻译、问答原型和小规模图像任务；项目级配额和地区差异使额度不能仅凭旧表估算。",
+            "free": "提供Free层，具体RPM、TPM、RPD及重置以AI Studio当前限额为准；官方未说明固定免费额度。",
+            "category": "API免费层",
+            "source": {
+              "name": "Google Gemini API 官方限额文档",
+              "published": "官方未说明",
+              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education面向在读学生提供Student Developer Pack，可领取GitHub及合作伙伴资源；具体合作权益由当前Experiences和合作方页面决定。",
+            "howTo": "在GitHub Education提交在读证明并通过审核，然后访问Student Developer Pack逐项领取；每项仍需阅读合作方资格、期限和使用说明。",
+            "impact": "适合课程项目、部署练习、开源协作和学习开发工具，但不能假设所有合作方权益都长期有效或覆盖所有地区。",
+            "free": "资格面向学生；单项额度、地区、期限、信用卡要求和续期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "DeepSeek-V3.2 模型权重可下载",
+            "summary": "DeepSeek官方在Hugging Face发布DeepSeek-V3.2模型仓库；模型卡标注MIT License，文件包括权重、配置和运行说明，可用于合规的研究与再开发。",
+            "howTo": "在Hugging Face打开DeepSeek-V3.2模型卡并阅读License与依赖；按仓库说明下载或在兼容平台运行，商业或再分发使用仍需核对MIT条款及第三方依赖。",
+            "impact": "适合本地推理、课程原型、模型微调实验和离线研究；硬件、托管、推理配额和下载流量由运行环境决定。",
+            "free": "模型权重与MIT License可下载；账号资格、地区、下载配额、硬件成本和推理费用官方未说明。",
+            "category": "开源模型权重",
+            "source": {
+              "name": "Hugging Face DeepSeek官方模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+            }
+          },
+          {
+            "event": "Microsoft Copilot 网页与移动入口",
+            "summary": "Microsoft Copilot提供网页、桌面和移动入口，可进行聊天、搜索、资料整理和内容创作；官方页面也提供Windows、Mac及移动应用入口。",
+            "howTo": "访问copilot.com并登录或按页面提示开始；选择Chat、Search或Create，或在支持设备上下载官方应用；不在聊天中上传未获授权的课程或个人资料。",
+            "impact": "适合中英文提纲、资料归纳和日常写作练习；生成内容仍需核对来源、事实和隐私设置。",
+            "free": "官方未说明固定免费额度、地区限制、账号要求、配额或付费功能边界。",
+            "category": "长期免费网页工具",
+            "source": {
+              "name": "Microsoft Copilot 官方应用页",
+              "published": "官方未说明",
+              "url": "https://copilot.microsoft.com/"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
+            "source": "The Guardian",
+            "published": "2026-12-21",
+            "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+            "readingTime": "8分钟",
+            "topic": "environment",
+            "summary": "文章报道沉没于1953年的SS Jacob Luckenbach轮船因近期风暴和潮汐再次泄漏燃油，近500只海鸟在加州蒙特雷至索诺马海岸被救起。作者先交代沉船、漏油和救援规模，再引用野生动物专家说明羽毛失去防水与隔热能力后，鸟类会丧失飞行、游泳、觅食和保持体温的能力。报道接着追溯沉船长期渗漏、2002年部分燃油清除和封闭措施，说明即使封堵后，强潮和船体移动仍会释放残油。结论强调环境事故不是一次性事件：救援速度、跨机构调查和对老旧沉船的长期监测应同时推进。",
+            "reason": [
+              "主题属于环境突发事故与公共治理，适合考查人类活动、自然灾害和生态恢复的关系。",
+              "文章按事故规模、救援行动、污染机制、历史原因和防控建议递进，是典型说明与议论混合结构。",
+              "可练习主旨概括、数字细节、原因推断、专家引用作用和作者态度题，需区分事实与专家评价。",
+              "词汇集中在wreck、seepage、compromise、insulating、periodic等抽象表达，可练习名词化、被动语态和因果衔接。",
+              "可用于写自然灾害与基础设施维护的作文，论证可包含预防投入、长期监测、快速救援和机构协作。"
+            ],
+            "vocabulary": [
+              {
+                "word": "discharge",
+                "phonetic": "/dɪsˈtʃɑːdʒ/",
+                "part": "v./n.",
+                "translation": "排出；释放；泄漏"
+              },
+              {
+                "word": "seabird",
+                "phonetic": "/ˈsiːbɜːd/",
+                "part": "n.",
+                "translation": "海鸟"
+              },
+              {
+                "word": "freighter",
+                "phonetic": "/ˈfreɪtə/",
+                "part": "n.",
+                "translation": "货船；货轮"
+              },
+              {
+                "word": "compromise",
+                "phonetic": "/ˈkɒmprəmaɪz/",
+                "part": "v.",
+                "translation": "损害；削弱；妥协"
+              },
+              {
+                "word": "waterproofing",
+                "phonetic": "/ˈwɔːtəpruːfɪŋ/",
+                "part": "n.",
+                "translation": "防水能力"
+              },
+              {
+                "word": "insulating",
+                "phonetic": "/ˈɪnsjuleɪtɪŋ/",
+                "part": "adj.",
+                "translation": "隔热的；绝缘的"
+              },
+              {
+                "word": "forage",
+                "phonetic": "/ˈfɒrɪdʒ/",
+                "part": "v.",
+                "translation": "觅食"
+              },
+              {
+                "word": "seepage",
+                "phonetic": "/ˈsiːpɪdʒ/",
+                "part": "n.",
+                "translation": "渗漏；渗流"
+              },
+              {
+                "word": "residual",
+                "phonetic": "/rɪˈzɪdjuəl/",
+                "part": "adj.",
+                "translation": "残余的；剩余的"
+              },
+              {
+                "word": "coordination",
+                "phonetic": "/kəʊˌɔːdɪˈneɪʃən/",
+                "part": "n.",
+                "translation": "协调；协作"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Recent storms in California have triggered the SS Jacob Luckenbach, which was loaded with 457,000 gallons of fuel when it sank following a collision, to discharge large amounts of oil.",
+                "analysis": [
+                  "句子主干是 storms have triggered the ship to discharge oil。",
+                  "which引导非限制性定语从句，补充沉船载油量和沉没原因。",
+                  "triggered ... to是使役结构，强调外部天气因素激发污染。",
+                  "457,000 gallons是具体量化证据，增强事故严重程度。",
+                  "逻辑上把自然事件、历史沉船和当下泄漏连接起来。"
+                ],
+                "translation": "加州近期的风暴促使SS Jacob Luckenbach号释放大量燃油；该船沉没时载有457,000加仑燃油，沉没原因是碰撞。"
+              },
+              {
+                "original": "Oil can be particularly harmful to seabirds because it compromises the waterproofing and insulating properties of their feathers.",
+                "analysis": [
+                  "主干是 Oil can be harmful to seabirds。",
+                  "because引导直接原因，解释污染危害的生物学机制。",
+                  "compromises是核心谓语，表达羽毛功能被削弱。",
+                  "the waterproofing and insulating properties并列，突出防水和保温两个作用。",
+                  "逻辑上由原因到结果：羽毛失效会影响生存。"
+                ],
+                "translation": "油对海鸟尤其有害，因为它会损害羽毛的防水与隔热特性。"
+              },
+              {
+                "original": "Periodic storms and movements of the vessel will release residual oil from the wreckage of the vessel.",
+                "analysis": [
+                  "主干是 storms and movements will release oil。",
+                  "Periodic修饰storms，强调未来仍可能重复发生。",
+                  "residual oil限定释放物为沉船中残余燃油。",
+                  "from the wreckage of the vessel说明污染来源和空间关系。",
+                  "句子由个案上升到长期风险，预示持续监测需求。"
+                ],
+                "translation": "周期性的风暴和船体移动会从沉船残骸中释放残余燃油。"
+              }
+            ]
+          },
+          {
+            "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+            "source": "BBC News",
+            "published": "2026-12-22",
+            "url": "https://www.bbc.com/news/articles/c9j3356xl2rno",
+            "readingTime": "7分钟",
+            "topic": "culture",
+            "summary": "BBC报道希腊米埃扎皇家体育馆遗址出土一幅可追溯至公元前4世纪的150平方米马赛克，考古地点被认为是亚里士多德教授亚历山大大王的古代学校。文章先由文物发现和文化部长评价展开，再介绍作品中的花卉、天使形生物及几何布局，同时说明土壤和硬壳的清理仍在进行。报道还通过百科资料补充亚里士多德受腓力二世委托担任王子教师，以及亚历山大帝国的历史规模。结论显示，出土文物既提供古代教育与审美的物证，也让公共理解能够把哲学、建筑和帝国史联系起来。",
+            "reason": [
+              "主题涉及文化遗产、古代教育与历史记忆，适合考查文化传承和公共教育议题。",
+              "文章采用发现、设计描述、考古进展、历史背景和意义评价的递进结构。",
+              "可练习主旨概括、证据支持、人物关系、数字细节及“widely believed”的可信度问题。",
+              "词汇涉及archaeology、excavation、Classical、elaborate、empire等，可用于古典文化和学术写作。",
+              "可用于写“遗址发掘如何丰富历史理解”的英语作文，论证可包含证据、教育、旅游和保护。"
+            ],
+            "vocabulary": [
+              {
+                "word": "mosaic",
+                "phonetic": "/məˈzeɪɪk/",
+                "part": "n.",
+                "translation": "马赛克；镶嵌画"
+              },
+              {
+                "word": "excavation",
+                "phonetic": "/ˌekskəˈveɪʃən/",
+                "part": "n.",
+                "translation": "挖掘；发掘现场"
+              },
+              {
+                "word": "elaborate",
+                "phonetic": "/ɪˈlæbərət/",
+                "part": "adj.",
+                "translation": "精心制作的；复杂的"
+              },
+              {
+                "word": "Classical era",
+                "phonetic": "/ˈklæsɪkəl ˈɪərə/",
+                "part": "phrase",
+                "translation": "古典时代"
+              },
+              {
+                "word": "tutelage",
+                "phonetic": "/ˈtuːtəlɪdʒ/",
+                "part": "n.",
+                "translation": "指导；师从"
+              },
+              {
+                "word": "enrich",
+                "phonetic": "/ɪnˈrɪtʃ/",
+                "part": "v.",
+                "translation": "丰富；充实"
+              },
+              {
+                "word": "aesthetic",
+                "phonetic": "/iːsˈθetɪk/",
+                "part": "n./adj.",
+                "translation": "审美；美学的"
+              },
+              {
+                "word": "empire",
+                "phonetic": "/ˈempaɪə/",
+                "part": "n.",
+                "translation": "帝国"
+              },
+              {
+                "word": "archaeology",
+                "phonetic": "/ˌɑːkiˈɒlədʒi/",
+                "part": "n.",
+                "translation": "考古学"
+              },
+              {
+                "word": "preserve",
+                "phonetic": "/prɪˈzɜːv/",
+                "part": "v.",
+                "translation": "保存；保护"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "A mosaic dating back to the 4th Century BC has been discovered at the site of an ancient school in northern Greece.",
+                "analysis": [
+                  "主干是 A mosaic has been discovered。",
+                  "dating back to the 4th Century BC是分词后置定语，说明文物年代。",
+                  "at the site of an ancient school在地点上限定发现位置。",
+                  "in northern Greece进一步限定地域范围。",
+                  "句子以被动语态引入发现事件，突出文物而非发掘者。"
+                ],
+                "translation": "希腊北部一座古代学校遗址发现了一幅可追溯至公元前4世纪的马赛克。"
+              },
+              {
+                "original": "The mosaic features an entire paradise garden with everything subject to the laws and harmonies of sacred geometry.",
+                "analysis": [
+                  "主干是 The mosaic features an entire paradise garden。",
+                  "with引导伴随状语，补充花园图案中的秩序。",
+                  "subject to表示受制于、遵循特定规则。",
+                  "laws and harmonies并列强调几何美学原则。",
+                  "逻辑上从作品主题过渡到对图案结构的解释。"
+                ],
+                "translation": "这幅马赛克呈现了一个完整的天堂花园，所有元素都服从神圣几何的规律与和谐。"
+              },
+              {
+                "original": "The mosaic is an extremely important find that enriches our knowledge of the art, architecture and educational function of the building.",
+                "analysis": [
+                  "主干是 The mosaic is an extremely important find。",
+                  "that引导定语从句，说明发现的价值。",
+                  "enriches our knowledge是核心谓语，表达认知增益。",
+                  "art, architecture and educational function并列三方面价值。",
+                  "逻辑上把文物上升为建筑、教育和审美史的综合证据。"
+                ],
+                "translation": "这幅马赛克是一项极其重要的发现，丰富了人们对该建筑的艺术、建筑和教育功能的认识。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-21",
       "status": "ready",
@@ -2328,477 +2686,6 @@ window.BRIEFING_DATA = {
                   "句子体现引用者对监管变化的辩护性评价，并与后文个人不确定形成对照。"
                 ],
                 "translation": "这只是一种向客户支付赔偿款的不同机制。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦编程模型、决策型模型与 Gemini 应用连接；配额、地区、费用与企业策略以官方页面为准。",
-        "updates": [
-          {
-            "event": "GPT-6.3 Astra 在 GitHub Copilot 正式开放",
-            "summary": "GitHub 官方宣布 GPT-6.3 Astra 可用于 Copilot 的代理编程、长任务和终端工作；官方称早期测试中它以更少的 token 和步骤完成终端任务，并在代码审查中发现更多真实问题。",
-            "howTo": "在支持的 VS Code、Copilot CLI、GitHub coding agent、GitHub Copilot app 或 github.com 等入口打开模型选择器，选择 GPT-6.3 Astra；若未见到该模型，需等待渐进式部署或由企业管理员检查策略。",
-            "impact": "学生可用它处理跨文件重构、终端自动化、代码审查和较长的课程项目；仍应要求输出附带改动位置，并运行测试确认结果。",
-            "free": "官方未说明 Copilot Free 是否可用；该模型面向 Pro+、Max、Business 和 Enterprise 用户，按供应商统一价格计费，Gradual rollout 和地区或精确配额官方未说明。",
-            "category": "GitHub Copilot 模型更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-11",
-              "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
-            }
-          },
-          {
-            "event": "GitHub Copilot 增加决策模型",
-            "summary": "Copilot SDK 与所有 Copilot 客户端开始提供决策模型公共预览，可一次处理是非题、多选题和概率评分，适合路由、升级判断和结构化分类。",
-            "howTo": "在 Copilot SDK 中调用 decisions.ask 与 models.list；在 Copilot CLI 中可用 copilot -p 配合 --decision 和管道输入。决策模型不出现在交互式模型选择器中。",
-            "impact": "学生写自动评分、issue 分类或代理工作流时，可用它替代冗长的聊天回合，但应保留原始文本、阈值和人工复核。",
-            "free": "官方称公共预览覆盖所有 Copilot 套餐；配额、地区、企业策略和计费规则官方未说明。",
-            "category": "GitHub Copilot 编程工具更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-12",
-              "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
-            }
-          },
-          {
-            "event": "Gemini 新增 70+ 连接应用",
-            "summary": "Gemini 官方公布新增日程、待办、会议纪要、域名、房产、健康和药品比较等连接应用，用户可在聊天中通过 @ 提及或直接点名应用来交接任务。",
-            "howTo": "在 Gemini 设置中连接 Any.do、ReadAI、GoDaddy、Hublocal、Realtor.com、Calm 或 Cost Plus Drugs 等应用；也可在对话中写出应用名或使用 @ 提及。",
-            "impact": "学生可用已授权连接整理日程、制作会议纪要或比较药品与健康选项，但涉及账号、住址和医疗信息时应先检查权限与隐私。",
-            "free": "官方未说明哪些地区、账号或套餐可用，也未说明应用可能产生的订阅费、配额或数据处理限制。",
-            "category": "Gemini 应用生态更新",
-            "source": {
-              "name": "Google 官方博客",
-              "published": "2026-12-10",
-              "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "Gemini Free 零元长期网页与应用入口",
-            "summary": "Gemini 官方订阅页列出 0 美元/月的 Free 套餐，包含网页及移动端的 Gemini app、图像生成与编辑、Deep Research、Gemini Live、Canvas 和 Notebook 等入口。",
-            "howTo": "登录含 Google Account 的 Gemini 应用或网页，保持 Free 套餐即可在兼容功能中使用。",
-            "impact": "适合课程资料整理、英文改写、阅读摘要、基础图像构思和研究提纲；功能与地区差异仍需现场核验。",
-            "free": "官方明确标价为 0 美元/月；精确地域、每项功能配额、动态限额和到期规则官方未说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Gemini 官方订阅页",
-              "published": "官方未说明",
-              "url": "https://gemini.google/subscriptions/"
-            }
-          },
-          {
-            "event": "GitHub Copilot Free 每月补全与有限代理入口",
-            "summary": "GitHub Copilot 官方套餐页提供 0 美元 Free 计划，每月包含 2,000 次补全，并可访问 Copilot CLI、代理模式和 Fusion Standard。",
-            "howTo": "登录 GitHub 账号，在 Copilot 页面或支持的编辑器中选择 Free 计划并查看剩余额度。",
-            "impact": "适合课程编程、代码解释、调试、项目原型与小型代理任务。",
-            "free": "官方明确为 0 美元、每月 2,000 次补全且无需信用卡；聊天、代理精确配额、地区和账户资格官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "经 GitHub Education 审核的学生可领取开发工具、云资源、学习内容和合作伙伴权益，并可查看 Copilot 等体验包。",
-            "howTo": "使用学生身份登录 GitHub Education，提交学校信息和证明并完成审核；通过后逐项领取 pack 内权益。",
-            "impact": "适合课程项目、作品集、云部署、竞赛和准备开发认证。",
-            "free": "官方说明面向经验证学生；资格、地区、每项额度、有效期和审核要求官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Kaggle 免费云端 Notebook 与公开数据",
-            "summary": "Kaggle 官方页面提供免费云端 Notebook、公开数据集、社区分享和运行 AI/ML代码的入口。",
-            "howTo": "登录 Kaggle，进入 Code，创建或复制 Notebook，挂载公开数据集并运行。",
-            "impact": "适合数据分析作业、机器学习实验、公开数据复现和竞赛准备。",
-            "free": "官方称可免费使用并提供 GPU；精确 GPU 型号、会话时长、配额、地区和到账规则官方未统一说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Kaggle 官方 Notebooks 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/code"
-            }
-          },
-          {
-            "event": "Hugging Face 免费 Hub 与 ZeroGPU 空间",
-            "summary": "Hugging Face 官方定价页列出免费账号与免费的 CPU/ZeroGPU Space 算力入口，可用于共享模型、数据集和实验应用。",
-            "howTo": "注册账号，在 Spaces 中选择公开或 ZeroGPU 应用；开发者也可把模型或数据集发布到 Hub。",
-            "impact": "适合复现开源模型、做小型演示、共享课程项目和运行免费实验。",
-            "free": "官方列出 ZeroGPU 为免费，且说明其最高显存可达 96 GB；精确排队、单次运行时长、地区和配额官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "Hugging Face 官方定价页",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
-            }
-          },
-          {
-            "event": "Google Colab 免费云端 Notebook",
-            "summary": "Google 官方 Colab 登录入口提供在浏览器中运行 Python 和机器学习 Notebook 的云端工具。",
-            "howTo": "在 Google Colab 登录账号，新建 notebook，上传或挂载数据并运行代码；可在文件中安装所需 Python 包。",
-            "impact": "适合课程数据分析、深度学习实验、图表处理和小型模型复现。",
-            "free": "官方未说明精确免费配额、GPU 型号、地区、会话时长或付费升级限制。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Google Colaboratory 官方入口",
-              "published": "官方未说明",
-              "url": "https://colab.research.google.com/signup"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-            "source": "BBC",
-            "published": "2026-12-14",
-            "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
-            "readingTime": 8,
-            "topic": "economics and energy transition",
-            "summary": "文章报道 BP 将以36亿美元把北海剩余资产出售给 Serica，结束逾60年的英国海域经营。文章先交代交易规模、资产范围和BP的战略撤退，再说明北海油气正因税负高、油气储量减少及全球资本竞争而失去吸引力；它引用BP首席执行官和前战略高管的观点，指出重组可简化业务，却可能引发就业、税收和能源安全问题。文章还把气候评估纳入讨论：环境组织认为继续开发难以兼容减排目标，而官方数据显示，拟议项目只占未来十年天然气需求的一小部分。整体结论不是简单支持退出或继续开采，而是强调资本、税收、就业与气候目标之间的结构性冲突。",
-            "reason": [
-              "主题是能源企业战略与经济转型，贴合考研英语商业、经济和环境议题。",
-              "结构以交易事实开篇，再对比企业、政府、地方就业和环保组织立场，适合训练“现象—原因—争议—影响”的阅读框架。",
-              "阅读理解可考查北海退出的直接原因、Serica的角色、税收政策及 Rosebank 等后续影响。",
-              "词汇覆盖 assets、hostile environment、windfall tax、productive life 和 exploration 等经济与能源表达。",
-              "写作可借鉴用数字和多方观点论证产业转型中的取舍，而非只呈现单一立场。"
-            ],
-            "vocabulary": [
-              {
-                "word": "asset",
-                "phonetic": "/ˈaset/",
-                "part": "n.",
-                "translation": "资产；财产"
-              },
-              {
-                "word": "exit",
-                "phonetic": "/ˈeksɪt/",
-                "part": "n./v.",
-                "translation": "退出；撤出"
-              },
-              {
-                "word": "hostile",
-                "phonetic": "/ˈhɒstaɪl/",
-                "part": "adj.",
-                "translation": "敌意的；不利的"
-              },
-              {
-                "word": "windfall tax",
-                "phonetic": "/ˈwɪndfɔːl tæks/",
-                "part": "n.",
-                "translation": "暴利税；意外利润税"
-              },
-              {
-                "word": "exploration",
-                "phonetic": "/ˌekspləˈreɪʃn/",
-                "part": "n.",
-                "translation": "勘探；探索"
-              },
-              {
-                "word": "supply chain",
-                "phonetic": "/səˈplaɪ tʃeɪn/",
-                "part": "n.",
-                "translation": "供应链"
-              },
-              {
-                "word": "untapped",
-                "phonetic": "/ˌʌnˈtæpt/",
-                "part": "adj.",
-                "translation": "未开发的；尚未利用的"
-              },
-              {
-                "word": "productive life",
-                "phonetic": "/prəˈdʌktɪv laɪf/",
-                "part": "n.",
-                "translation": "生产寿命；有效开采期"
-              },
-              {
-                "word": "portfolio",
-                "phonetic": "/pɔːtˈfəʊliəʊ/",
-                "part": "n.",
-                "translation": "投资组合；业务组合"
-              },
-              {
-                "word": "transitional",
-                "phonetic": "/trænˈzɪʃənəl/",
-                "part": "adj.",
-                "translation": "过渡性的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "BP’s sale of the operation ... was announced in July following a review by the then new chief executive, Meg O’Neill.",
-                "analysis": [
-                  "主干是 sale was announced",
-                  "介词短语 in July限定宣布时间",
-                  "following引出先前已完成的review",
-                  "by Meg O’Neill说明review的实施者",
-                  "句中把交易与管理层审查相联系"
-                ],
-                "translation": "在当时新上任的首席执行官梅格·奥尼尔完成一次审查后，BP于7月宣布出售该业务。"
-              },
-              {
-                "original": "Butler said the North Sea is a hostile environment for oil and gas businesses because of high taxes.",
-                "analysis": [
-                  "主干是 Butler said",
-                  "宾语从句用 the North Sea is a hostile environment",
-                  "for oil and gas businesses限定受影响主体",
-                  "because of high taxes给出主因",
-                  "句子体现引用观点与因果解释的组合"
-                ],
-                "translation": "巴特勒表示，由于税负高，北海对石油和天然气企业而言是一个不利环境。"
-              },
-              {
-                "original": "The following year, as BP attempted to move the rig to a new site, the Sea Gem collapsed.",
-                "analysis": [
-                  "主句是 the Sea Gem collapsed",
-                  "the following year交代时间背景",
-                  "as引导时间同时发生的动作",
-                  "move the rig表达转移钻井平台",
-                  "句中由当代交易扩展到历史事故"
-                ],
-                "translation": "第二年，当BP试图将钻井平台迁往新地点时，Sea Gem平台发生坍塌。"
-              }
-            ]
-          },
-          {
-            "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-            "source": "The Guardian",
-            "published": "2026-12-14",
-            "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-            "readingTime": 9,
-            "topic": "society and international relations",
-            "summary": "文章报道人权组织敦促欧盟在与海湾国家建立贸易及安全关系时，把人权作为核心议题，而不是交易的附带考虑。文章首先交代欧盟—海湾合作委员会会议的地缘政治背景，随后列举政治犯、劳工虐待、死刑、战争罪指控及被指受压制的言论自由。作者援引Human Rights Watch的统计和对欧盟作用的批评，并说明海湾国家否认相关指控及欧盟尚未回应。文章最后指出欧盟在外交分歧与经济安全利益间的张力，提出以具体人权要求约束双边协议这一论点。",
-            "reason": [
-              "主题涉及人权、外交合作与经济利益，适合考研英语社会与国际关系议题。",
-              "文章采用会议背景—组织诉求—具体证据—官方回应缺口的清晰递进结构。",
-              "阅读理解可考查EU应优先何种原则、人权组织援引哪些例证，以及报道为何保留对当事方的中立表达。",
-              "词汇覆盖 afterthought、leverage、bilateral、migrant workers 和 freedom of expression 等高频表达。",
-              "写作可借鉴用具体数字、引语和反对观点建立有层次的论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "afterthought",
-                "phonetic": "/ˈɑːftəθɔːt/",
-                "part": "n.",
-                "translation": "事后想法；附带考虑"
-              },
-              {
-                "word": "volatility",
-                "phonetic": "/ˌvɒləˈtɪləti/",
-                "part": "n.",
-                "translation": "不稳定性；波动性"
-              },
-              {
-                "word": "leverage",
-                "phonetic": "/ˈliːvərɪdʒ/",
-                "part": "n.",
-                "translation": "影响力；杠杆作用"
-              },
-              {
-                "word": "bilateral",
-                "phonetic": "/baɪˈlætrəl/",
-                "part": "adj.",
-                "translation": "双边的"
-              },
-              {
-                "word": "plight",
-                "phonetic": "/plaɪt/",
-                "part": "n.",
-                "translation": "困境；苦境"
-              },
-              {
-                "word": "prisoner",
-                "phonetic": "/ˈprɪzənər/",
-                "part": "n.",
-                "translation": "囚犯"
-              },
-              {
-                "word": "migrant worker",
-                "phonetic": "/ˈmaɪɡrənt ˈwɜːrkər/",
-                "part": "n.",
-                "translation": "外来务工人员；移民劳动者"
-              },
-              {
-                "word": "counter-terrorism",
-                "phonetic": "/ˌkaʊntəˈterərɪzəm/",
-                "part": "n./adj.",
-                "translation": "反恐的；反恐措施"
-              },
-              {
-                "word": "freedom of expression",
-                "phonetic": "/ˈfriːdəm əv ɪkˈspreʃn/",
-                "part": "n.",
-                "translation": "表达自由"
-              },
-              {
-                "word": "shortcoming",
-                "phonetic": "/ˈʃɔːtkʌmɪŋ/",
-                "part": "n.",
-                "translation": "缺点；不足"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.",
-                "analysis": [
-                  "主干是 The EU was urged",
-                  "to press for human rights reforms是被动后接的不定式目的",
-                  "in the Gulf限定改革地区",
-                  "as引导与会议同时发生的背景",
-                  "句中以 as 连接人权诉求和安全会议"
-                ],
-                "translation": "正当欧洲部长与海湾地区官员会谈安全问题时，欧盟被敦促推动海湾地区的人权改革。"
-              },
-              {
-                "original": "Human rights should be the core of EU relations with GCC countries, but they have become less than an afterthought.",
-                "analysis": [
-                  "第一分句提出规范性判断",
-                  "second分句用转折说明现实偏离",
-                  "core of ...强调人权应占中心位置",
-                  "less than an afterthought是夸张式评价",
-                  "but构成政策应然与现实落差的逻辑"
-                ],
-                "translation": "人权应当成为欧盟与海湾合作委员会国家关系的核心，但现实中它甚至不如事后才考虑的附带事项。"
-              },
-              {
-                "original": "HRW claims the EU is failing to use its leverage to push for progress on human rights.",
-                "analysis": [
-                  "主干是 HRW claims",
-                  "宾语从句描述欧盟未能使用杠杆",
-                  "use its leverage是核心行为表达",
-                  "to push for progress说明影响力的目标",
-                  "句中保留了 advocacy group 的主体立场"
-                ],
-                "translation": "人权观察组织声称，欧盟未能利用其影响力推动人权进步。"
-              }
-            ]
-          },
-          {
-            "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
-            "source": "NPR",
-            "published": "2026-12-14",
-            "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-            "readingTime": 7,
-            "topic": "environment and public safety",
-            "summary": "文章报道甘肃省与宁夏交界发生强震，至少62人遇难、121人受伤，救援人员在零下3摄氏度左右搜救被困者。报道先核对州地震监测机构和美国地质调查局的震级差异，再列出人员伤亡、救援力量、道路管制和紧急物资等具体数据。文章还说明当局派发冬季帐篷、炉具和大衣，并疏散居民、限制航拍和聚集，凸显灾害救援中的协调与寒冷风险。报道以官方来源为主，未把各方数据混为一谈，因此既呈现事件规模，也保留震级口径差异。",
-            "reason": [
-              "主题涉及自然灾害、公共安全与应急管理，适合考研英语健康、环境和社会治理主题。",
-              "结构先呈现灾害数据，再解释救援部署、气温与临时管制，适合训练事实型新闻的层次识别。",
-              "阅读理解可考查不同震级来源、伤亡分布、救援规模以及临时措施的目的。",
-              "词汇覆盖 magnitude、rubble、rescue team、evacuate 和 emergency shelter 等公共安全表达。",
-              "写作可借鉴按地点、时间、规模、措施和结果组织突发事件报道。"
-            ],
-            "vocabulary": [
-              {
-                "word": "earthquake",
-                "phonetic": "/ˈɜːθkweɪk/",
-                "part": "n.",
-                "translation": "地震"
-              },
-              {
-                "word": "magnitude",
-                "phonetic": "/ˈmæɡnɪtjuːd/",
-                "part": "n.",
-                "translation": "震级；重要性"
-              },
-              {
-                "word": "rubble",
-                "phonetic": "/ˈrʌbl/",
-                "part": "n.",
-                "translation": "瓦砾；碎石"
-              },
-              {
-                "word": "rescue team",
-                "phonetic": "/ˈreskjuː tiːm/",
-                "part": "n.",
-                "translation": "救援队"
-              },
-              {
-                "word": "evacuate",
-                "phonetic": "/ɪˈvækjueɪt/",
-                "part": "v.",
-                "translation": "疏散；撤离"
-              },
-              {
-                "word": "injury",
-                "phonetic": "/ˈɪndʒəri/",
-                "part": "n.",
-                "translation": "受伤；损伤"
-              },
-              {
-                "word": "temporary shelter",
-                "phonetic": "/ˈtemprəri ˈʃeltər/",
-                "part": "n.",
-                "translation": "临时住所；避难所"
-              },
-              {
-                "word": "emergency",
-                "phonetic": "/ɪˈmɜːdʒənsi/",
-                "part": "n./adj.",
-                "translation": "紧急情况；应急的"
-              },
-              {
-                "word": "instruct",
-                "phonetic": "/ɪnˈstrʌkt/",
-                "part": "v.",
-                "translation": "指示；要求"
-              },
-              {
-                "word": "restricted",
-                "phonetic": "/rɪˈstrɪktɪd/",
-                "part": "adj.",
-                "translation": "受限制的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 62 people and injuring 121.",
-                "analysis": [
-                  "主句是 A strong earthquake struck",
-                  "northwestern China’s Gansu province是地点补充",
-                  "early Monday限定发生时间",
-                  "killing ...是现在分词表示伴随结果",
-                  "and injuring并列伤亡统计"
-                ],
-                "translation": "周一早间，一次强烈地震袭击中国西北部甘肃省，造成至少62人死亡、121人受伤。"
-              },
-              {
-                "original": "Rescuers searched for people trapped in the rubble in freezing temperatures around 27 degrees Fahrenheit.",
-                "analysis": [
-                  "主干是 Rescuers searched",
-                  "for people trapped是搜寻对象",
-                  "in the rubble限定被困地点",
-                  "in freezing temperatures说明环境条件",
-                  "around 27 degrees Fahrenheit补充具体低温"
-                ],
-                "translation": "救援人员在大约华氏27度的严寒中搜寻困在瓦砾中的人员。"
-              },
-              {
-                "original": "China’s emergency management agency said authorities were sending relief items to Gansu and Ningxia.",
-                "analysis": [
-                  "主干是 agency said",
-                  "宾语从句 authorities were sending relief items表达进行中救援",
-                  "to Gansu and Ningxia限定物资流向",
-                  "emergency management agency是信息来源",
-                  "句中体现官方来源、物资与地区的因果关系"
-                ],
-                "translation": "中国应急管理部门表示，当局正在向甘肃和宁夏发送救灾物资。"
               }
             ]
           }
