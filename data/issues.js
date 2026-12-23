@@ -1,6 +1,477 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-22T11:44:37+08:00",
+  "updatedAt": "2026-12-23T11:12:43+08:00",
   "issues": [
+    {
+      "date": "2026-12-23",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新聚焦 Claude 5.6、GPT-Ada 私有预览和 GPT-Live 全双工视频；所有免费额度、地区与资格仍以官方页面实时口径为准。",
+        "updates": [
+          {
+            "event": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 上线",
+            "summary": "Anthropic 的 Claude Opus 5.6 与 Sonnet 5.6 进入 GitHub Copilot 模型选择器；官方定位分别为复杂 Agent 编码、长任务和高频日常工作。",
+            "howTo": "在受支持 Copilot 计划的模型选择器中选择 Claude Opus 5.6 或 Sonnet 5.6；可在 VS Code、Copilot CLI、github.com 等支持表面使用，未显示时请检查组织策略和灰度状态。",
+            "impact": "学生可用 Sonnet 5.6处理日常代码审查、文档和小型项目，用 Opus 5.6尝试跨文件重构或多步排障；提交前仍需运行测试并复核敏感信息。",
+            "free": "官方说明 Opus 5.6面向 Copilot Pro+、Max、Business 和 Enterprise，Sonnet 5.6面向 Pro、Pro+、Max、Business 和 Enterprise；具体额度、地区和计费官方未统一说明。",
+            "category": "Claude / GitHub Copilot 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-21",
+              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+            }
+          },
+          {
+            "event": "OpenAI GPT-Ada 开启 GitHub Copilot 私有预览",
+            "summary": "OpenAI 的 GPT-Ada 向少量 Copilot Business 和 Enterprise组织开放私有预览，目标是处理复杂、长周期编码任务，并协调多个 Agent。",
+            "howTo": "仅受邀组织可在 Copilot 模型选择器中选择 GPT-Ada；管理员需启用相应模型策略，组织可通过 GitHub 客户渠道申请评估。",
+            "impact": "适合课程或实验室项目中的大型仓库排障、跨文件重构和多步验证；私人预览不保证个人可用，也不应上传未获授权的代码或密钥。",
+            "free": "仅面向选定的 Copilot Business 和 Enterprise组织；配额、地区、费用、期限和申请资格官方未说明。",
+            "category": "OpenAI / GitHub Copilot 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-21",
+              "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+            }
+          },
+          {
+            "event": "OpenAI GPT-Live-1.2 支持全双工视频",
+            "summary": "OpenAI 将 GPT-Live-1.2 在 ChatGPT 与 API 中扩展为能同时听取语音、观看共享画面并实时回应的全双工视频体验。",
+            "howTo": "在提供 GPT-Live-1.2 的 ChatGPT 界面开启语音与共享视频，或按 OpenAI API 文档接入兼容实时会话；开始前确认账号套餐、地区和内容权限。",
+            "impact": "学生可实时展示手写推导、编程界面或实验步骤并请模型指出问题；涉及考试资料、个人信息或受版权保护内容时应先检查使用规则。",
+            "free": "官方未说明哪些 ChatGPT或API套餐免费、地区是否开放、并发和时长配额，以及超额计费方式。",
+            "category": "OpenAI 实时多模态更新",
+            "source": {
+              "name": "OpenAI 官方公告",
+              "published": "2026-12-18",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free 每月 2,000 次补全",
+            "summary": "GitHub Copilot Free 提供每月代码补全和基础模型入口，不要求信用卡。",
+            "howTo": "注册 GitHub 后在 Copilot 套餐页选择 Free，并在支持的编辑器或 github.com中查看用量。",
+            "impact": "适合课程作业、小型项目补全、代码解释和基础调试。",
+            "free": "官方明确标注 $0/月、每月 2,000 次补全且无需信用卡；聊天、Agent配额和地区官方未统一说明。",
+            "category": "长期免费网页工具",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini API Free 层按项目限流",
+            "summary": "Google AI Studio提供 Gemini API Free层，项目可按模型查看 RPM、TPM和RPD等实时限额。",
+            "howTo": "在 Google AI Studio创建项目和API Key，再按官方 REST 或 SDK 文档调用；遇429时降低并发并遵守重置时间。",
+            "impact": "适合文献摘要、翻译、问答原型和小规模图像任务。",
+            "free": "提供 Free层；具体 RPM、TPM、RPD、地区和重置规则以 AI Studio实时限额为准，官方未给固定总额度。",
+            "category": "API 免费层",
+            "source": {
+              "name": "Google Gemini API 官方限额文档",
+              "published": "官方未说明",
+              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education面向在读学生提供Student Developer Pack，可领取GitHub和合作伙伴资源。",
+            "howTo": "在 GitHub Education提交在读证明并通过审核，随后逐项领取Pack中的权益并阅读合作方条件。",
+            "impact": "适合课程项目、部署练习、开源协作和开发工具试用。",
+            "free": "资格面向学生；单项额度、地区、期限、信用卡要求和续期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "DeepSeek-V3.2 模型权重可下载",
+            "summary": "DeepSeek官方在Hugging Face发布DeepSeek-V3.2模型仓库，模型卡标注MIT License。",
+            "howTo": "打开官方模型卡阅读许可、依赖和运行说明，再按仓库步骤下载权重或在兼容平台运行。",
+            "impact": "适合本地推理、课程原型、模型微调实验和离线研究。",
+            "free": "权重和MIT License可下载；账号资格、地区、下载配额、硬件成本和推理费用官方未说明。",
+            "category": "开源模型权重",
+            "source": {
+              "name": "Hugging Face DeepSeek 官方模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+            }
+          },
+          {
+            "event": "Microsoft Copilot 网页与移动入口",
+            "summary": "Microsoft Copilot提供网页、桌面和移动入口，可进行聊天、搜索和内容整理。",
+            "howTo": "访问 copilot.microsoft.com或下载官方应用并登录，选择聊天、搜索或创作功能。",
+            "impact": "适合中英文提纲、资料归纳、写作练习和日常问答。",
+            "free": "官方未说明固定免费额度、账号要求、地区限制、配额和付费功能边界。",
+            "category": "长期免费网页工具",
+            "source": {
+              "name": "Microsoft Copilot 官方应用页",
+              "published": "官方未说明",
+              "url": "https://copilot.microsoft.com/"
+            }
+          },
+          {
+            "event": "OpenAI ChatGPT 金融服务试用与模型页面",
+            "summary": "OpenAI 官方页面展示 ChatGPT 金融服务的 GPT-6.3 Astra能力，包括金融推理、搜索和公司筛选工具。",
+            "howTo": "访问官方产品页核对是否在所在ChatGPT入口或企业方案中提供，再按页面指引申请或试用。",
+            "impact": "适合经济、金融或商业课题的案例资料整理和公司对比；仍需核对实时财务数据和来源。",
+            "free": "官方未说明免费使用、个人账号资格、地区、配额、试用期限或企业收费。",
+            "category": "限时或地区限定试用",
+            "source": {
+              "name": "OpenAI 官方产品公告",
+              "published": "2026-12-22",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Chile charges Anglo American executives over copper mine river spill",
+            "source": "The Guardian",
+            "published": "2026-12-23",
+            "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+            "readingTime": "8分钟",
+            "topic": "environment and business",
+            "summary": "文章报道智利当局对Anglo American Sur及其高管启动环境刑事调查，并以一次矿井排放污染Santiago Mapocho河为核心事件。报道先交代公司面临停产和危机公关，再呈现公司对安第斯积雪与突变融雪的解释；随后说明河流污染、行政停产和高管赴智利谈判构成复杂的责任链。文章并未直接把雪融解释定性为唯一原因，而是把企业解释放在监管调查与居民公共利益的背景中审视，主旨在于企业事故责任既取决于技术排放数据，也取决于透明披露、政府处置和社区赔偿。",
+            "reason": [
+              "主题属于环境治理、企业责任与跨国商业，贴合考研英语中“经济发展与环境代价”的议题。",
+              "文章先陈述指控，再呈现企业解释、行政措施与公关回应，适合考查立场、证据和因果层次。",
+              "可练习主旨概括、公司责任推断、企业解释可信度、法律与环境政策等细节题。",
+              "词汇涉及spill、executive、discharge、alleged、pollution、comprehensive等，可训练名词化和被动语态。",
+              "写作可借鉴“先陈述事件，再平衡双方解释，最后强调透明监管”的论证结构。"
+            ],
+            "vocabulary": [
+              {
+                "word": "executive",
+                "phonetic": "/ɪgˈzekjətɪv/",
+                "part": "n.",
+                "translation": "高管；主管"
+              },
+              {
+                "word": "alleged",
+                "phonetic": "/əˈledʒd/",
+                "part": "adj.",
+                "translation": "据称的；被指控的"
+              },
+              {
+                "word": "comprehensive",
+                "phonetic": "/ˌkɒmprɪˈhensɪv/",
+                "part": "adj.",
+                "translation": "全面的；综合的"
+              },
+              {
+                "word": "pollution",
+                "phonetic": "/pəˈluːʃn/",
+                "part": "n.",
+                "translation": "污染"
+              },
+              {
+                "word": "discharge",
+                "phonetic": "/ˈdɪstʃɑːdʒ/",
+                "part": "n./v.",
+                "translation": "排放；排出"
+              },
+              {
+                "word": "crisis",
+                "phonetic": "/ˈkraɪsɪs/",
+                "part": "n.",
+                "translation": "危机"
+              },
+              {
+                "word": "regulation",
+                "phonetic": "/ˌregjuˈleɪʃn/",
+                "part": "n.",
+                "translation": "监管；规章"
+              },
+              {
+                "word": "accountability",
+                "phonetic": "/əˌkaʊntəˈbɪləti/",
+                "part": "n.",
+                "translation": "问责制；责任"
+              },
+              {
+                "word": "transparency",
+                "phonetic": "/trænsˈpærənsi/",
+                "part": "n.",
+                "translation": "透明度"
+              },
+              {
+                "word": "remedy",
+                "phonetic": "/ˈremədi/",
+                "part": "n./v.",
+                "translation": "补救；补救措施"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Authorities in Chile say they have launched a comprehensive legal offensive against Anglo American Sur and its executives for alleged environmental crimes.",
+                "analysis": [
+                  "主干是 authorities say they have launched an offensive。",
+                  "comprehensive修饰legal offensive，强调行动范围和强度。",
+                  "against引出起诉对象：公司及其高管。",
+                  "for alleged environmental crimes表明指控尚需由调查和法律程序确认。",
+                  "句子以官方行动为核心，突出新闻的责任争议。"
+                ],
+                "translation": "智利当局表示，他们已对Anglo American Sur及其高管展开全面的法律行动，指控其涉嫌环境犯罪。"
+              },
+              {
+                "original": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw.",
+                "analysis": [
+                  "主干是 Anglo American has blamed the river pollution on...。",
+                  "on引出公司归因的对象。",
+                  "an unusual build-up of snow是环境原因主语成分。",
+                  "followed by a sudden thaw是过去分词短语修饰积雪后续过程。",
+                  "句子体现企业解释，但未证明该解释具有充分因果性。"
+                ],
+                "translation": "Anglo American将河流污染归因于安第斯地区异常积雪，随后又突然融化。"
+              },
+              {
+                "original": "The British firm’s head Duncan Wanblad arrived Tuesday in Chile for talks with the government over the crisis.",
+                "analysis": [
+                  "主干是 Duncan Wanblad arrived in Chile for talks。",
+                  "The British firm’s head是人物身份说明。",
+                  "for talks with the government明确危机协商对象。",
+                  "over the crisis限定商讨事项和语境。",
+                  "句子表明企业已从被调查方转为主动参与危机处置。"
+                ],
+                "translation": "这家英国公司的负责人邓肯·万布拉德星期二抵达智利，与政府就危机展开讨论。"
+              }
+            ]
+          },
+          {
+            "title": "CDC releases a measles-response plan, but it's short on specifics",
+            "source": "NPR",
+            "published": "2026-12-22",
+            "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+            "readingTime": "9分钟",
+            "topic": "health",
+            "summary": "NPR报道美国疾控中心公布阻止麻疹持续传播的框架，但没有说明具体实施步骤、资金、负责人、时间表或衡量指标。文章交代美国刚失去消除持续性麻疹传播的状态，并指出麻疹此后已有近两年持续上升；随后介绍计划以准备、社区信任、疫苗接种、监测和境外传播防控为总体方向。专家被引为批评来源，强调“承认问题”与“形成可执行计划”之间存在明显差距。结论并非否定计划框架，而是指出公共卫生政策只有明确责任主体、预算、期限和绩效指标后才能形成可检查的行动。",
+            "reason": [
+              "主题属于公共健康、疫苗政策与政府执行力，适合考研英语健康及公共治理类阅读。",
+              "文章采用政策公布、背景数据、专家评价和执行建议的递进结构。",
+              "可考查主旨、政策缺口、专家态度、数据时效及未来实施细节等问题。",
+              "词汇涉及outlines、specifics、preparedness、bolster、transmission、accountability等。",
+              "写作可借鉴在政策框架与具体执行之间划分界限，避免把口号当作成果。"
+            ],
+            "vocabulary": [
+              {
+                "word": "outlines",
+                "phonetic": "/ˈaʊtlaɪnz/",
+                "part": "n./v.",
+                "translation": "概要；概述"
+              },
+              {
+                "word": "continual",
+                "phonetic": "/kənˈtɪnjuəl/",
+                "part": "adj.",
+                "translation": "持续的；频繁的"
+              },
+              {
+                "word": "preparedness",
+                "phonetic": "/prɪˈpeədnəs/",
+                "part": "n.",
+                "translation": "应对准备；防备状态"
+              },
+              {
+                "word": "bolster",
+                "phonetic": "/ˈbəʊlstə(r)/",
+                "part": "v.",
+                "translation": "加强；支撑"
+              },
+              {
+                "word": "transmission",
+                "phonetic": "/trænzˈmɪʃn/",
+                "part": "n.",
+                "translation": "传播；传输"
+              },
+              {
+                "word": "vaccine",
+                "phonetic": "/ˈvæksiːn/",
+                "part": "n.",
+                "translation": "疫苗"
+              },
+              {
+                "word": "elimination",
+                "phonetic": "/ɪˌlɪməˈneɪʃn/",
+                "part": "n.",
+                "translation": "消除；根除"
+              },
+              {
+                "word": "implementation",
+                "phonetic": "/ˌɪmplɪmenˈteɪʃn/",
+                "part": "n.",
+                "translation": "实施；执行"
+              },
+              {
+                "word": "metric",
+                "phonetic": "/ˈmetrɪk/",
+                "part": "n.",
+                "translation": "衡量指标"
+              },
+              {
+                "word": "accountability",
+                "phonetic": "/əˌkaʊntəˈbɪləti/",
+                "part": "n.",
+                "translation": "问责制；责任制"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Federal health officials on Tuesday released the outlines of a plan to stop the continual spread of measles in the U.S., but provided little information on specific next steps or whether there will be additional money to fund more work.",
+                "analysis": [
+                  "主句是 officials released the outlines。",
+                  "to stop the continual spread是不定式，说明计划目标。",
+                  "but provided little information形成转折，凸显内容缺口。",
+                  "specific next steps、additional money是并列对象，说明执行和预算均不清。",
+                  "句子同时陈述计划和批评，是标题中on specifics的正文依据。"
+                ],
+                "translation": "联邦卫生官员于星期二公布了阻止麻疹在美国持续传播的计划概要，但几乎没有说明具体下一步或是否会增加资金。"
+              },
+              {
+                "original": "The CDC's plan comes a month after the country lost its status as a nation that had eliminated ongoing measles transmission.",
+                "analysis": [
+                  "主干是 the plan comes a month after...。",
+                  "a month after引入时间先后关系。",
+                  "the country lost...交代政策背景和疫情恶化。",
+                  "that had eliminated ongoing measles transmission是定语从句，说明此前状态。",
+                  "句子把新计划置于公共卫生地位变化之后，增强紧迫感。"
+                ],
+                "translation": "疾控中心的计划发布于美国失去其消除持续性麻疹传播国家地位一个月之后。"
+              },
+              {
+                "original": "The information released Tuesday offers an overarching future strategy focused on preparedness and response, winning trust from communities, bolstering vaccination efforts, improving tracking and taking steps to help stop outbreaks outside the U.S.",
+                "analysis": [
+                  "主干是 the information offers a strategy。",
+                  "focused on引出五个并列方向。",
+                  "winning trust、bolster、improve、stop分别是语义上不同的行动目标。",
+                  "outside the U.S.把防控范围从国内扩展到国际。",
+                  "句子是宏观概述，解释为什么标题批评的是具体度而非方向。"
+                ],
+                "translation": "星期二公布的信息提出了宏观长期策略，重点包括准备和应对、赢得社区信任、加强疫苗接种、改进监测以及采取措施阻止美国境外的疫情。"
+              }
+            ]
+          },
+          {
+            "title": "PM says smartphones for young children like giving them cigarettes",
+            "source": "BBC News",
+            "published": "2026-12-22",
+            "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo",
+            "readingTime": "7分钟",
+            "topic": "education and society",
+            "summary": "BBC报道英国前首相Andy Burnham提出，向小学阶段儿童提供智能手机近似于“给他们买一包香烟”，并支持政府就禁止或劝阻低龄儿童使用智能手机进行咨询。文章引用Ofcom统计说明部分低龄儿童已拥有手机，并指出接近所有儿童所用手机都是智能手机；作者又引用政客和学校领导的观点，在“借手机定位安全”和“引发校外伤害效应”之间展示争议。报道还指出新指导将仅适用于英格兰，并将与未成年人社交媒体禁令衔接。其结构重点是用类比吸引注意，再用数据、相反理由和政策范围限制来呈现一项教育与家庭议题。",
+            "reason": [
+              "主题属于青少年教育、家庭治理和数字生活，贴合考研英语常考的社会行为与政策议题。",
+              "文章先用争议性类比，再提供数据、反方理由和政策适用范围，是典型新闻论证结构。",
+              "可练习主旨概括、数据推断、作者中立性、政策适用范围及政策利弊题。",
+              "词汇涉及guidance、developmental、mental health、harmful effects和ban等。",
+              "写作可借鉴用数据限定夸张类比，并区分政策建议与已颁布法规。"
+            ],
+            "vocabulary": [
+              {
+                "word": "guidance",
+                "phonetic": "/ˈgaɪdns/",
+                "part": "n.",
+                "translation": "指导；引导"
+              },
+              {
+                "word": "primary school-aged",
+                "phonetic": "/ˈpraɪməri skuːl eɪdʒd/",
+                "part": "adj.",
+                "translation": "适龄小学阶段的"
+              },
+              {
+                "word": "developmental",
+                "phonetic": "/dɪˌveləpˈmentl/",
+                "part": "adj.",
+                "translation": "发展的；与发育有关的"
+              },
+              {
+                "word": "harmful",
+                "phonetic": "/ˈhɑːmfəl/",
+                "part": "adj.",
+                "translation": "有害的"
+              },
+              {
+                "word": "ban",
+                "phonetic": "/bæn/",
+                "part": "n./v.",
+                "translation": "禁止；禁令"
+              },
+              {
+                "word": "consult",
+                "phonetic": "/kənˈsʌlt/",
+                "part": "v.",
+                "translation": "咨询；征询意见"
+              },
+              {
+                "word": "acknowledge",
+                "phonetic": "/əkˈnɒlɪdʒ/",
+                "part": "v.",
+                "translation": "承认；认可"
+              },
+              {
+                "word": "track",
+                "phonetic": "/træk/",
+                "part": "v./n.",
+                "translation": "跟踪；追踪"
+              },
+              {
+                "word": "applicable",
+                "phonetic": "/əˈplɪkəbl/",
+                "part": "adj.",
+                "translation": "适用的；可应用的"
+              },
+              {
+                "word": "oversight",
+                "phonetic": "/ˈəʊvəsaɪt/",
+                "part": "n.",
+                "translation": "监督；疏忽（此处为监督）"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Giving a primary school-aged child a smartphone is like buying them a pack of cigarettes, Prime Minister Andy Burnham has said.",
+                "analysis": [
+                  "主干是 Giving a child a smartphone is like buying cigarettes。",
+                  "Giving a primary school-aged child a smartphone是动名词主语。",
+                  "like引导类比，强调风险和不必要性。",
+                  "Prime Minister Andy Burnham has said是被动式插入表明引语来源。",
+                  "句子使用强烈修辞，随后应结合数据和反方观点判断其证据强度。"
+                ],
+                "translation": "首相安迪·伯纳姆表示，把智能手机交给小学年龄的孩子，就像给他们买了一包香烟。"
+              },
+              {
+                "original": "According to Ofcom, 56% of 10-year-olds have a phone, rising to 83% for 11-year-olds.",
+                "analysis": [
+                  "句子主干是 56% of 10-year-olds have a phone。",
+                  "According to Ofcom是出处标记。",
+                  "rising to 83%为现在分词短语补充年龄变化。",
+                  "两个数字形成对比，说明低龄用户覆盖率随年龄快速提高。",
+                  "句子提供定量证据，防止只凭个人印象讨论。"
+                ],
+                "translation": "据Ofcom统计，56%的10岁儿童拥有一部手机，这一比例在11岁儿童中升至83%。"
+              },
+              {
+                "original": "He acknowledged that some parents gave their children smartphones in order to keep track of where they were.",
+                "analysis": [
+                  "主干是 He acknowledged that...。",
+                  "that引导宾语从句，呈现家长的实际动机。",
+                  "in order to keep track of where they were说明定位和安全目的。",
+                  "句子承认支持方理由，体现报道的平衡结构。",
+                  "主语He指代Burnham，保留人物评价与其立场。"
+                ],
+                "translation": "他承认，一些家长给孩子智能手机是为了随时知道他们身处何处。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-22",
       "status": "ready",
@@ -2224,468 +2695,6 @@ window.BRIEFING_DATA = {
                   "from the beginning强调机构职责具有历史连续性，支持被告方的长期使命论证。"
                 ],
                 "translation": "从一开始，为符合资格的选民提供语言帮助就一直是选举援助委员会使命的一部分。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦 GitHub Copilot 的云端代理、代码审查和开发工作台更新；配额、地区、费用与企业策略以官方页面为准。",
-        "updates": [
-          {
-            "event": "GitHub Copilot 云端会话新增电脑操作",
-            "summary": "GitHub 在 12 月 15 日宣布，Copilot 可在云端沙箱中直接运行、测试和调试应用，并操作预装浏览器或桌面应用，还能分享截图和视频供人工复核。",
-            "howTo": "在 GitHub Copilot App、Visual Studio Code、github.com 或 GitHub Mobile 中打开支持云端会话的 Copilot agent；让它运行应用、查看浏览器结果并在对话中请求截图或视频复核。",
-            "impact": "学生可让课程项目在远程环境中启动、截图并回放操作过程，适合网页作业、前端调试和跨设备演示；仍需人工检查依赖、端口和最终提交内容。",
-            "free": "官方未说明 Free 套餐是否可用、地区是否全量开放、配额或额度消耗；电脑操作在支持云端会话的 Copilot 表面提供。",
-            "category": "GitHub Copilot 云端编程更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-15",
-              "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
-            }
-          },
-          {
-            "event": "Copilot code review 正式提供自适应与 Max 审查",
-            "summary": "GitHub 在 12 月 15 日宣布，自适应审查和 Max 审查已全面开放。自适应模式按拉取请求复杂度和风险选择 Lite、Balanced 或 Max；Max 会跨模型独立审查并汇总结果，Secret Protection AI Scan 与依赖等安全检查也已全面开放。",
-            "howTo": "在支持的仓库拉取请求的 Reviewers 菜入口选择 Copilot，并设置 Lite、Balanced、Max 或 Adaptive；组织和企业也可在仓库设置中限定最高审查级别与安全扫描选项。",
-            "impact": "学生可用 Adaptive 先做低成本复核，再对认证、共享库和部署改动选择 Max；提交前应逐条核对建议并运行项目测试，避免把模型意见当作合并结论。",
-            "free": "官方说明功能面向已有 Copilot 计划的用户或相应组织配置；Free 是否可用、地区、配额和精确费用官方未统一说明。",
-            "category": "GitHub Copilot 代码审查更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-15",
-              "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
-            }
-          },
-          {
-            "event": "Copilot 云端会话新增工作台、终端与端口转发",
-            "summary": "GitHub 将云端沙箱的文件浏览、终端、端口转发和 Tailscale 连接能力正式开放：可直接上传下载文件、在同一环境测试应用，并从本机通过私有链接访问运行中的网页或 API。",
-            "howTo": "在 github.com 的 agent 会话中点击 Open workbench；在 Copilot App、VS Code 或 GitHub Mobile 中打开 Terminal 或端口转发。需要内部资源时，可在仓库或组织级 Agents secrets 中配置 COPILOT_TAILSCALE_AUTH_KEY，并用 Tailscale grants 限定资源。",
-            "impact": "学生可在云端完成文件检查、依赖安装、测试和浏览器交互，不必把本地环境逐项复现；项目涉及私有网络时，应先确认密钥、数据和仓库权限范围。",
-            "free": "官方称端口转发在逐步部署到全部 Copilot 套餐并支持企业数据驻留；具体可用区域、配额、额度消耗和付费要求官方未统一说明。",
-            "category": "GitHub Copilot 开发环境更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-15",
-              "url": "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free 每月补全与有限代理入口",
-            "summary": "GitHub 官方套餐页提供 0 美元的 Copilot Free 计划，每月包含 2,000 次补全，并列出 Copilot CLI、agent mode 与社区支持入口。",
-            "howTo": "登录 GitHub，在 GitHub Copilot 页面或支持的编辑器中选择 Free，并在 Copilot 账号页面查看剩余补全与信用额度。",
-            "impact": "适合课程项目代码补全、调试、解释代码和小型代理任务；需要云端审查或高级模型时要先核对套餐限制。",
-            "free": "官方明确标价为 $0/月、每月 2,000 次补全且无需信用卡；精确聊天、agent 配额、地区和账户资格官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Copilot 自动代码审查自适应档位 30% 限时折扣",
-            "summary": "GitHub 提供 12 月 15 日至 12 月 31 日的限时折扣：太平洋时间调度的自动 Adaptive Copilot code reviews 费用降低 30%。",
-            "howTo": "在仓库或组织设置中开启 automatic review，并将 review effort 设为 Adaptive；手动审查及 Lite、Balanced、Max 自动审查不适用折扣。",
-            "impact": "适合已有 Copilot 项目在截止日前批量验证自适应审查，但仍应记录每次审查的额度消耗与人工复核结果。",
-            "free": "官方明确折扣为 30%，适用于 2026-12-15 至 2026-12-31 23:59 PT 的自动 Adaptive 审查；仅面向已有或促销期间注册的 Copilot 计划用户，其他价格和地区限制官方未说明。",
-            "category": "limited-time trials or discounts",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-15",
-              "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack 学生工具包",
-            "summary": "经 GitHub Education 审核的学生可领取开发工具、云资源、学习课程和合作伙伴权益，并可在 Intro to Copilot 等体验包中查看 GitHub Copilot 与 Codespaces。",
-            "howTo": "登录 GitHub Education，进入 Student Developer Pack 申请页提交学校与身份信息完成审核；通过后逐项领取合作伙伴产品或教育权益。",
-            "impact": "适合课程项目、作品集、云部署、竞赛与开发认证准备；每项服务可能有独立资格和额度。",
-            "free": "官方说明面向经审核的学生；具体地区、学校资格、额度、有效期与审核要求官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Hugging Face 免费 Hub 与 ZeroGPU 算力入口",
-            "summary": "Hugging Face 官方定价页列出 Hub 的免费创建与共享入口，并提供免费的 ZeroGPU 硬件选项：页面列出动态显存最高 96 GB。",
-            "howTo": "注册 Hugging Face 账号，在 Spaces 中创建或运行公开应用；选择 ZeroGPU 时按官方文档确认框架、排队与运行限制。",
-            "impact": "适合复现开源模型、制作课程演示、共享数据集或运行图像、文本和多模态小实验。",
-            "free": "官方明确 ZeroGPU 为 FREE，最高显示为 96 GB；精确配额、排队、单次时长、地区和到期规则官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "Hugging Face 官方定价页",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
-            }
-          },
-          {
-            "event": "Kaggle 免费 Notebook 与公开数据入口",
-            "summary": "Kaggle 官方页面提供免费云端 Notebook、公开数据集、代码共享和机器学习竞赛入口。",
-            "howTo": "登录 Kaggle，进入 Code 创建或复制 Notebook，挂载公开数据集并运行 Python 或 R 代码。",
-            "impact": "适合数据分析作业、机器学习实验、公开数据复现和竞赛准备；可直接保存项目成果并分享复现链接。",
-            "free": "官方提供免费入口并列出 Notebook 算力选项；精确 GPU 型号、会话时长、配额、地区和到账规则官方未统一说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Kaggle 官方 Notebooks 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/code"
-            }
-          },
-          {
-            "event": "Gemini API Free 开发者额度与实时用量查看",
-            "summary": "Google 官方文档说明 Gemini Developer API 的 Free 等级可使用未付费项目或免费试用，并按 RPM、TPM、RPD 等维度限流；AI Studio 可查看每个项目的实际可用配额。",
-            "howTo": "登录 Google AI Studio，创建 API key 和项目，查看 active rate limits，再在官方文档选择模型与客户端调用 Gemini API。",
-            "impact": "适合课程原型、自动摘要、翻译、图像处理和小型应用验证；开发前应读取当前账号显示的模型配额并处理 429 限流。",
-            "free": "官方明确存在 Free 等级且每日配额按太平洋时间午夜重置；具体每模型 RPM、TPM、RPD 和地区资格会随账号与模型变化，官方未给出固定全量数字。",
-            "category": "new-user API credits",
-            "source": {
-              "name": "Google Gemini API 官方文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-            "source": "The Guardian",
-            "published": "2026-12-15",
-            "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-            "readingTime": 9,
-            "topic": "health and society",
-            "summary": "文章以刚果（金）东部女性幸存者的亲身经历切入，报告冲突武装造成的大规模性暴力正在上升，并援引 Physicians for Human Rights 的数据：2025年九个月内，北基伍和南基伍有超过9万起报告病例。报道随后说明，幸存者不仅要面对袭击后的身体和心理创伤，还会因道路战火、医疗机构受威胁、警方报案前置要求和72小时救治窗口而失去及时治疗机会。它引用MSF、地区医生与联合组织的数据，显示求医人数下降、医护人员遭恐吓或受阻。文章结构由个案引入规模，再由政策障碍、医疗工作者处境和幸存者逃生经历展开，结论是冲突中的性暴力既是直接人权危机，也是公共卫生和医疗系统崩溃的复合危机。",
-            "reason": [
-              "主题属于社会冲突、人权与公共卫生，贴合考研英语中社会、健康和国际发展议题。",
-              "文章采用个案—机构报告—数据—政策障碍—幸存者叙事的递进结构，适合训练主旨概括和论证链分析。",
-              "阅读理解可考查幸存者求医受阻的直接原因、72小时窗口、MSF数据和武装组织对医院的影响。",
-              "词汇覆盖surges、obstacles、confidentiality、prophylaxis、intimidation等抽象名词与卫生表达。",
-              "写作可借鉴用个案建立情感具体性，再用数字、机构和政策细节避免空泛控诉。"
-            ],
-            "vocabulary": [
-              {
-                "word": "surge",
-                "phonetic": "/sɜːdʒ/",
-                "part": "n./v.",
-                "translation": "激增；猛增"
-              },
-              {
-                "word": "perpetrate",
-                "phonetic": "/ˈpɜːpətreɪt/",
-                "part": "v.",
-                "translation": "实施；犯下（不法行为）"
-              },
-              {
-                "word": "obstacle",
-                "phonetic": "/ˈɒbstəkl/",
-                "part": "n.",
-                "translation": "障碍；阻碍"
-              },
-              {
-                "word": "prophylaxis",
-                "phonetic": "/ˌprɒfɪˈlæksɪs/",
-                "part": "n.",
-                "translation": "预防；预防性治疗"
-              },
-              {
-                "word": "confidentiality",
-                "phonetic": "/ˌkɒnfɪdenʃiˈæləti/",
-                "part": "n.",
-                "translation": "保密性；机密性"
-              },
-              {
-                "word": "intimidate",
-                "phonetic": "/ɪnˈtɪmədeɪt/",
-                "part": "v.",
-                "translation": "恐吓；威吓"
-              },
-              {
-                "word": "persistent fighting",
-                "phonetic": "/pəˈsɪstənt ˈfaɪtɪŋ/",
-                "part": "n.",
-                "translation": "持续战斗；连绵冲突"
-              },
-              {
-                "word": "hail of bullets",
-                "phonetic": "/heɪl əv ˈbʊlɪts/",
-                "part": "n.",
-                "translation": "如雨般的子弹；密集枪击"
-              },
-              {
-                "word": "crucial window",
-                "phonetic": "/ˈkruːʃəl ˈwɪndəʊ/",
-                "part": "n.",
-                "translation": "关键时间窗口"
-              },
-              {
-                "word": "access to care",
-                "phonetic": "/ˈækses tə keə/",
-                "part": "n.",
-                "translation": "获得医疗服务的机会"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Adele’s story is one of tens of thousands.",
-                "analysis": [
-                  "主干是 Adele’s story is one of tens of thousands。",
-                  "Adele’s story作主语，指前文中的具体幸存者经历。",
-                  "one of tens of thousands表示个体仅是庞大群体中的一例。",
-                  "句中以具体个案承接抽象规模，是由个人经验引向群体现象的衔接句。"
-                ],
-                "translation": "阿黛尔的经历只是成千上万起案例中的一例。"
-              },
-              {
-                "original": "The upsurge in brutality has continued this year.",
-                "analysis": [
-                  "主干是 The upsurge has continued。",
-                  "in brutality限定暴力的范围和性质。",
-                  "has continued使用现在完成时，把前文九个月的数据延伸到今年。",
-                  "句中强调趋势持续而非单次事件，为后文障碍分析提供时间背景。"
-                ],
-                "translation": "残暴行为的激增今年仍在持续。"
-              },
-              {
-                "original": "Survivors increasingly face obstacles to accessing medical care.",
-                "analysis": [
-                  "主干是 Survivors face obstacles。",
-                  "increasingly作状语，强调问题随时间加剧。",
-                  "to accessing medical care是不定式介宾结构，说明障碍所指向的行为。",
-                  "句子将暴力受害者的处境概括为求医障碍，为后文列举具体原因铺垫。"
-                ],
-                "translation": "幸存者在获得医疗救助方面面临越来越多的障碍。"
-              }
-            ]
-          },
-          {
-            "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-            "source": "NPR / KFF Health News",
-            "published": "2026-12-15",
-            "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-            "readingTime": 10,
-            "topic": "health economics and politics",
-            "summary": "文章报道印第安纳州企业、商会与两党立法者如何共同推动医院价格管制。报道先从饮料经销商因不断上涨的雇员医疗支出而难以维持福利切入，说明企业与普通选民为什么在深红州支持政府干预。接着介绍 Employers’ Forum of Indiana 的研究：印第安纳医院价格曾长期处于全国前列，系统整合又使多家机构成为拥有巨大收入的寡大主体。文章说明州政府以税收豁免地位作为杠杆，要求大型医院达到价格基准；它援引州议员、医保顾问和企业代表，比较联邦、州和医院各方立场。结论是医疗费用可成为跨党派的“共同立场”，但税收豁免、医院整合和区域定价差异决定了政策是否真正抑制价格。",
-            "reason": [
-              "主题是医疗经济、企业利益与跨党派政策，适合考研英语中的经济、公共管理和社会议题。",
-              "文章使用个案—数据—政策杠杆—各方观点—限制因素的完整结构，适合训练因果分析。",
-              "阅读理解可考查企业为何支持监管、税收豁免如何发挥作用以及印第安纳与其他州的比较。",
-              "词汇覆盖clamp down、behemoth、tax-exempt、price limits、consolidation和bipartisan等表达。",
-              "写作可借鉴用具体企业成本引出宏观问题，再用数字和两党共识建立可行政策论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "bipartisan",
-                "phonetic": "/ˌbaɪpɑːtɪˈzæn/",
-                "part": "adj.",
-                "translation": "两党的；跨党派的"
-              },
-              {
-                "word": "clamp down",
-                "phonetic": "/klæmp daʊn/",
-                "part": "phr. v.",
-                "translation": "采取严厉措施；压制"
-              },
-              {
-                "word": "behemoth",
-                "phonetic": "/bɪˈhiːməθ/",
-                "part": "n.",
-                "translation": "庞然大物；规模巨大的机构"
-              },
-              {
-                "word": "consolidation",
-                "phonetic": "/kənˌsɒlɪˈdeɪʃn/",
-                "part": "n.",
-                "translation": "合并；整合"
-              },
-              {
-                "word": "tax-exempt",
-                "phonetic": "/tæks ɪgˈzempt/",
-                "part": "adj.",
-                "translation": "免税的"
-              },
-              {
-                "word": "price limit",
-                "phonetic": "/praɪs ˈlɪmɪt/",
-                "part": "n.",
-                "translation": "价格上限；定价限制"
-              },
-              {
-                "word": "price benchmark",
-                "phonetic": "/praɪs ˈbentʃmɑːk/",
-                "part": "n.",
-                "translation": "价格基准"
-              },
-              {
-                "word": "employer",
-                "phonetic": "/ɪmˈplɔɪər/",
-                "part": "n.",
-                "translation": "雇主；用人单位"
-              },
-              {
-                "word": "deductible",
-                "phonetic": "/dɪˈdʌktəbl/",
-                "part": "n.",
-                "translation": "免赔额；需自付额"
-              },
-              {
-                "word": "novel solution",
-                "phonetic": "/ˈnɒvl səˈluːʃn/",
-                "part": "n.",
-                "translation": "新颖的解决方案"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "They decided to pull on a completely different lever.",
-                "analysis": [
-                  "主干是 They decided to pull on a lever。",
-                  "pull on a lever是比喻用法，表示启动一种新政策工具。",
-                  "completely different强调方法与常规监管或市场手段不同。",
-                  "句中承接医院税收豁免这一具体杠杆的引入，具有解释与转折功能。"
-                ],
-                "translation": "他们决定使用一种完全不同的政策杠杆。"
-              },
-              {
-                "original": "People were in a position to decide whether to eat that day or pay the bill.",
-                "analysis": [
-                  "主干是 People were in a position to decide。",
-                  "whether引导选择性宾语从句，呈现吃饭与支付医疗账单之间的极端权衡。",
-                  "that day和pay the bill形成具体生活场景，增强情绪与政策力度。",
-                  "句中用个人困境解释为什么医保费用能成为跨党派议题。"
-                ],
-                "translation": "人们不得不在那一天买食物和支付医疗账单之间作出选择。"
-              },
-              {
-                "original": "It is a novel solution, said Michael Bailit.",
-                "analysis": [
-                  "主干是 It is a novel solution。",
-                  "said Michael Bailit采用倒装式引语，突出专家评价。",
-                  "novel表示方案具有创新性而非肯定其效果。",
-                  "句子承接前文税收豁免杠杆，体现报道对政策新颖性的限定性评价。"
-                ],
-                "translation": "迈克尔·贝利特表示，这是一个新颖的解决方案。"
-              }
-            ]
-          },
-          {
-            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-            "source": "BBC News",
-            "published": "2026-12-15",
-            "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-            "readingTime": 8,
-            "topic": "economics and consumer policy",
-            "summary": "BBC 报道英国金融行为监管局放弃原有行业统一赔偿方案，数以百万计遭误售车贷的消费者可能面临更长等待。文章交代约1900万投诉受影响、平均每份协议赔偿可能约829英镑，也说明已提交申请者无需重新表格，但FCA将与111家放贷机构逐家协商。报道援引监管机构的时间成本、资本准备和消费者个人案例，指出即使整体赔偿机制被推翻，误售借贷索赔仍可通过金融监察服务处理。文章还解释差别佣金如何刺激经销商提高利率，并指出新机制可能延长诉讼与造成地区和机构间的不一致。整体结论是补偿仍可能发生，但监管工具的改变把处理效率、个案公平和消费者等待时间重新置于争议核心。",
-            "reason": [
-              "主题是消费金融、监管与补偿，符合考研英语经济、商业和社会议题。",
-              "文章采用事件事实—流程变化—数据影响—个人案例—监管评价的清晰结构。",
-              "阅读理解可考查 scheme 被取消的原因、1900万投诉的影响、逐家协商及监察申诉机制。",
-              "词汇覆盖mis-sold、discretionary commission、backstop、redress和judicial review等金融法律表达。",
-              "写作可借鉴用数字、机构口径和个人案例共同论证制度改革的短期代价与长期目标。"
-            ],
-            "vocabulary": [
-              {
-                "word": "mis-sold",
-                "phonetic": "/ˌmɪs ˈsəʊld/",
-                "part": "adj.",
-                "translation": "被不当销售的；误导销售的"
-              },
-              {
-                "word": "redress",
-                "phonetic": "/rɪˈdres/",
-                "part": "n.",
-                "translation": "赔偿；纠正补救"
-              },
-              {
-                "word": "discretionary commission",
-                "phonetic": "/dɪˈskreʃənəri kəˈmɪʃn/",
-                "part": "n.",
-                "translation": "酌情佣金；可自由决定的佣金安排"
-              },
-              {
-                "word": "judicial review",
-                "phonetic": "/dʒuˈdɪʃəl rɪˈvjuː/",
-                "part": "n.",
-                "translation": "司法审查；法院复核"
-              },
-              {
-                "word": "backstop",
-                "phonetic": "/ˈbækstɒp/",
-                "part": "n.",
-                "translation": "兜底机制；最后保障措施"
-              },
-              {
-                "word": "scheme",
-                "phonetic": "/skiːm/",
-                "part": "n.",
-                "translation": "计划；方案；制度安排"
-              },
-              {
-                "word": "watchdog",
-                "phonetic": "/ˈwɒtʃdɒg/",
-                "part": "n.",
-                "translation": "监督机构；监管者"
-              },
-              {
-                "word": "fragmented",
-                "phonetic": "/frægˈmentɪd/",
-                "part": "adj.",
-                "translation": "分散的；碎片化的"
-              },
-              {
-                "word": "compensation",
-                "phonetic": "/ˌkɒmpenˈseɪʃn/",
-                "part": "n.",
-                "translation": "赔偿；补偿"
-              },
-              {
-                "word": "market uncertainty",
-                "phonetic": "/ˈmɑːkɪt ʌnˈsɜːtnti/",
-                "part": "n.",
-                "translation": "市场不确定性"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The FCA said it would no longer defend the scheme.",
-                "analysis": [
-                  "主干是 The FCA said。",
-                  "it would no longer defend the scheme是宾语从句，表述监管机构不再支持原方案。",
-                  "no longer明确体现政策决定的时态变化。",
-                  "句中是事件的直接转折，也是后文所有处理延误和协商安排的主因。"
-                ],
-                "translation": "金融行为监管局表示，它将不再为该赔偿方案辩护。"
-              },
-              {
-                "original": "The watchdog had previously warned that without the scheme, millions of complaints would need to be handled individually.",
-                "analysis": [
-                  "主干是 The watchdog had warned。",
-                  "previously修饰过去警告，形成与当前决定之间的对比。",
-                  "that引导宾语从句，并使用would表达机构预测。",
-                  "句中通过个案化处理揭示取消统一方案可能带来的成本和时效问题。"
-                ],
-                "translation": "监管机构此前曾警告，若没有该方案，数百万投诉将需要逐一处理。"
-              },
-              {
-                "original": "It is just a different mechanism to get money to customers.",
-                "analysis": [
-                  "主干是 It is a different mechanism。",
-                  "just强调作者或引语者认为两种机制目标相同但方式不同。",
-                  "to get money to customers是不定式目的结构，说明机制的实际功能。",
-                  "句子体现引用者对监管变化的辩护性评价，并与后文个人不确定形成对照。"
-                ],
-                "translation": "这只是一种向客户支付赔偿款的不同机制。"
               }
             ]
           }
