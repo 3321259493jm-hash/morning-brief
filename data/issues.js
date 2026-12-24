@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-23T11:12:43+08:00",
+  "updatedAt": "2026-12-24T11:05:43+08:00",
   "issues": [
+    {
+      "date": "2026-12-24",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新聚焦 GitHub Copilot 的模型扩展、OpenAI 的可编辑动画预览和可核验的免费资源；免费额度、地区与资格以官方实时页面为准。",
+        "updates": [
+          {
+            "event": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 正式开放",
+            "summary": "Anthropic 的 Claude Opus 5.6 和 Sonnet 5.6 已在 GitHub Copilot 中全面开放。Opus 可用于复杂编码任务，Sonnet 适合速度与成本较均衡的日常工作。",
+            "howTo": "在支持的 GitHub Copilot 模型选择器中选择 Claude Opus 5.6 或 Sonnet 5.6；可在 VS Code、Copilot CLI 或 GitHub 兼容入口使用，未显示时检查账号计划和组织策略。",
+            "impact": "学生可用 Sonnet 处理代码解释和小型重构，用 Opus尝试跨文件排障或较复杂的项目任务；所有改动仍需运行测试并人工复核。",
+            "free": "官方确认两款模型已在 Copilot 中全面开放，但未统一说明个人或企业套餐中的免费额度、地区和计费规则；Opus涉及企业合规选项。",
+            "category": "Claude / GitHub Copilot 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-21",
+              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+            }
+          },
+          {
+            "event": "OpenAI GPT-Ada 进入 GitHub Copilot 私有预览",
+            "summary": "OpenAI 的 GPT-Ada 仅向 GitHub Copilot 的少量获选客户开放私有预览，可在 Copilot 模型选择器中测试。",
+            "howTo": "仅受邀客户可在 Copilot 模型选择器中看到 GPT-Ada；管理员需确认组织策略，普通个人账号不能自行假定已获得访问权。",
+            "impact": "适合课程或实验室项目在获批组织内试做大型仓库分析、跨文件修改和多步验证；不要上传未获授权代码、密钥或考试材料。",
+            "free": "官方明确为limited group private preview，配额、地区、费用、期限和申请资格官方未说明。",
+            "category": "OpenAI / GitHub Copilot 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-21",
+              "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+            }
+          },
+          {
+            "event": "OpenAI 展示通过对话生成并精修可编辑动画",
+            "summary": "OpenAI 的“Animating worlds”预览展示 GPT-Ada 如何为动画场景生成环境、角色、灯光、视角和物理效果，并允许通过对话或手工继续精修。",
+            "howTo": "访问 OpenAI 官方文章查看 OpenAI Voyager 研究展示；Voyager 页面说明能力正向少数公司和研究组织提供早期访问，不代表所有用户可立即生成。",
+            "impact": "学生可用类比方法规划视频或课件动画，先写镜头分镜，再用可用创作工具逐步调整角色、光线、动作和声音。",
+            "free": "官方未说明公开可用入口、费用、配额、地区或试用期限；仅获选公司和研究组织获得早期访问。",
+            "category": "OpenAI 创作工具预览",
+            "source": {
+              "name": "OpenAI 官方公告",
+              "published": "2026-12-23",
+              "url": "https://openai.com/index/animating-worlds/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "Copilot Free 提供网页与编辑器中的免费代码补全和聊天入口，无需信用卡。",
+            "howTo": "登录 GitHub，在 Copilot 套餐页选择 Free，再在 VS Code 或支持的 GitHub 入口使用；用量可在账户或编辑器中查看。",
+            "impact": "适合课程作业、代码解释、单元测试草稿和小型项目调试。",
+            "free": "官方定价明确标注 $0/月，具体补全、聊天、地区和月度配额以套餐页面实时说明为准。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Gemini API Free tier",
+            "summary": "Google AI Studio 为 Gemini API 提供按项目的 Free tier，并公开各模型实时 RPM、TPM 和 RPD 限额。",
+            "howTo": "在 Google AI Studio 创建项目和 API Key，按官方 REST 或 SDK 文档调用；遇 429 时遵守页面上的重置时间和并发限制。",
+            "impact": "适合文献摘要、翻译、问答原型和小规模图像或文本实验。",
+            "free": "有 Free tier，但具体 RPM、TPM、RPD、地区、模型资格和计费边界以 AI Studio 实时限额为准。",
+            "category": "API 免费层",
+            "source": {
+              "name": "Google Gemini API 官方限额文档",
+              "published": "官方未说明",
+              "url": "https://aistudio.google.com/docs/rate-limits"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 面向合格学生提供 Student Developer Pack，可领取开发工具和云资源等合作福利。",
+            "howTo": "在 GitHub Education 提交在读证明并通过审核，逐项领取 Pack 中的权益并阅读合作方条件。",
+            "impact": "适合课程项目、部署练习、开源协作和开发工具试用。",
+            "free": "资格面向学生；每项额度、地区、期限、信用卡要求和续期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "DeepSeek-V3.2 模型权重",
+            "summary": "DeepSeek 官方 Hugging Face 模型仓库发布 DeepSeek-V3.2 权重，模型卡标注 MIT License。",
+            "howTo": "在官方模型卡阅读许可、依赖和运行说明，再按仓库步骤下载权重或在兼容平台运行。",
+            "impact": "适合本地推理、课程原型、模型微调实验和离线研究。",
+            "free": "权重可下载且标注 MIT License；账号资格、地区、下载配额、硬件成本和推理费用官方未说明。",
+            "category": "开源模型权重",
+            "source": {
+              "name": "Hugging Face DeepSeek 官方模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+            }
+          },
+          {
+            "event": "Microsoft Copilot 网页入口",
+            "summary": "Microsoft Copilot 提供官方网页入口，可进行聊天、搜索和内容整理。",
+            "howTo": "访问 copilot.microsoft.com 或官方应用入口登录并选择聊天、搜索或创作功能。",
+            "impact": "适合中英文提纲、资料归纳、写作练习和日常问答。",
+            "free": "官方未说明固定免费额度、账号要求、地区限制、配额和付费功能边界。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Microsoft Copilot 官方页面",
+              "published": "官方未说明",
+              "url": "https://copilot.microsoft.com/"
+            }
+          },
+          {
+            "event": "Hugging Face 免费模型与推理入口",
+            "summary": "Hugging Face 提供公开模型仓库和浏览器侧免费试用入口，部分模型可直接查询或在免费工作流中运行。",
+            "howTo": "打开官方模型卡或 Space，先阅读许可和运行说明，再在浏览器或按官方文档调用。",
+            "impact": "适合模型比较、论文复现、翻译、图像和语音任务原型。",
+            "free": "部分模型和 Space 可免费使用；每日额度、地区、账号资格、付费算力和模型许可以具体官方页面为准，官方未统一说明。",
+            "category": "免费模型与工具入口",
+            "source": {
+              "name": "Hugging Face 官方模型/Space 页面",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/models"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+            "source": "The Guardian",
+            "published": "2026-12-23",
+            "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+            "readingTime": "8分钟",
+            "topic": "environment and society",
+            "summary": "文章报道玻利维亚的强降雨引发采矿隧道被洪水淹没，救援人员和军方随后试图通过氧气管、抽水泵及通风井营救被困矿工，同时巴拉圭因帕拉圭河持续上涨宣布全国气候灾难。报道先交代搜救进展和失踪矿工人数，再描述道路受阻、桥梁损毁及救援中的高海拔、夜间低能见度等困难，最后把暴雨归因于 El Niño现象及其在拉丁美洲已造成的广泛影响。文章的核心并非只强调自然灾害，也呈现了政府动员、家庭焦虑和跨国气候风险如何共同构成公共危机。",
+            "reason": [
+              "主题属于环境、自然灾害与公共治理，贴合考研英语中“极端气候、应急机制与社会代价”的常见议题。",
+              "报道采用倒金字塔式结构：先给救援核心数据，再叙述救援措施、现场阻碍与灾害影响。",
+              "可练习主旨概括、数字细节、原因推断、救援措施排序及“被动与从属结构”理解。",
+              "vocabulary涵盖torrential、mobilise、subsidence、tunnel、disaster等环境与灾害词汇。",
+              "写作可借鉴“先陈述危机，再列出官方措施和结构性困难，最后上升到气候治理”的论证结构。"
+            ],
+            "vocabulary": [
+              {
+                "word": "torrential",
+                "phonetic": "/təˈrenʃl/",
+                "part": "adj.",
+                "translation": "倾盆的；猛烈的"
+              },
+              {
+                "word": "trigger",
+                "phonetic": "/ˈtrɪgə(r)/",
+                "part": "v.",
+                "translation": "引发；触发"
+              },
+              {
+                "word": "inundate",
+                "phonetic": "/ˈɪnʌndeɪt/",
+                "part": "v.",
+                "translation": "淹没；使泛滥"
+              },
+              {
+                "word": "mobilise",
+                "phonetic": "/ˈməʊbəlaɪz/",
+                "part": "v.",
+                "translation": "动员；调动"
+              },
+              {
+                "word": "visibility",
+                "phonetic": "/ˌvɪzəˈbɪləti/",
+                "part": "n.",
+                "translation": "能见度"
+              },
+              {
+                "word": "ventilation",
+                "phonetic": "/ˌventɪˈleɪʃn/",
+                "part": "n.",
+                "translation": "通风"
+              },
+              {
+                "word": "subside",
+                "phonetic": "/səbˈsaɪd/",
+                "part": "v.",
+                "translation": "平息；下沉"
+              },
+              {
+                "word": "disaster",
+                "phonetic": "/dɪˈzɑːstə(r)/",
+                "part": "n.",
+                "translation": "灾难"
+              },
+              {
+                "word": "relentless",
+                "phonetic": "/rɪˈlentləs/",
+                "part": "adj.",
+                "translation": "持续不减的"
+              },
+              {
+                "word": "phenomenon",
+                "phonetic": "/fəˈnɒmɪnən/",
+                "part": "n.",
+                "translation": "现象"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Torrential rain on Monday and Tuesday caused a river to overflow, triggering a flash flood that inundated the mine.",
+                "analysis": [
+                  "句子主干是torrential rain caused a river to overflow。",
+                  "triggering a flash flood是现在分词短语作结果状语。",
+                  "that引导定语从句修饰flash flood并说明淹没对象。",
+                  "rain与river、flood、mine构成清晰的因果链。",
+                  "可提取“X caused Y, triggering Z”这一因果写作结构。"
+                ],
+                "translation": "周一和周二的暴雨导致河流决堤，引发山洪淹没了矿井。"
+              },
+              {
+                "original": "Access roads were blocked and bridges reportedly destroyed, complicating the response in difficult terrain.",
+                "analysis": [
+                  "主干为access roads were blocked and bridges were reportedly destroyed。",
+                  "reportedly表示报道所称，体现新闻中谨慎的措辞。",
+                  "complicating the response是分词结构表示伴随或后果。",
+                  "并列动词blocked和destroyed强调基础设施同时受损。",
+                  "可用于论述自然灾害如何放大救援和治理难度。"
+                ],
+                "translation": "通往现场的道路被堵断，桥梁据报道已被毁坏，使原本困难的地形救援更加复杂。"
+              },
+              {
+                "original": "The deputy civil defence minister attributed the torrential rain to the onset of El Niño.",
+                "analysis": [
+                  "主干是minister attributed rain to the onset of El Niño。",
+                  "attributed to用于表达官方对原因的归因。",
+                  "torrential rain是名词短语作宾语。",
+                  "句子仅表示官方归因，未替代完整气候研究结论。",
+                  "可用于写作中区分“报道归因”和“科学实证”。"
+                ],
+                "translation": "副民防部长将倾盆大雨归因于厄尔尼诺现象的到来。"
+              }
+            ]
+          },
+          {
+            "title": "US and China agree to extend trade truce by six months",
+            "source": "BBC",
+            "published": "2026-12-23",
+            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+            "readingTime": "9分钟",
+            "topic": "economics and technology policy",
+            "summary": "BBC报道美国和中国同意将现有贸易休战再延长六个月，减缓升级关税与出口管制的风险。文章说明双方先前已在关税和出口限制上作出阶段性让步，而协议将维持至2027年7月10日左右；美国官员强调对关键产业和国家安全的关切，中国暂未公开回应。报道还指出，此次延期发生在国会通过芯片出口管制、美国考虑是否签署相关立法的背景下，半导体因其对人工智能、军事和经济竞争力的作用而成为核心争议。结论并非简单宣布关系缓和，而是把贸易停顿、技术控制和长期博弈放在同一框架中。",
+            "reason": [
+              "主题涉及国际贸易、技术竞争与国家安全，贴合考研英语对经济和科技政策议题的考查。",
+              "文章先交代协议，再补充双方立场、数字、时限及半导体争议，适合考查结构和论证层次。",
+              "可练习主旨概括、数字题、立场推断、因果关系和关系缓和与结构性冲突并存的理解。",
+              "词汇涉及truce、tariff、export control、retaliation、impair和competitiveness等考试高频表达。",
+              "写作可借鉴“先陈述短期安排，再指出制度条件和风险”的平衡论证。"
+            ],
+            "vocabulary": [
+              {
+                "word": "truce",
+                "phonetic": "/truːs/",
+                "part": "n.",
+                "translation": "休战；暂时停争"
+              },
+              {
+                "word": "disruption",
+                "phonetic": "/dɪsˈrʌpʃn/",
+                "part": "n.",
+                "translation": "扰乱；中断"
+              },
+              {
+                "word": "tariff",
+                "phonetic": "/ˈtærɪf/",
+                "part": "n.",
+                "translation": "关税"
+              },
+              {
+                "word": "export control",
+                "phonetic": "/ˈekspɔːt kənˈtrəʊl/",
+                "part": "n. phrase",
+                "translation": "出口管制"
+              },
+              {
+                "word": "retaliation",
+                "phonetic": "/rɪˌtælɪˈeɪʃn/",
+                "part": "n.",
+                "translation": "报复；反制"
+              },
+              {
+                "word": "impair",
+                "phonetic": "/ɪmˈpeə(r)/",
+                "part": "v.",
+                "translation": "损害；削弱"
+              },
+              {
+                "word": "competitiveness",
+                "phonetic": "/kəmˌpetəˈtɪvənəs/",
+                "part": "n.",
+                "translation": "竞争力"
+              },
+              {
+                "word": "enforcement",
+                "phonetic": "/ɪnˈfɔːsmənt/",
+                "part": "n.",
+                "translation": "执行；实施"
+              },
+              {
+                "word": "safeguard",
+                "phonetic": "/ˈseɪfgɑːd/",
+                "part": "v./n.",
+                "translation": "保护；保障"
+              },
+              {
+                "word": "escalation",
+                "phonetic": "/ˌeskəˈleɪʃn/",
+                "part": "n.",
+                "translation": "升级"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+                "analysis": [
+                  "句子主干是the move comes as Trump considers restrictions。",
+                  "as引导表示时间或背景的从句。",
+                  "a move criticised by Beijing是名词move的同位语兼后置修饰。",
+                  "句子体现协议延期与芯片管制在时序上的重叠。",
+                  "可用于写作中表达政策处于争议或复杂背景之下。"
+                ],
+                "translation": "这一举措发生之际，特朗普正考虑收紧美国的芯片限制，而这一举措已受到北京批评。"
+              },
+              {
+                "original": "The sides had agreed to a substantial reduction in tariffs and the removal of export controls.",
+                "analysis": [
+                  "主干为the sides had agreed to a reduction and removal。",
+                  "过去完成时说明让步发生在后续延期之前。",
+                  "tariffs和export controls是并列对象。",
+                  "a substantial reduction与the removal形成程度和范围上的递进。",
+                  "可用于概括贸易协议的具体内容和条件。"
+                ],
+                "translation": "双方此前已同意大幅削减关税并取消威胁全球经济增长的出口管制。"
+              },
+              {
+                "original": "Semiconductors are at the centre of the US and China technology race.",
+                "analysis": [
+                  "主干是semiconductors are at the centre of the race。",
+                  "at the centre of是抽象名词化表达，强调核心地位。",
+                  "of the US and China technology race限定竞争双方和领域。",
+                  "句子把芯片与人工智能、军事和经济竞争力相联系。",
+                  "可用于论述关键技术为何具有战略与经济双重意义。"
+                ],
+                "translation": "半导体处于美中科技竞争的中心。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-23",
       "status": "ready",
@@ -2233,468 +2591,6 @@ window.BRIEFING_DATA = {
                   "该句可用于论证尊重文化与保障医疗安全并行。"
                 ],
                 "translation": "他主张的不是驳斥这些信仰，而是推动各方合作。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦 Copilot 在 Xcode 与安全审查中的新能力，以及 OpenAI 与电信网络的实时翻译落地；配额、地区和费用以官方页面为准。",
-        "updates": [
-          {
-            "event": "GitHub Copilot 正式进入 Xcode",
-            "summary": "GitHub 宣布 Copilot 在 Xcode 27.3 中正式可用，可直接通过 Xcode 内置 Coding Intelligence 完成写代码、探索代码库和跨文件修改；原有独立 Xcode 扩展仍保留。",
-            "howTo": "升级至 Xcode 27.3，在 Xcode > Settings > Intelligence 中配置 GitHub Copilot；也可继续使用 GitHub Copilot for Xcode 独立扩展。",
-            "impact": "学生可在 macOS 的原生 Xcode 工作流中解释项目、生成代码并跨文件改动，适合课程或竞赛中的 Swift/iOS 开发；提交前仍需运行测试并逐段审查变更。",
-            "free": "官方称所有 Copilot plans 均受支持；具体套餐是否免费、地区、配额、额度消耗和额度重置规则官方未统一说明。",
-            "category": "GitHub Copilot 集成更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-16",
-              "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
-            }
-          },
-          {
-            "event": "GitHub 代码扫描告警可批量交给 Agentic Autofix",
-            "summary": "GitHub REST API 新增将同一仓库最多 25 条代码扫描告警一次性分配给 agentic autofix 的能力，提交后可队列化生成修复会话。",
-            "howTo": "仓库启用 agentic autofix 后，向 POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes 发送含 alert_numbers 数组的请求；调用者需要仓库写权限和代码扫描告警管理权限。",
-            "impact": "学生维护课程或开源仓库时，可批量把同仓库告警交给 Copilot 生成修复草案，再逐条核对代码、权限和测试结果。",
-            "free": "官方明确面向 GitHub Code Security 和 GitHub Advanced Security 客户，限 GitHub Enterprise Cloud（含数据驻留），不支持 Enterprise Server；价格、配额和地区官方未说明。",
-            "category": "GitHub 安全代理更新",
-            "source": {
-              "name": "GitHub Changelog",
-              "published": "2026-12-16",
-              "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
-            }
-          },
-          {
-            "event": "Deutsche Telekom 将实时翻译嵌入电话网络",
-            "summary": "Deutsche Telekom 使用 OpenAI 模型、Codex 和现有网络能力推出 Magenta AI Assistant 的实时通话翻译；该服务于 2026 年 12 月上线，无需额外应用或专用手机。",
-            "howTo": "在支持 Magenta AI Assistant 的德电网络或设备中发起或接听电话，并选择实时翻译；具体国家、设备和操作入口官方未在该页面统一列出。",
-            "impact": "学生可设想跨语言看病、求职、旅行和紧急求助场景，并用于练习口语表达、术语核对和对跨语言沟通的风险评估。",
-            "free": "官方未说明免费使用范围、地区、设备资格、通话分钟数、月度配额或价格。",
-            "category": "OpenAI 电信应用更新",
-            "source": {
-              "name": "OpenAI 官方案例",
-              "published": "2026-12-16",
-              "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free 每月补全与基础入口",
-            "summary": "GitHub 官方套餐页提供 Copilot Free，列出每月 2,000 次代码补全和 CLI、agent mode 等基础入口。",
-            "howTo": "登录 GitHub，在 GitHub Copilot 页面选择 Free，并在支持的编辑器或 github.com 中使用。可在 Copilot 账户页面查看剩余用量。",
-            "impact": "适合课程项目代码补全、调试、解释代码和小型代理任务；需要云端审查或高级模型时先核对套餐限制。",
-            "free": "官方明确为 $0/月、每月 2,000 次补全且无需信用卡；聊天、agent 配额、地区和账户资格官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack 学生权益",
-            "summary": "经 GitHub Education 审核的学生可领取开发工具、云资源、学习课程和合作伙伴权益。",
-            "howTo": "登录 GitHub Education，提交学校与身份信息申请 Student Developer Pack；审核通过后逐项领取合作伙伴产品或教育权益。",
-            "impact": "适合课程项目、作品集、云部署、竞赛与开发认证准备；每项服务可能有独立资格和额度。",
-            "free": "官方说明面向经审核的学生；具体地区、学校资格、额度、有效期和审核要求官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Hugging Face 免费 Hub 与 ZeroGPU",
-            "summary": "Hugging Face 官方定价页提供免费 Hub 共享入口，并列出免费 ZeroGPU 计算与公开模型、数据集和 Spaces。",
-            "howTo": "注册 Hugging Face 账号，在 Spaces 中创建公开应用或运行支持 ZeroGPU 的项目；按官方文档确认框架、排队和运行限制。",
-            "impact": "适合复现开源模型、制作课程演示、共享数据集或运行文本、图像和多模态小实验。",
-            "free": "官方列出免费 Hub 与 ZeroGPU；具体配额、排队、单次时长、地区和额度重置规则官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "Hugging Face 官方定价页",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
-            }
-          },
-          {
-            "event": "Google Colab 免费云端 Notebook",
-            "summary": "Google Colab 提供可在浏览器中运行 Python 和共享 Notebook 的免费入口，适合数据分析、机器学习和课程复现。",
-            "howTo": "登录 Google 账号并访问 Colab，打开或上传 Notebook，选择运行时后执行代码；可挂载 Google Drive 保存与分享项目。",
-            "impact": "适合无需本地配置即可完成数据清洗、统计分析、模型训练、图表绘制和作业演示。",
-            "free": "官方提供免费入口；具体免费算力型号、配额、会话时长、地区和每日额度官方未统一说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Google Colab 官方入口",
-              "published": "官方未说明",
-              "url": "https://colab.research.google.com/signup"
-            }
-          },
-          {
-            "event": "Kaggle 免费 Notebook 与公开数据",
-            "summary": "Kaggle 官方提供免费云端 Notebook、公开数据集、代码共享和机器学习竞赛入口。",
-            "howTo": "登录 Kaggle，进入 Code 创建或复制 Notebook，挂载公开数据集并运行 Python 或 R 代码。",
-            "impact": "适合数据分析作业、机器学习实验、公开数据复现和竞赛准备；可保存并分享可复现项目。",
-            "free": "官方提供免费入口并列出 Notebook 算力选项；精确 GPU、会话时长、配额、地区和额度规则官方未统一说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Kaggle 官方 Notebooks 页面",
-              "published": "官方未说明",
-              "url": "https://www.kaggle.com/code"
-            }
-          },
-          {
-            "event": "Gemini API 免费开发者等级",
-            "summary": "Google 官方文档说明 Gemini Developer API 的 Free 等级可在未付费项目或免费试用中使用，并按 RPM、TPM、RPD 限流。",
-            "howTo": "登录 Google AI Studio，创建 API key 和项目，查看当前模型的 active rate limits，再按官方文档调用 Gemini API。",
-            "impact": "适合课程原型、摘要、翻译和小型应用验证；开发前应读取账号显示的实时配额并处理 429 限流。",
-            "free": "官方明确存在 Free 等级；具体模型 RPM、TPM、RPD、地区资格和配额重置以账号页面实时显示为准。",
-            "category": "new-user API credits",
-            "source": {
-              "name": "Google Gemini API 官方文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-            "source": "The Guardian",
-            "published": "2026-12-16",
-            "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-            "readingTime": 8,
-            "topic": "society and international politics",
-            "summary": "文章围绕一份被反复搁置的联合国专家报告展开：英国外交官要求尽快公开报告对苏丹内战、阿联酋、反政府武装及联合国停飞制裁的认定。报道先引用报告声称阿联酋违反武器禁运、为快速支援部队提供武装和雇佣军，并指出埃尔法舍陷落后发生的大规模杀戮与性暴力。随后文章转向外交博弈，说明报告的公开会影响前阿联酋外长娜赛贝竞选联合国秘书长；英、美、俄等安理会成员的立场使候选人争议和机构僵局相互交织。结论并非简单证实各方主张，而是揭示人权证据、武器调查、盟友关系和高层任命如何形成相互牵制的政治结构。",
-            "reason": [
-              "主题涉及国际组织、武装冲突、外交任命与人权，符合考研英语的社会和国际政治议题。",
-              "文章采用问题提出—证据陈述—外交影响—机构规则—争议总结的递进结构，适合训练主旨和论证关系。",
-              "阅读理解可考查报告延迟的原因、雇佣军路线、英方立场及秘书长候选人争议之间的因果链。",
-              "词汇覆盖entrenched、instrumental、successor、straw poll、caretaker等抽象表达与外交术语。",
-              "写作可借鉴用调查数据与具体程序并置，既展示事实分量，也解释外交选择如何重塑公共判断。"
-            ],
-            "vocabulary": [
-              {
-                "word": "embargo",
-                "phonetic": "/ɛmˈbɑːrɡəʊ/",
-                "part": "n.",
-                "translation": "禁运；贸易限制"
-              },
-              {
-                "word": "in defiance of",
-                "phonetic": "/ɪn dɪˈfaɪəns əv/",
-                "part": "prep. phrase",
-                "translation": "不顾；违抗"
-              },
-              {
-                "word": "entrenched",
-                "phonetic": "/ɪnˈtrentʃt/",
-                "part": "adj.",
-                "translation": "根深蒂固的；盘踞的"
-              },
-              {
-                "word": "impede",
-                "phonetic": "/ɪmˈpiːd/",
-                "part": "v.",
-                "translation": "阻碍；妨碍"
-              },
-              {
-                "word": "instrumental",
-                "phonetic": "/ˌɪnstrəˈmentl/",
-                "part": "adj.",
-                "translation": "起重要作用的"
-              },
-              {
-                "word": "denial",
-                "phonetic": "/dɪˈnaɪəl/",
-                "part": "n.",
-                "translation": "否认；拒绝承认"
-              },
-              {
-                "word": "straw poll",
-                "phonetic": "/strɔː pəʊl/",
-                "part": "n.",
-                "translation": "非正式投票；摸底投票"
-              },
-              {
-                "word": "caretaker",
-                "phonetic": "/ˈkeəteɪkə(r)/",
-                "part": "n./adj.",
-                "translation": "临时代理人；过渡的"
-              },
-              {
-                "word": "frontrunner",
-                "phonetic": "/ˈfrʌnˌrʌnə(r)/",
-                "part": "n.",
-                "translation": "领跑者；最有力候选人"
-              },
-              {
-                "word": "stalemate",
-                "phonetic": "/ˈsteɪlmeɪt/",
-                "part": "n.",
-                "translation": "僵局；僵持状态"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces.",
-                "analysis": [
-                  "句子主干是 The report was completed and contains accounts。",
-                  "completed in August为过去分词作状语，交代报告完成时间。",
-                  "accounts of...是名词性搭配，限定报告包含的具体证据内容。",
-                  "and连接完成状态与报告内涵，体现调查事实与所涉暴行的并列关系。"
-                ],
-                "translation": "报告已于八月完成，其中包含有权威性的描述，说明阿联酋支持的快速支援部队所实施的暴行。"
-              },
-              {
-                "original": "The report’s publication has twice been delayed due to objections from Bahrain, a close ally of the UAE.",
-                "analysis": [
-                  "句子主干是 The report’s publication has twice been delayed。",
-                  "due to objections from Bahrain说明两次延期的直接原因。",
-                  "a close ally of the UAE是Bahrain的同位语，补充盟友关系。",
-                  "现在完成时强调过去两次行动对当前出版进程的持续影响。"
-                ],
-                "translation": "由于阿联酋的亲密盟友巴林提出反对，该报告的发布已两次被推迟。"
-              },
-              {
-                "original": "If the UK continues to object, the UN will have to appoint an alternative candidate or defer the appointment for months.",
-                "analysis": [
-                  "句首If引导真实或假设条件从句。",
-                  "主句主干是 the UN will have to appoint an alternative candidate or defer the appointment。",
-                  "or连接两种并列后果，体现选择范围。",
-                  "句中用外交否决条件推导机构结果，是典型的if–will因果结构。"
-                ],
-                "translation": "如果英国继续反对，联合国将不得不任命另一位候选人，或将任命推迟数月。"
-              }
-            ]
-          },
-          {
-            "title": "Britain’s tap water is overwhelmingly safe. So why are some people worried?",
-            "source": "BBC News",
-            "published": "2026-12-17",
-            "url": "https://www.bbc.co.uk/news/articles/cke89rm31487o",
-            "readingTime": 9,
-            "topic": "health and environment",
-            "summary": "文章提出一个表面矛盾：英国官方统计表明约99.97%的饮用水样本合格，监管机构和水务专家也普遍认为供水质量很高，但公众对自来水的信任仍在下降，瓶装水消费持续上升。报道先以Brixham的隐孢子虫污染为例，说明罕见事故如何产生长期恐惧，再通过供水处理流程、实验室检测、国际比较和消费者调查解释科学安全、现实风险与公众感受并不完全同步。文章没有否认个别故障，而是区分系统总体可靠性与局部事件造成的心理影响，最终强调透明沟通、事故问责和信任修复的重要性。",
-            "reason": [
-              "主题属于健康、环境与公共政策，贴合考研英语常考的公共风险和生活安全议题。",
-              "文章以个案和质疑引入，再由数据、流程、专家意见与调查形成解释，适合训练现象—原因—解决结构。",
-              "阅读理解可考查统计数据与公众信任的差异、Brixham污染的影响以及科学管理方法。",
-              "词汇覆盖overwhelmingly、parasite、contamination、pathogen、confidence等抽象与科技表达。",
-              "写作可借鉴用反问句提出矛盾，再用局部数据和跨国比较避免绝对化结论。"
-            ],
-            "vocabulary": [
-              {
-                "word": "overwhelmingly",
-                "phonetic": "/ˌəʊvəˈwelmɪŋli/",
-                "part": "adv.",
-                "translation": "压倒性地；绝大多数地"
-              },
-              {
-                "word": "cryptosporidium",
-                "phonetic": "/ˌkrɪptəspɔːˈrɪdiəm/",
-                "part": "n.",
-                "translation": "隐孢子虫（一种寄生虫）"
-              },
-              {
-                "word": "contamination",
-                "phonetic": "/kənˌtæmɪˈneɪʃn/",
-                "part": "n.",
-                "translation": "污染；受污染"
-              },
-              {
-                "word": "disinfection",
-                "phonetic": "/ˌdɪsɪnˈfekʃn/",
-                "part": "n.",
-                "translation": "消毒；杀菌"
-              },
-              {
-                "word": "coagulant",
-                "phonetic": "/kəʊˈægjələnt/",
-                "part": "n.",
-                "translation": "凝结剂；促凝剂"
-              },
-              {
-                "word": "pathogen",
-                "phonetic": "/ˈpæθədʒən/",
-                "part": "n.",
-                "translation": "病原体"
-              },
-              {
-                "word": "confidence",
-                "phonetic": "/ˈkɒnfɪdəns/",
-                "part": "n.",
-                "translation": "信心；可信度"
-              },
-              {
-                "word": "justification",
-                "phonetic": "/ˌdʒʌstɪfɪˈkeɪʃn/",
-                "part": "n.",
-                "translation": "理由；正当理由"
-              },
-              {
-                "word": "perception",
-                "phonetic": "/pəˈsepʃn/",
-                "part": "n.",
-                "translation": "看法；感知"
-              },
-              {
-                "word": "uneasy",
-                "phonetic": "/ʌnˈiːzi/",
-                "part": "adj.",
-                "translation": "不安的；不放心的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "What happened in Brixham was so shocking partly because it was so unusual.",
-                "analysis": [
-                  "句子主干是 What happened was shocking。",
-                  "What happened in Brixham是主语从句，概括前文污染事故。",
-                  "partly because引出部分原因，避免把结论绝对化。",
-                  "句中将事故强度和罕见性联系，解释公众反应为何比常规数据更有冲击力。"
-                ],
-                "translation": "Brixham发生的事情之所以如此令人震惊，部分原因在于它非常罕见。"
-              },
-              {
-                "original": "The gap between the scientific data and public perception raises important questions.",
-                "analysis": [
-                  "句子主干是 The gap raises questions。",
-                  "between the scientific data and public perception是介词短语，指出两个领域的差距。",
-                  "raises重要表示提出问题而非解决问题。",
-                  "句子承上启下，从事故叙述转入公众信任与风险沟通分析。"
-                ],
-                "translation": "科学数据与公众认知之间的差距引发了重要问题。"
-              },
-              {
-                "original": "If we change pH levels and add certain chemicals, then we can clean this water up.",
-                "analysis": [
-                  "If引导条件从句，说明改变酸碱度和投放化学品。",
-                  "主句主干是 we can clean this water up。",
-                  "then强化条件与结果之间的直接逻辑。",
-                  "句中使用可读的操作步骤解释复杂净水过程，是典型的process语料。"
-                ],
-                "translation": "如果我们改变酸碱度并添加某些化学物质，就能净化这些水。"
-              }
-            ]
-          },
-          {
-            "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-            "source": "NPR",
-            "published": "2026-12-16",
-            "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-            "readingTime": 8,
-            "topic": "society and politics",
-            "summary": "文章报道美国民权组织对联邦选举机构提起诉讼，指控政府在没有说明理由的情况下移除20种语言的全国选民登记表和其他投票资源，使归化公民获得英文以外的投票信息更困难。报道将该变化与2025年将英语定为官方语言的行政命令，以及2026年司法部要求各机构削减非法或非必要的多语言援助计划相连接，但也说明行政命令本身未要求删除其他语言文档。文章重点考察程序合法性、机构成员空缺和法定使命，指出争议并非只涉及语言偏好，而是政策改变是否遵守法规、是否歧视特定族裔和是否损害公民参与。",
-            "reason": [
-              "主题涉及投票权、语言政策、行政程序和少数群体，符合社会与政治类考研英语阅读。",
-              "文章先陈述诉讼，再追溯行政令、DOJ指示和机构法定职责，适合训练因果链与证据组织。",
-              "阅读理解可考查表单何时被移除、行政令是否要求删除、民权组织的法律依据及机构权限。",
-              "词汇覆盖multilingual、discriminated、proficiency、national origin、removals等抽象政治与法律表达。",
-              "写作可借鉴区分直接政策依据与间接舆论解释，避免把未说明的动机当作已证事实。"
-            ],
-            "vocabulary": [
-              {
-                "word": "multilingual",
-                "phonetic": "/ˌmʌltiˈlɪŋgwəl/",
-                "part": "adj.",
-                "translation": "多语言的"
-              },
-              {
-                "word": "discriminate",
-                "phonetic": "/dɪˈskrɪməneɪt/",
-                "part": "v.",
-                "translation": "歧视；区别对待"
-              },
-              {
-                "word": "proficiency",
-                "phonetic": "/prəˈfɪʃnsi/",
-                "part": "n.",
-                "translation": "熟练程度；能力"
-              },
-              {
-                "word": "national origin",
-                "phonetic": "/ˈnæʃnəl ˈɒrɪdʒɪn/",
-                "part": "n.",
-                "translation": "民族出身；原籍国"
-              },
-              {
-                "word": "legal challenge",
-                "phonetic": "/ˈliːgl ˈtʃælɪndʒ/",
-                "part": "n.",
-                "translation": "法律诉讼；司法挑战"
-              },
-              {
-                "word": "remove",
-                "phonetic": "/rɪˈmuːv/",
-                "part": "v.",
-                "translation": "移除；撤销"
-              },
-              {
-                "word": "authority",
-                "phonetic": "/ɔːˈθɒrəti/",
-                "part": "n.",
-                "translation": "权力；权限"
-              },
-              {
-                "word": "eligible voter",
-                "phonetic": "/ˈelɪdʒəbl ˈvəʊtə(r)/",
-                "part": "n.",
-                "translation": "符合资格的选民"
-              },
-              {
-                "word": "bipartisan",
-                "phonetic": "/baɪˈpɑːtɪzæn/",
-                "part": "adj.",
-                "translation": "两党参与的；跨党派的"
-              },
-              {
-                "word": "accessible",
-                "phonetic": "/əkˈsesəbl/",
-                "part": "adj.",
-                "translation": "可获得的；易使用的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The Trump administration has illegally cut off public access to multilingual federal voter registration forms.",
-                "analysis": [
-                  "句子主干是 The administration has cut off access。",
-                  "illegally是方式状语，直接表达民权组织的法律判断。",
-                  "to forms是介词短语，说明access的对象。",
-                  "本句是诉讼主张而非中性事实，应注意报道中随后引用机构和反对意见。"
-                ],
-                "translation": "民权组织声称，特朗普政府非法切断了公众获取多语言联邦选民登记表的渠道。"
-              },
-              {
-                "original": "Those changes did not follow proper procedures and discriminated against naturalized U.S. citizens.",
-                "analysis": [
-                  "句子主干是 Those changes did not follow procedures and discriminated。",
-                  "did not ... and...并列否定程序和歧视两个判断。",
-                  "against naturalized U.S. citizens限定歧视对象。",
-                  "句中把制度程序与权益影响并列，是法律论证常见结构。"
-                ],
-                "translation": "诉讼认为，这些变更既没有遵循适当程序，也歧视了归化后的美国公民。"
-              },
-              {
-                "original": "Providing language assistance to eligible voters has been part of the EAC’s mission from the beginning.",
-                "analysis": [
-                  "句子主干是 Providing language assistance has been part of the mission。",
-                  "Providing language assistance是动名词短语作主语。",
-                  "to eligible voters限定援助对象。",
-                  "from the beginning强调机构职责具有历史连续性，支持被告方的长期使命论证。"
-                ],
-                "translation": "从一开始，为符合资格的选民提供语言帮助就一直是选举援助委员会使命的一部分。"
               }
             ]
           }
