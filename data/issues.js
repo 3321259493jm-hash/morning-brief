@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-25T10:58:40+08:00",
+  "updatedAt": "2026-12-26T10:51:17+08:00",
   "issues": [
+    {
+      "date": "2026-12-26",
+      "status": "ready",
+      "ai": {
+        "intro": "今日更新聚焦 JetBrains 自动化、可编辑动画预览与金融研究能力；免费额度、地区和资格以官方实时页面为准。",
+        "updates": [
+          {
+            "event": "GitHub Copilot for JetBrains 增强自动化与远程会话",
+            "summary": "GitHub 在 Copilot for JetBrains 中增加 cron 定时触发、停止运行、远程双向会话、MCP elicitation 响应和工具请求反馈，并改善内联聊天与键盘操作体验。",
+            "howTo": "安装最新版 JetBrains Copilot 插件，在 Copilot agent 的 Automations 中配置 cron trigger；远程环境允许时，可在本机或远程环境创建并恢复共享会话。",
+            "impact": "学生可定时运行代码检查、测试或文档生成，并在 IDE 与远程主机间继续同一任务；执行工具调用前应先核对命令、目录和审批设置。",
+            "free": "官方未说明该更新是否另增免费额度、地区资格、账号层级或期限；是否可用取决于 Copilot 计划和组织策略。",
+            "category": "GitHub Copilot 更新",
+            "source": {
+              "name": "GitHub 官方 Changelog",
+              "published": "2026-12-24",
+              "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+            }
+          },
+          {
+            "event": "OpenAI 展示 GPT-Ada 的可编辑动画工作流",
+            "summary": "OpenAI 的“Animating worlds”展示 GPT-Ada 为角色、环境、材质、灯光、镜头和动作编写代码，并让艺术家独立编辑场景元素以持续迭代。",
+            "howTo": "访问官方演示查看作品与代码片段；只有通过 OpenAI Voyager 获选的公司或研究组织才能获得更早访问，普通学生账号暂无公开入口。",
+            "impact": "学生可借鉴把创作拆成角色、环境、动作、灯光和镜头等独立模块，再用现有三维或视频工具迭代；需核验素材版权、许可和生成结果。",
+            "free": "官方未说明公开可用性、费用、配额、地区或期限；演示明确说明这些能力通过 Voyager 向获选公司和研究组织提供。",
+            "category": "OpenAI 创作预览",
+            "source": {
+              "name": "OpenAI 官方公告",
+              "published": "2026-12-23",
+              "url": "https://openai.com/index/animating-worlds/"
+            }
+          },
+          {
+            "event": "ChatGPT for Financial Services 新增 Astra 与金融搜索",
+            "summary": "OpenAI 为金融服务版 ChatGPT 增强 GPT-6.3 Astra 的财务推理、公司筛选和财务文档搜索，并接入 LSEG 共识估值和 Grata 私企数据。",
+            "howTo": "面向金融机构的产品入口需联系销售或使用客户提供的环境；在可用环境中搜索财报、研报或交易材料，并逐条核对原始披露。",
+            "impact": "金融和会计方向学生可练习跨年报、电话会议纪要和估值资料的证据整理；不能把内部评测或汇总结论直接当作独立审计结果。",
+            "free": "官方未说明个人免费额度、地区、试用期限或学生资格；页面要求销售联系，具体费用需以客户方案为准。",
+            "category": "ChatGPT 金融能力",
+            "source": {
+              "name": "OpenAI 官方公告",
+              "published": "2026-12-22",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "ChatGPT Free",
+            "summary": "ChatGPT 官方将 Free 标注为每月0美元，提供网页、iOS 和 Android 上的日常文本、上传、图像、语音、深度研究和 Codex 访问入口。",
+            "howTo": "打开 chatgpt.com 注册或登录，选择 Free；功能页面会按实时状态显示模型或工具的限制。",
+            "impact": "适合英文改写、阅读提纲、代码解释、题目复盘和小型原型；上传资料前应确认隐私与版权。",
+            "free": "官方价格为0美元/月；上传、图像、语音、深度研究、Codex 和上下文均标注有限，精确配额、地区和入口官方未统一说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "OpenAI ChatGPT 官方定价",
+              "published": "官方未说明",
+              "url": "https://chatgpt.com/pricing/"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub Copilot Free 提供每月2,000次代码补全、有限聊天与代理使用，并提供部分 Copilot Fusion 和模型入口，无需信用卡。",
+            "howTo": "登录 GitHub，在 Copilot plans 选择 Free，再在 VS Code、GitHub 或支持的 IDE 中登录使用。",
+            "impact": "适合课程作业、代码解释、测试草稿和小项目调试；聊天、代理和高级模型可能消耗实时 AI Credits。",
+            "free": "官方标注$0且每月2,000次补全；精确聊天、代理配额、地区和组织策略以实时页面和文档为准。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Claude Free",
+            "summary": "Anthropic Claude 官方提供免费层，支持网页、桌面和移动端聊天，以及有限的文件、搜索、记忆和代码运行能力。",
+            "howTo": "在 claude.ai 登录免费账号；使用时按页面提示查看约5小时或每周的动态用量限制。",
+            "impact": "适合论文提纲、英文润色、代码解释、资料整理和快速研究；高负载模型或长文档可能更快消耗周用量。",
+            "free": "官方标注$0、免费供所有人使用，但精确配额随模型与内容长度动态变化；地区资格和截止日期官方未统一说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Claude 官方定价",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "Hugging Face 免费计算与公共仓库",
+            "summary": "Hugging Face 公开提供免费 CPU Spaces、免费 ZeroGPU 共享算力、模型与数据集托管入口，并支持通过免费账号探索开源机器学习资源。",
+            "howTo": "注册账号，在 Spaces 找到免费 CPU 或 ZeroGPU Demo，或直接浏览和下载公开模型、数据集；按单个项目的运行说明启动。",
+            "impact": "适合演示小型模型、运行课程原型、分享数据集、复现开源实验；实际排队、显存和运行时长受实时额度限制。",
+            "free": "官方列出免费 CPU Basic、免费 ZeroGPU 和公开 Hub 功能；精确队列、地区、配额与重新分配规则官方未说明。",
+            "category": "长期免费工具与算力",
+            "source": {
+              "name": "Hugging Face 官方定价",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 面向合格在读学生提供 Copilot、Codespaces、认证学习与合作工具的教育体验，需完成学生身份验证。",
+            "howTo": "登录 GitHub，在 education.github.com/pack 提交在读证明并等待审核，然后逐项领取页面中的 Experience 和合作权益。",
+            "impact": "适合课程项目、开源协作、云环境练习、代码助理和认证考试准备；各合作服务仍有独立资格和额度。",
+            "free": "福利面向合格学生；具体额度、地区、期限、信用卡要求和续期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "DeepSeek-V3.2 开源权重",
+            "summary": "DeepSeek 官方 Hugging Face 仓库提供 DeepSeek-V3.2 权重与相关运行资料，并标注可下载用于推理、微调和研究的开源模型。",
+            "howTo": "打开官方模型卡阅读许可、依赖和运行说明，再按仓库步骤下载权重或通过兼容平台运行。",
+            "impact": "适合本地推理、课程原型、模型微调、离线研究和工具调用实验；需自行准备硬件并核算部署成本。",
+            "free": "权重可免费下载；账号、地区、下载配额、硬件和推理费用官方未统一说明。",
+            "category": "开源模型权重",
+            "source": {
+              "name": "Hugging Face DeepSeek 官方模型卡",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+            "source": "BBC",
+            "published": "2026-12-26",
+            "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o",
+            "readingTime": "8分钟",
+            "topic": "economics and tourism",
+            "summary": "文章报道加拿大安大略省希望通过新建高端赌场，将尼亚加拉瀑布从白天短停景点变成可与拉斯维加斯竞争的四季旅游目的地。报道列出至少C$15亿元建设成本、C$1亿元竞标费、9.75%的博彩税，以及竞标截止日延至1月29日等具体条件。文章随后指出在线博彩正在侵蚀实体赌场收入：尼亚加拉现有赌场同比净收入下降4.6%，拉斯维加斯旅游人数也下降约7.5%，使项目面临需求和盈利双重风险。市长和专家则要求政府先开展公众咨询，因为税收已较高峰下降30%，失败可能伤及城市财政。全文通过项目愿景、投资条件、行业趋势和地方风险形成递进论证，结论是该赌注并非只取决于游客流量，也取决于税负、公共接受度和不断变化的娱乐消费。",
+            "reason": [
+              "主题涉及旅游投资、地方财政和在线博彩冲击，贴合考研英语经济、产业转型与公共治理命题。",
+              "文章采用“愿景—成本—行业数据—地方反对—不确定结论”的清晰时间和逻辑结构。",
+              "可练习数字题、因果题、主旨概括、态度推断和政府政策利弊分析。",
+              "词汇覆盖anchor、foot traffic、tax burden、brick-and-mortar和seasonal cycle等行业表达。",
+              "写作可借鉴以具体成本、数据和利益相关者声音支撑一个政策是否可行的论证。"
+            ],
+            "vocabulary": [
+              {
+                "word": "natural wonder",
+                "phonetic": "/ˈnætʃrəl ˈwʌndə(r)/",
+                "part": "n.",
+                "translation": "自然奇观"
+              },
+              {
+                "word": "destination",
+                "phonetic": "/ˌdestɪˈneɪʃn/",
+                "part": "n.",
+                "translation": "目的地"
+              },
+              {
+                "word": "entrance fee",
+                "phonetic": "/ˈentrəns fiː/",
+                "part": "n.",
+                "translation": "入场费；竞标门槛费"
+              },
+              {
+                "word": "brick-and-mortar",
+                "phonetic": "/ˌbrɪk ən ˈmɔːtə(r)/",
+                "part": "adj.",
+                "translation": "实体店/实体场所的"
+              },
+              {
+                "word": "tax burden",
+                "phonetic": "/tæks ˈbɜːdn/",
+                "part": "n.",
+                "translation": "税负"
+              },
+              {
+                "word": "anchor piece",
+                "phonetic": "/ˈæŋkə piːs/",
+                "part": "n.",
+                "translation": "核心项目；引爆项目"
+              },
+              {
+                "word": "seasonal cycle",
+                "phonetic": "/ˈsiːzənl ˈsaɪkl/",
+                "part": "n.",
+                "translation": "季节性周期"
+              },
+              {
+                "word": "foot traffic",
+                "phonetic": "/fʊt ˈtræfɪk/",
+                "part": "n.",
+                "translation": "客流量"
+              },
+              {
+                "word": "uphill battle",
+                "phonetic": "/ˌʌphɪl ˈbætl/",
+                "part": "n.",
+                "translation": "艰难斗争"
+              },
+              {
+                "word": "public consultation",
+                "phonetic": "/ˌpʌblɪk ˌkɒnsəlˈteɪʃn/",
+                "part": "n.",
+                "translation": "公众咨询"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "But Doug Ford, the leader of the Canadian province of Ontario, thinks it can be even more.",
+                "analysis": [
+                  "句子主干是Doug Ford thinks it can be even more。",
+                  "But表示转折，把景点现状与政府雄心相对照。",
+                  "定语the leader of...补充Doug Ford的身份。",
+                  "it指代尼亚加拉地区的旅游潜力。",
+                  "even more构成发展目标的递进表达。"
+                ],
+                "translation": "但加拿大安大略省领导人道格·福特认为尼亚加拉瀑布还可以发挥更大潜力。"
+              },
+              {
+                "original": "It remains to be seen if any of these big fish will bite, as online gambling eats into the profits of brick-and-mortar casinos.",
+                "analysis": [
+                  "主干是It remains to be seen加whether从句。",
+                  "if引导的宾语从句回答是否会有投资者竞标。",
+                  "big fish是形象化比喻，指大型赌场运营商。",
+                  "as引导原因状语，说明实体赌场面临线上竞争。",
+                  "整体形成“未确定投资意愿—线上博彩侵蚀利润”的逻辑。"
+                ],
+                "translation": "由于网络赌博正在蚀刻实体赌场的利润，这些大玩家是否会参与竞标仍有待观察。"
+              },
+              {
+                "original": "The economy is very different, and people are struggling more than they used to be.",
+                "analysis": [
+                  "句子由and连接两个并列分句。",
+                  "different为省略比较，强调经济环境发生变化。",
+                  "more than they used to be构成过去与现在的对比。",
+                  "这是引用证据，表达市长对项目风险的担忧。",
+                  "可用于论证政策制定应考虑居民实际承受能力。"
+                ],
+                "translation": "如今经济状况非常不同，人们比过去承受了更大的压力。"
+              }
+            ]
+          },
+          {
+            "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+            "source": "The Guardian",
+            "published": "2026-12-24",
+            "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+            "readingTime": "7分钟",
+            "topic": "economics and energy",
+            "summary": "文章根据各公司已公布的前三季度净收入和第四季度预测，估计八家西方石油公司2026年合计利润可能达到2180亿美元，远高于2025年的1040亿美元。核心原因是伊朗战争造成的能源供给中断：布伦特原油峰值曾超过每桶138美元，全年均价约96美元，天然气和成品油价格亦显著上涨。文章逐一列出埃克森、美孚、壳牌、Equinor等公司的利润预测，并引用市场分析师说明此轮盈利可能接近2022年俄乌冲突后的高点，但更近期油价回落。结论并非简单把收益归因于通胀，而强调冲突、供应中断、商品市场和投资者预期共同塑造巨额利润；同时文章指出沙特阿美也可能获利，但因绕行霍尔木兹海峡等成本承压。全文结构是设定预测、追溯原因、比较企业、解释反向风险和展望下阶段。",
+            "reason": [
+              "主题属于能源、通胀、企业利润与地缘政治，适合考研英语经济与国际形势类阅读。",
+              "文章采用“预测数字—产业原因—逐企比较—风险与展望”的新闻议论文结构。",
+              "可练习数字对应、因果关系、主旨概括、态度推断和趋势预测题。",
+              "词汇覆盖windfall、disruption、benchmark、commodity和supply and demand等经济表达。",
+              "写作可借鉴用数据、第三方分析和不确定性限定共同说明复杂经济现象。"
+            ],
+            "vocabulary": [
+              {
+                "word": "profit",
+                "phonetic": "/ˈprɒfɪt/",
+                "part": "n.",
+                "translation": "利润"
+              },
+              {
+                "word": "windfall",
+                "phonetic": "/ˈwɪndfɔːl/",
+                "part": "n.",
+                "translation": "意外之财；暴利"
+              },
+              {
+                "word": "disruption",
+                "phonetic": "/dɪsˈrʌpʃn/",
+                "part": "n.",
+                "translation": "中断；扰乱"
+              },
+              {
+                "word": "benchmark",
+                "phonetic": "/ˈbentʃmɑːk/",
+                "part": "n.",
+                "translation": "基准；参照指标"
+              },
+              {
+                "word": "forecast",
+                "phonetic": "/ˈfɔːkɑːst/",
+                "part": "n./v.",
+                "translation": "预测"
+              },
+              {
+                "word": "net income",
+                "phonetic": "/net ˈɪnkʌm/",
+                "part": "n.",
+                "translation": "净收入"
+              },
+              {
+                "word": "commodity",
+                "phonetic": "/kəˈmɒdəti/",
+                "part": "n.",
+                "translation": "商品；大宗商品"
+              },
+              {
+                "word": "geopolitical",
+                "phonetic": "/ˌdʒiːəpəˈlɪtɪkl/",
+                "part": "adj.",
+                "translation": "地缘政治的"
+              },
+              {
+                "word": "de-escalation",
+                "phonetic": "/diːˌeskəˈleɪʃn/",
+                "part": "n.",
+                "translation": "降级；缓和"
+              },
+              {
+                "word": "supply and demand",
+                "phonetic": "/səˈplaɪ ən dɪˈmɑːnd/",
+                "part": "n.",
+                "translation": "供求关系"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The Iran war caused the most severe disruption to global energy supplies in the history of the market.",
+                "analysis": [
+                  "句子主干是the war caused disruption。",
+                  "caused连接冲突与供给中断的因果关系。",
+                  "the most severe构成最高级修饰disruption。",
+                  "to global energy supplies说明受影响的具体领域。",
+                  "in the history of the market限定范围并强化程度。"
+                ],
+                "translation": "伊朗战争造成了市场历史上对全球能源供应最严重的中断。"
+              },
+              {
+                "original": "The near-record windfall for western oil companies was calculated using the published net income figures for the first three quarters.",
+                "analysis": [
+                  "主干是windfall was calculated。",
+                  "near-record修饰windfall，使用限定词避免绝对表述。",
+                  "for western oil companies说明受益主体。",
+                  "using引导方法状语，指出数据来源和计算方式。",
+                  "for the first three quarters限定核算期限。"
+                ],
+                "translation": "西方石油公司的近纪录意外暴利，是利用前三季度已公布的净收入数据计算得出的。"
+              },
+              {
+                "original": "Commodity prices are notoriously difficult to predict, with supply and demand influenced by geopolitical tensions and production decisions.",
+                "analysis": [
+                  "句子主干是commodity prices are difficult to predict。",
+                  "notoriously修饰difficult，强调长期不可预测性。",
+                  "with引导独立伴随结构，说明影响因素。",
+                  "supply and demand是被动影响的核心对象。",
+                  "geopolitical tensions和production decisions构成并列修饰语。"
+                ],
+                "translation": "大宗商品价格 notoriously 难以预测，因为供需会受到地缘政治紧张局势和生产决策的影响。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-25",
       "status": "ready",
@@ -2257,352 +2615,6 @@ window.BRIEFING_DATA = {
                   "句式适合将抽象财政压力落到地方个案数据。"
                 ],
                 "translation": "克里斯·丹尼尔斯说，该市原先设定的燃料预算为450万美元。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦 GitHub Copilot 新模型、移动端治理与工作流安全；配额、地区和套餐资格以官方页面为准。",
-        "updates": [
-          {
-            "event": "Gemini Helium 正式进入 GitHub Copilot",
-            "summary": "Google Gemini Helium 现已正式提供于 GitHub Copilot，适合多步工具调用和代理式编程；可在 Copilot 应用、CLI、VS Code及多个其他客户端的模型选择器中选择。",
-            "howTo": "在 GitHub Copilot 支持的客户端打开模型选择器并选择 Gemini Helium；可先用多步改动、终端任务或跨文件重构测试，若未显示需等待或确认组织策略。",
-            "impact": "学生可用它规划和执行较复杂的课程项目改动，比较不同模型的工具调用与补丁质量；提交前仍需运行测试并审查权限变更。",
-            "free": "官方列出可用于 Copilot Pro、Pro+、Max、Business 和 Enterprise，按 provider list pricing 的用量计费；年付 premium request 套餐不含该模型，免费额度、地区和精确配额官方未说明。",
-            "category": "Gemini / GitHub Copilot 模型更新",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-18",
-              "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
-            }
-          },
-          {
-            "event": "GitHub Mobile Copilot 获得独立企业策略",
-            "summary": "Copilot in GitHub Mobile 现在可由 enterprise AI controls 单独管理；管理员可在保留 GitHub.com 可用性的同时关闭移动端访问。",
-            "howTo": "Copilot Business 或 Enterprise 管理员进入 Enterprise 的 AI controls，找到 Copilot in the cloud 下的 GitHub Mobile 子策略并设置为关闭或启用。",
-            "impact": "学校或团队可按设备和工作场景限制移动端 AI，保留桌面端协作；不会改变用户在 GitHub.com 上的已授权策略。",
-            "free": "官方说明面向 Copilot Business 或 Enterprise 管理员；具体定价、地区、组织资格和配额官方未说明。",
-            "category": "GitHub Copilot 治理更新",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-18",
-              "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
-            }
-          },
-          {
-            "event": "GitHub Apps 支持 Actions workload federation",
-            "summary": "GitHub Apps 公测版 workload federation 可让受信任的 Actions 工作流用 OIDC 令牌换取短期安装令牌，减少私钥和静态 secret 的存储与轮换。",
-            "howTo": "组织管理员在 GitHub App 中创建 workload federation policy，限定仓库、工作流文件、分支和事件；工作流升级 actions/create-github-app-token 至 v3.5.0 或更高，并设置 id-token: write。",
-            "impact": "课程项目可用短期凭据访问组织资源，降低泄漏静态私钥的风险；迁移后应删除旧 secret，并用最小仓库与权限逐项验证。",
-            "free": "官方称为 public preview，并限制私有 GitHub Apps 与同组织工作流；价格、配额、地区和正式版期限官方未说明。",
-            "category": "GitHub Actions 安全更新",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-18",
-              "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "Copilot Free 每月补全与有限代理入口",
-            "summary": "GitHub Copilot Free 标价为 $0，并提供每月 2,000 次补全、有限聊天与代理使用以及 Copilot Fusion Standard。",
-            "howTo": "登录 GitHub 后在 Copilot 套餐页选择 Free，在 VS Code、CLI 或 github.com 等支持入口使用；在账户用量页面查看剩余额度。",
-            "impact": "适合课程项目代码补全、调试和代码解释；生成补丁仍需人工审查。",
-            "free": "官方明确为 $0、每月 2,000 次补全且无需信用卡；地区、聊天与代理配额和重置细节官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API Free 等级与实时限额",
-            "summary": "Gemini API 的免费等级按模型限制 RPM、TPM 和 RPD；配额与项目使用情况可在 Google AI Studio 查看。",
-            "howTo": "在 Google AI Studio 创建项目和 API key，在 Rate limits 页面核对具体模型限额，再按官方文档调用 Gemini API。",
-            "impact": "适合摘要、翻译和小型课程原型；应在代码中处理 429 限流，并确认当前模型配额。",
-            "free": "官方提供 Free 等级；精确 RPM、TPM、RPD、地区资格和模型配额由 AI Studio 实时限额或官方文档显示，官方未给统一固定数值。",
-            "category": "new-user API credits",
-            "source": {
-              "name": "Google Gemini API 官方文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          },
-          {
-            "event": "Hugging Face 免费 Hub 与 ZeroGPU",
-            "summary": "Hugging Face 官方定价页列出公开 Hub 仓库、免费 CPU/ZeroGPU Spaces 和免费推出的基础共享计算入口。",
-            "howTo": "注册 Hugging Face 账号，在 Spaces 创建公开应用或运行带 ZeroGPU 标签的项目，并按官方限制选择硬件。",
-            "impact": "适合复现开源模型、制作课程演示和共享数据集；可先免费验证，再决定是否升级或购买硬件。",
-            "free": "官方列出 ZeroGPU 为 $0；精确配额、排队、会话时长和地区官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "Hugging Face 官方定价页",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
-            }
-          },
-          {
-            "event": "Claude Free 网页、桌面与移动端",
-            "summary": "Claude Free 为 $0，可在网页、桌面和移动端进行有限聊天、网页搜索、文件创建、代码运行和应用连接。",
-            "howTo": "登录 claude.ai 或官方应用选择 Free，在聊天中上传资料或使用 Artifacts 完成阅读、改写和代码练习。",
-            "impact": "适合英语改写、资料梳理和编程入门；引用、敏感数据和结论仍需人工核验。",
-            "free": "官方标价为 $0，明确有每 5 小时和每周使用限制；精确配额、地区、年龄资格和重置规则官方未说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "Claude 官方定价页",
-              "published": "官方未说明",
-              "url": "https://claude.com/pricing"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 为经审核学生汇集开发工具、云资源、学习课程和合作伙伴权益。",
-            "howTo": "登录 GitHub Education 提交学校与学生身份，经审核后在 Pack 页面逐项领取合作伙伴优惠或课程资源。",
-            "impact": "适合课程项目、作品集、云部署和竞赛准备；可集中管理版本控制、开发环境与学习资源。",
-            "free": "官方面向经审核的学生；地区、学校资格、每项额度、有效期和审核要求官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Kimi K2.5 可下载开放权重",
-            "summary": "Moonshot AI 官方 Hugging Face 模型卡提供 Kimi-K2.5 权重、运行方式和 Modified MIT License。",
-            "howTo": "访问 moonshotai/Kimi-K2.5 模型卡下载权重或使用兼容推理库加载，部署前阅读 License 和硬件要求。",
-            "impact": "适合视觉理解、跨模态推理和 agent 工具实验；可在本地或托管环境比较推理与部署成本。",
-            "free": "官方提供可下载权重和 Modified MIT License；托管推理配额、地区、商用限制细节和硬件成本官方未统一说明。",
-            "category": "downloadable open model weights with clear license",
-            "source": {
-              "name": "Moonshot AI 官方 Hugging Face 模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/moonshotai/Kimi-K2.5"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-            "source": "BBC",
-            "published": "2026-12-18",
-            "url": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo",
-            "readingTime": 8,
-            "topic": "education, culture and gender",
-            "summary": "文章从一段 1971 年被重新传播的 BBC 采访切入：两名当时的中学生批评女性就业机会与职业声望不足，并直言要等长大后证明自己。报道随后追踪其中一位 Polly Weitzman 的职业轨迹，说明她从爱丁堡大学毕业后成为律师合伙人，并在公职通讯监管领域担任总法律顾问，2021年获 OBE；文章用她的回忆把个人成就与家庭、学校和时代支持联系起来。结构依次为旧访谈争议、个人职业发展、长期制度变化、当事人的当下反思。结论既肯定个人突破，也指出这段影像之所以引发共鸣，是因为男女职业机会不均的历史仍需在教育、家庭和公共机构中持续检视。",
-            "reason": [
-              "主题涉及性别、教育机会、职业身份和社会变迁，贴合考研英语的文化与社会议题。",
-              "文章以历史影像、个人履历和记者访谈递进，适合训练个案与制度意义的关系。",
-              "阅读理解可考查旧访谈语境、职业成就、OBE 意义、支持系统及“挑战现状”的含义。",
-              "词汇覆盖 status quo、inequality、career、public sector、glass ceiling 等抽象表达。",
-              "写作可借鉴用复古影像与最新成就形成跨度，再讨论个人努力与制度支持的相互作用。"
-            ],
-            "vocabulary": [
-              {
-                "word": "status quo",
-                "phonetic": "/ˌsteɪtəskwəʊ/",
-                "part": "n.",
-                "translation": "现状；既有秩序"
-              },
-              {
-                "word": "inequality",
-                "phonetic": "/ˌɪnɪˈkwɒləti/",
-                "part": "n.",
-                "translation": "不平等"
-              },
-              {
-                "word": "challenge",
-                "phonetic": "/ˈtʃælɪndʒ/",
-                "part": "v./n.",
-                "translation": "质疑；挑战"
-              },
-              {
-                "word": "public sector",
-                "phonetic": "/ˌpʌblɪk ˈsektə(r)/",
-                "part": "n.",
-                "translation": "公共部门"
-              },
-              {
-                "word": "appointed",
-                "phonetic": "/əˈpɔɪntɪd/",
-                "part": "adj./v.",
-                "translation": "被任命的；委任"
-              },
-              {
-                "word": "belief",
-                "phonetic": "/bɪˈliːf/",
-                "part": "n.",
-                "translation": "信念；信任"
-              },
-              {
-                "word": "glass ceiling",
-                "phonetic": "/ˌglɑːs ˈsiːlɪŋ/",
-                "part": "n.",
-                "translation": "职业晋升中的隐形障碍"
-              },
-              {
-                "word": "achieve",
-                "phonetic": "/əˈtʃiːv/",
-                "part": "v.",
-                "translation": "实现；取得成就"
-              },
-              {
-                "word": "corporate",
-                "phonetic": "/ˈkɔːpərət/",
-                "part": "adj.",
-                "translation": "公司的；企业的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "You always see these men telling you what the news is, I’ve never seen a lady.",
-                "analysis": [
-                  "主干是 You see men telling you...和 I’ve never seen a lady。",
-                  "always 与强调媒体中男性长期占据新闻话语位置。",
-                  "telling you what the news is是现在分词短语作宾语补足语。",
-                  "never seen与现在完成时表示至今未见女性出现在该位置。",
-                  "句子通过对比建立性别可见性与职业机会不均的具体例证。"
-                ],
-                "translation": "你总能看到这些男性告诉你新闻是什么，我却从未见过一位女性。"
-              },
-              {
-                "original": "If we were allowed to try, we would prove that we could do men’s jobs.",
-                "analysis": [
-                  "主句是 we would prove，if从句使用过去时间虚拟结构表示机会受限。",
-                  "were allowed强调当时缺乏尝试机会，而非能力不足。",
-                  "that从句说明“证明”的具体内容是能够胜任男性职业。",
-                  "if...would体现反事实逻辑，突出制度限制的因果作用。",
-                  "句式适合表达“去除障碍后才能检验潜能”的论点。"
-                ],
-                "translation": "如果允许我们尝试，我们会证明自己能胜任男性的工作。"
-              },
-              {
-                "original": "I’m proud of my legal and public policy career and hope that I’ve helped to challenge the status quo.",
-                "analysis": [
-                  "主干是 I’m proud和 I hope。",
-                  "of引出的career和public policy限定成就领域。",
-                  "challenge the status quo是名词性宾语从句hope后接的that从句核心。",
-                  "完成时’ve helped表示长期职业对现状的累积影响。",
-                  "句子把个人职业成就与公共制度变革连接起来。"
-                ],
-                "translation": "我为自己的法律和公共政策事业感到自豪，并希望自己曾帮助过挑战现状。"
-              }
-            ]
-          },
-          {
-            "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-            "source": "NPR",
-            "published": "2026-12-18",
-            "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-            "readingTime": 10,
-            "topic": "economics and social policy",
-            "summary": "文章报道美国参议院以88票对9票通过长期停滞的农业与食品法案，并给出两年缓冲，以推迟州政府分担联邦食品援助资金的安排。报道先说明该法案是2018年以来首个完整农法案，随后解释原定改革把部分SNAP成本转移给州政府，可能迫使预算紧张地区缩减资格或撤出项目。文章引用民主党、州机构、反饥饿组织和共和党人的不同立场：支持者认为两年可用于降低申报差错而不牺牲援助，反对者担心拖延仍无法解决即将到来的成本压力。结论是法案赢得了短期呼吸空间，但尚未解决运营资金削减、工作要求和申请程序负担，可能继续影响低收入家庭。",
-            "reason": [
-              "主题涉及社会保障、联邦州关系、农业政策和家庭福利，符合考研英语经济与社会议题。",
-              "文章采用立法通过、政策背景、争议各方和未决影响的递进结构，适合训练因果与立场分析。",
-              "阅读理解可考查投票数字、成本分担、两年延缓、申报差错与援助覆盖面的区别。",
-              "词汇覆盖 funding model、cost-sharing、eligibility、work requirements、administrative burden等公共政策表达。",
-              "写作可借鉴用数字、主要争议和利益方立场解释政策妥协，并区分短期缓解与结构性问题。"
-            ],
-            "vocabulary": [
-              {
-                "word": "concession",
-                "phonetic": "/kənˈseʃən/",
-                "part": "n.",
-                "translation": "让步；妥协"
-              },
-              {
-                "word": "cost-sharing",
-                "phonetic": "/ˈkɒstˌʃeərɪŋ/",
-                "part": "n.",
-                "translation": "成本分担"
-              },
-              {
-                "word": "eligibility",
-                "phonetic": "/ˌelɪdʒəˈbɪləti/",
-                "part": "n.",
-                "translation": "资格；合格条件"
-              },
-              {
-                "word": "work requirements",
-                "phonetic": "/wɜːk rɪˈkwaɪəmənts/",
-                "part": "n.",
-                "translation": "工作要求"
-              },
-              {
-                "word": "administrative burden",
-                "phonetic": "/ədˌmɪnɪstreɪtɪv ˈbɜːdən/",
-                "part": "n.",
-                "translation": "行政负担"
-              },
-              {
-                "word": "payment error",
-                "phonetic": "/ˈpeɪmənt ˈerə(r)/",
-                "part": "n.",
-                "translation": "支付差错"
-              },
-              {
-                "word": "funding model",
-                "phonetic": "/ˈfʌndɪŋ ˈmɒdəl/",
-                "part": "n.",
-                "translation": "资金模式"
-              },
-              {
-                "word": "breathing room",
-                "phonetic": "/ˈbriːðɪŋ ruːm/",
-                "part": "n.",
-                "translation": "缓冲时间；喘息空间"
-              },
-              {
-                "word": "anti-hunger",
-                "phonetic": "/ˌæntiˈhʌŋgər/",
-                "part": "adj.",
-                "translation": "反饥饿的"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "For the first time ever, states will be required to pay for a portion of food aid.",
-                "analysis": [
-                  "主干是 states will be required to pay。",
-                  "For the first time ever强调这是前所未有的政策变化。",
-                  "a portion限定州政府只需承担援助的一部分。",
-                  "of food aid明确资金流向，避免与一般州财政混淆。",
-                  "句子是政策转变的核心，解释联邦与地方责任重新分配。"
-                ],
-                "translation": "州政府将首次被要求承担一部分食品援助资金。"
-              },
-              {
-                "original": "This measure gives states more time to implement the cost-sharing requirement.",
-                "analysis": [
-                  "主干是 This measure gives states time。",
-                  "more time是直接宾语补充，说明政策功能是延迟执行。",
-                  "to implement引导目的状语，限定州政府需要完成的动作。",
-                  "the cost-sharing requirement回指州政府承担部分援助成本。",
-                  "句子用支持者立场把争议表述为实施时间问题。"
-                ],
-                "translation": "这项措施让各州有更多时间实施成本分担要求。"
-              },
-              {
-                "original": "The legislation does not go far enough and more work is needed.",
-                "analysis": [
-                  "前半句主干是 the legislation does not go far enough。",
-                  "far enough表示现有政策目标没有达到批评者要求的程度。",
-                  "and连接并列否定对政策的批评和后续行动建议。",
-                  "more work is needed强调仅靠法案无法解决援助结构问题。",
-                  "逻辑关系为短期妥协之后仍需继续改革。"
-                ],
-                "translation": "该立法还不够深入，仍需要更多工作。"
               }
             ]
           }
