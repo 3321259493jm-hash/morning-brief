@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-26T10:51:17+08:00",
+  "updatedAt": "2026-12-27T10:22:57+08:00",
   "issues": [
+    {
+      "date": "2026-12-27",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 Gemini 后训练改进、Claude 在科研工作流中的角色变化，以及 Claude 行为宪法更新；学生应以官方定价、地区和实时配额为准。",
+        "updates": [
+          {
+            "event": "Google DeepMind 重建 Gemini 后训练流程",
+            "summary": "Google 发布 Gemini 后训练团队访谈，说明团队重建了训练流程，以更快发现问题、让安全代理更可靠，并每天用约10万名 Google 工程师进行真实测试。",
+            "howTo": "在 gemini.google.com 登录可用账号，选择当前可见的 Gemini 模型进行编程、长文档和多步骤任务；若使用企业环境，可由管理员在 Gemini 或 Google Workspace 管理控制台设置模型与权限。",
+            "impact": "学生可用同一提示比较新旧任务表现，用于代码调试、跨资料归纳和复核；对于科研或考试材料，应保留原始来源并人工核验结论。",
+            "free": "官方未说明此次后训练改进对个人免费额度、地区、账号层级或期限的具体影响；页面没有公布独立价格或配额。",
+            "category": "Gemini 模型与训练更新",
+            "source": {
+              "name": "Google 官方 The Keyword",
+              "published": "2026-12-22",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+            }
+          },
+          {
+            "event": "Anthropic 详解 Claude 在暗物质实验中的辅助作用",
+            "summary": "Anthropic 发布理论物质物理学家 Ben Safdi 的技术说明：Claude 可以帮助分析 axion 搜索实验、组织文献、设计和检查实验代码，但不会直接发现暗物质。",
+            "howTo": "在 claude.ai 或可用 API 环境中上传公开论文、实验记录或代码片段，要求 Claude 提出假设、列出证据缺口，并生成可复现的计算或检查清单；不要让模型直接处理未经核验的原始测量结论。",
+            "impact": "理工科和研究生可用 Claude 加快文献梳理、解释术语、审查代码与生成复验步骤；必须保留数据来源、公式假设和人工审查。",
+            "free": "官方未说明此类研究工作流是否有额外免费额度、地区资格、期限或用量上限。",
+            "category": "Claude 科研应用更新",
+            "source": {
+              "name": "Anthropic 官方研究文章",
+              "published": "2026-12-21",
+              "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+            }
+          },
+          {
+            "event": "Anthropic 更新 Claude 的宪法",
+            "summary": "Anthropic 更新 Claude constitution，重新说明模型应具备的价值观、行为边界和在冲突规则中的优先顺序，为公开透明的训练与安全治理提供新版依据。",
+            "howTo": "在 claude.ai 使用 Claude 时，可先阅读官方宪法了解哪些行为和安全原则可能影响拒绝、解释或高风险请求的处理；开发者也应在系统提示与应用逻辑中明确可验证的使用边界。",
+            "impact": "学生和开发者可据此理解 Claude 对敏感请求、事实核验和不确定性的处理方式，并在课程作业、模型评测或应用设计中预设人工复核步骤。",
+            "free": "官方未说明宪法更新是否影响免费额度、地区、可用模型或现有账号期限。",
+            "category": "Claude 安全与行为更新",
+            "source": {
+              "name": "Anthropic 官方公告",
+              "published": "2026-12-20",
+              "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "ChatGPT Free 日常免费使用",
+            "summary": "OpenAI 提供无需订阅的 ChatGPT Free 网页、iOS 和 Android入口，可用于文本、上传、图像、语音和有限工具调用。",
+            "howTo": "访问 chatgpt.com 或官方 App 注册并登录，选择 Free；发起任务前查看页面实时显示的模型、工具和用量提示。",
+            "impact": "适合英文改写、阅读提纲、代码解释、题目复盘和小型原型；处理隐私材料前应先确认账号与数据设置。",
+            "free": "官方标注月费为0美元；精确配额、地区、入口和功能期限官方未统一说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "OpenAI ChatGPT 官方定价",
+              "published": "官方未说明",
+              "url": "https://chatgpt.com/pricing/"
+            }
+          },
+          {
+            "event": "Claude Free 免费账号",
+            "summary": "Anthropic Claude 提供 Free 免费层，可在网页、桌面和移动端进行有限聊天、文件和工具操作。",
+            "howTo": "访问 claude.ai 注册或登录 Free；用量不足时可在设置和计费页面查看实时限制与升级选项。",
+            "impact": "适合论文提纲、英文润色、代码解释、资料整理和快速研究；长文档或高负载任务可能更快达到用量上限。",
+            "free": "官方标注0美元/月；精确配额随模型和内容变化，地区资格和截止日期官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Claude 官方定价",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free",
+            "summary": "GitHub Copilot Free 为个人提供代码补全、聊天和代理入口的免费计划，无需信用卡，可在多种编辑器和 GitHub 中使用。",
+            "howTo": "登录 GitHub，在 Copilot 计划页面选择 Free，再在 VS Code、JetBrains 或 GitHub 界面登录同一账号。",
+            "impact": "适合课程项目、代码解释、测试草稿和小项目调试；执行远程或修改文件前应逐项审查代理操作。",
+            "free": "官方标注月费0美元，并列出每月2,000次代码补全和有限聊天、代理用量；精确地区、模型及实时配额官方未统一说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Hugging Face 免费公开算力与仓库",
+            "summary": "Hugging Face 免费账号可托管公开模型、数据集和部分 Spaces，并提供免费 CPU 与共享 ZeroGPU 等入口。",
+            "howTo": "登录 huggingface.co，在 Spaces 中筛选免费 CPU 或 ZeroGPU Demo，或直接下载公开模型和数据集；启动前阅读项目依赖与硬件说明。",
+            "impact": "适合运行课程原型、复现实验、分享数据集和演示小型模型；排队、显存和运行时长仍受实时资源限制。",
+            "free": "官方列出免费 CPU Basic、免费 ZeroGPU 和公开 Hub 功能；精确配额、地区、队列规则和期限官方未说明。",
+            "category": "长期免费工具与算力",
+            "source": {
+              "name": "Hugging Face 官方定价",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "GitHub Student Developer Pack",
+            "summary": "GitHub Education 面向合格在读学生提供 Copilot、Codespaces、认证学习、云与开发工具等教育体验，需完成学生身份验证。",
+            "howTo": "登录 GitHub，在 education.github.com/pack 提交在读证明并等待审核；通过后逐项领取页面中的 Experience。",
+            "impact": "适合课程项目、开源协作、云环境练习、代码助理和认证考试准备；合作福利通常需在各合作方完成独立认证。",
+            "free": "福利面向合格学生；具体额度、地区、期限、信用卡要求和续期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方页面",
+              "published": "官方未说明",
+              "url": "https://education.github.com/pack"
+            }
+          },
+          {
+            "event": "Google Colab 免费开发环境",
+            "summary": "Google Colab 提供可在浏览器中运行 Python 笔记本和免费计算资源的入口，适合课程作业、数据分析与小型模型实验。",
+            "howTo": "使用 Google账号打开 colab.research.google.com，选择“New notebook”，按笔记本说明运行或连接可用运行时；下载数据和模型前先核查许可证。",
+            "impact": "适合机器学习、数据可视化、论文复现和 GPU 课程练习；不适合要求稳定长时或专用资源的生产任务。",
+            "free": "官方提供免费访问入口；精确 CPU/GPU 配额、地区、运行时限制和付费前提官方未统一说明。",
+            "category": "长期免费工具与算力",
+            "source": {
+              "name": "Google Colab 官方注册页",
+              "published": "官方未说明",
+              "url": "https://colab.research.google.com/signup"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Korean food is having a global moment - but is struggling at home",
+            "source": "BBC",
+            "published": "2026-12-26",
+            "url": "https://www.bbc.com/news/articles/ck987736p3v4o",
+            "readingTime": "8分钟",
+            "topic": "culture and business",
+            "summary": "文章以传统韩餐餐馆经营者为切入点，指出韩餐在全球因韩剧和社交媒体走红，却在韩国本土面临租金、人工、原料和顾客心理共同挤压。报道列出近四年米价上涨近20%、海苔上涨逾40%，并说明餐馆若把原料成本控制在菜价30%才能维持，相关成本现已逼近菜价的一半。接着，文章比较传统定食、日料和汉堡、外卖及社交媒体美学，论证传统餐馆正被消费习惯和效率需求重塑。结论并非文化失去吸引力，而是传统技艺、免费配菜、家族传承与现代成本结构之间出现张力；没有充足利润和劳动激励，文化价值未必能转化为可持续商业模式。",
+            "reason": [
+              "主题同时涉及文化传承、餐饮产业和生活方式，贴合考研英语文化、经济与社会热点。",
+              "文章采用案例切入、成本数据、行业比较和经营者反思的递进结构。",
+              "可练习主旨概括、细节数字、例证题、作者态度及原因与结果题。",
+              "词汇涵盖culinary traditions、banchan、brutal、patronise等中等抽象表达。",
+              "写作可借鉴用个体案例与行业数据共同论证文化产业的可持续性问题。"
+            ],
+            "vocabulary": [
+              {
+                "word": "culinary traditions",
+                "phonetic": "/ˈkʌlɪnəri trəˈdɪʃnz/",
+                "part": "n.",
+                "translation": "烹饪传统"
+              },
+              {
+                "word": "legacy",
+                "phonetic": "/ˈleɡəsi/",
+                "part": "n.",
+                "translation": "传承；遗产"
+              },
+              {
+                "word": "relish",
+                "phonetic": "/ˈrelɪʃ/",
+                "part": "v.",
+                "translation": "以愉悦心情面对"
+              },
+              {
+                "word": "ingredient",
+                "phonetic": "/ɪnˈɡriːdiənt/",
+                "part": "n.",
+                "translation": "原料；要素"
+              },
+              {
+                "word": "banchan",
+                "phonetic": "/ˈbæntʃæn/",
+                "part": "n.",
+                "translation": "韩国小菜配菜"
+              },
+              {
+                "word": "brutal",
+                "phonetic": "/ˈbruːtl/",
+                "part": "adj.",
+                "translation": "残酷的；难以承受的"
+              },
+              {
+                "word": "patronise",
+                "phonetic": "/ˈpætrənaɪz/",
+                "part": "v.",
+                "translation": "光顾"
+              },
+              {
+                "word": "Instagrammable",
+                "phonetic": "/ˌɪnstəˈɡræməbl/",
+                "part": "adj.",
+                "translation": "适合拍照发Instagram的"
+              },
+              {
+                "word": "pre-made",
+                "phonetic": "/ˌpriːˈmeɪd/",
+                "part": "adj.",
+                "translation": "预制的"
+              },
+              {
+                "word": "hand down",
+                "phonetic": "/hænd daʊn/",
+                "part": "phr. v.",
+                "translation": "传承；传给后代"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Problems piled up quickly, she says.",
+                "analysis": [
+                  "主干是Problems piled up quickly。",
+                  "主语Problems概括租金、人工、原料等复合压力。",
+                  "piled up是以堆积作喻，强调问题迅速叠加。",
+                  "quickly限定变化速度。",
+                  "she says插入引语，引用经营者亲身经验。"
+                ],
+                "translation": "她说，问题很快就堆积起来。"
+              },
+              {
+                "original": "While tangy, spicy kimchi, colourful bibimbap rice bowls and the succulent meats of Korean barbecue have become global hits, it is a different story back home.",
+                "analysis": [
+                  "While引导让步状语，从海外受欢迎与本土困境形成对比。",
+                  "主句it is a different story概括本土格局不同。",
+                  "kimchi、bibimbap和barbecue构成并列例证。",
+                  "have become global hits使用现在完成时强调全球影响。",
+                  "这是文章核心对比关系，可用于转折题。"
+                ],
+                "translation": "虽然辛酸辣的泡菜、色彩丰富的拌饭以及多汁的韩式烤肉已成为全球热门，在韩国国内情况却截然不同。"
+              },
+              {
+                "original": "Those that make their own are vanishing.",
+                "analysis": [
+                  "主干是Those are vanishing。",
+                  "Those that make their own是主语中的定语从句。",
+                  "that make their own指自行熬制汤底的餐馆。",
+                  "vanishing表达产业退出速度。",
+                  "句子与前文的成本压力形成因果和趋势结果。"
+                ],
+                "translation": "那些自行制作汤底的餐馆正在消失。"
+              }
+            ]
+          },
+          {
+            "title": "How a Virginia auto shop owner got hooked on harvesting rainwater",
+            "source": "NPR",
+            "published": "2026-12-26",
+            "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+            "readingTime": "7分钟",
+            "topic": "environment and society",
+            "summary": "文章讲述弗吉尼亚一家汽修店因水管泄漏和暴雨径流问题开始收集雨水，并最终推动州立法和校园示范项目。Jarvis一家先是在店顶收集雨水、过滤消毒，再发现州内缺少明确规则，于是联合州议员推动正式规范，同时成立非营利组织推广雨水利用。报道将个人行动置于地下水减少、极端降雨与干旱交替、暴雨污染切萨皮克湾等公共问题中，说明雨水收集不仅是家庭节约措施，也可能减缓污染和提高社区韧性。全文以意外问题、技术尝试、政策缺口、立法行动和地方示范为结构，结论强调地方倡议如何把个人经验转化为公共治理实验。",
+            "reason": [
+              "主题涉及气候适应、地方治理与社区行动，适合考研英语环境和社会治理阅读。",
+              "文章采用“个人事件—技术尝试—政策灰区—立法—示范”的因果叙事结构。",
+              "可练习主旨题、人物态度、细节定位、因果题及政策行动正反面分析。",
+              "词汇覆盖harvesting、diminishing groundwater、potable、storm drains等环境表达。",
+              "写作可借鉴用普通人经历、公共数据和地方政策共同论证草根行动。"
+            ],
+            "vocabulary": [
+              {
+                "word": "harvesting",
+                "phonetic": "/ˈhɑːvɪstɪŋ/",
+                "part": "n./v.",
+                "translation": "收集；采集"
+              },
+              {
+                "word": "storm drain",
+                "phonetic": "/stɔːm dreɪn/",
+                "part": "n.",
+                "translation": "雨水排水管"
+              },
+              {
+                "word": "diminishing groundwater",
+                "phonetic": "/dɪˈmɪnɪʃɪŋ ˈɡraʊndwɔːtə(r)/",
+                "part": "n. phr.",
+                "translation": "日益减少的地下水"
+              },
+              {
+                "word": "potable",
+                "phonetic": "/ˈpəʊtəbl/",
+                "part": "adj.",
+                "translation": "可饮用的"
+              },
+              {
+                "word": "gray area",
+                "phonetic": "/ɡreɪ ˈeəriə/",
+                "part": "n.",
+                "translation": "灰色地带；无明确规则"
+              },
+              {
+                "word": "algae",
+                "phonetic": "/ˈældʒiː/",
+                "part": "n.",
+                "translation": "藻类"
+              },
+              {
+                "word": "sustainable",
+                "phonetic": "/səˈsteɪnəbl/",
+                "part": "adj.",
+                "translation": "可持续的"
+              },
+              {
+                "word": "advocate",
+                "phonetic": "/ˈædvəkət/",
+                "part": "n./v.",
+                "translation": "倡导者；倡导"
+              },
+              {
+                "word": "resilience",
+                "phonetic": "/rɪˈzɪliəns/",
+                "part": "n.",
+                "translation": "韧性；恢复能力"
+              },
+              {
+                "word": "divert",
+                "phonetic": "/daɪˈvɜːt/",
+                "part": "v.",
+                "translation": "转移；改变方向"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "It set him and his family on a years-long quest to expand the practice.",
+                "analysis": [
+                  "主干是It set them on a quest。",
+                  "It指代先前的评论和对雨水收集的关注。",
+                  "a years-long quest是名词性宾语补足结构。",
+                  "to expand the practice是不定式，说明行动目的。",
+                  "句子体现个人意外原因如何演变为长期公共倡议。"
+                ],
+                "translation": "这促使他和家人展开了持续多年的推广雨水收集之路。"
+              },
+              {
+                "original": "Storing rainwater is a powerful way to keep some control as climate change makes weather more unpredictable.",
+                "analysis": [
+                  "主干是Storing rainwater is a powerful way。",
+                  "Storing rainwater是动名词主语。",
+                  "to keep some control是不定式表达作用。",
+                  "as引导时间或伴随原因，连接气候变化与不确定性。",
+                  "句子是全文支持雨水收集的核心论证之一。"
+                ],
+                "translation": "随着气候变化使天气越来越难预测，储存雨水是一种有力的掌控方式。"
+              },
+              {
+                "original": "Each state has its own rules about rainwater harvesting, especially when it comes to drinking rainwater.",
+                "analysis": [
+                  "主干是Each state has its own rules。",
+                  "about引出规则涉及的主题。",
+                  "especially when it comes to...表示重点限定饮用水。",
+                  "饮用雨水比收集雨水需要更严格处理。",
+                  "句子连接技术实践与州级法规差异。"
+                ],
+                "translation": "每个州对雨水收集都有自己的规则，尤其涉及饮用雨水时更是如此。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-26",
       "status": "ready",
@@ -2256,365 +2614,6 @@ window.BRIEFING_DATA = {
                   "逻辑上解释为什么无人机走私难以遏制并持续存在。"
                 ],
                 "translation": "无人机变得更便宜、更易操作、更友好、也更具自主性。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "status": "ready",
-      "ai": {
-        "intro": "今日聚焦多模态实时、ChatGPT界面、Copilot模型退役与密码迁移告警；可用性、配额和地区以官方页面为准。",
-        "updates": [
-          {
-            "event": "OpenAI 发布 GPT-Live-1.2 全双工视频能力",
-            "summary": "OpenAI 发布 GPT-Live-1.2，将全双工视频引入 ChatGPT 和 OpenAI API；模型可在用户观看、收听和分享内容时实时理解画面并回应。",
-            "howTo": "先在 OpenAI 官方产品或 API 文档中确认 GPT-Live-1.2 的可用入口与权限；在 ChatGPT 或兼容应用中共享视频画面，测试边说边看、边听边回应的场景，并核验音视频延迟与隐私设置。",
-            "impact": "学生可用于口语练习、演示讲解和现场作业辅导：屏幕或摄像头画面变化时，模型能同步给出解释；涉及考试资料或个人影像时应先检查数据处理设置。",
-            "free": "官方未说明免费额度、ChatGPT套餐资格、API定价、地区限制或可用期限；官方未说明。",
-            "category": "ChatGPT / OpenAI 多模态更新",
-            "source": {
-              "name": "OpenAI 官方新闻",
-              "published": "2026-12-18",
-              "url": "https://openai.com/index/introducing-gpt-live-1-2"
-            }
-          },
-          {
-            "event": "OpenAI 推出 ChatGPT Intelligent UI",
-            "summary": "OpenAI 说明 ChatGPT 的 Intelligent UI 使用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，可让界面中的回答以更适合平台的方式呈现。",
-            "howTo": "在支持的 ChatGPT 网页或应用入口中直接使用回答中的交互界面；开发者可阅读官方工程说明，确认响应格式、渲染器和客户端运行时的接入方式。",
-            "impact": "学生可在复杂课程任务中获得表格、步骤控件或平台原生视图，而不是只读纯文本；在引用、复制和交付作业时仍需核对结构化结果。",
-            "free": "官方未说明哪些 ChatGPT套餐或地区可用，也未说明配额、API价格或正式版期限；官方未说明。",
-            "category": "ChatGPT 界面更新",
-            "source": {
-              "name": "OpenAI 官方工程文章",
-              "published": "2026-12-18",
-              "url": "https://openai.com/index/how-we-built-intelligent-ui"
-            }
-          },
-          {
-            "event": "GitHub Copilot 部分模型于12月18日退役",
-            "summary": "GitHub 宣布 Kimi K3 和 MAI-Code-1.1-Flash 自2026年12月18日起在全部 Copilot 体验中停用，并给出替代模型。",
-            "howTo": "在 Copilot Chat、内联编辑、Agent模式和代码补全中检查已保存的模型选择；将项目配置中的 Kimi K3 切换到 Kimi K3.1 Pro，将 MAI-Code-1.1-Flash 切换到 MAI Code 2 Flash，组织管理员再确认模型策略。",
-            "impact": "学生若课程仓库、插件或脚本固定调用旧模型，应立即更新模型名并重新验证；可先在小型项目比较替代模型的补全和代理行为。",
-            "free": "官方未说明替代模型的免费额度、地区、套餐资格或精确配额；管理员可在 Copilot设置中核对模型策略。",
-            "category": "GitHub Copilot 模型治理",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-18",
-              "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
-            }
-          },
-          {
-            "event": "GitHub Code Scanning AI Scan 公测密码强度告警",
-            "summary": "GitHub 在 Code Scanning 中公测 AI Scan 的弱密码学和经典密码迁移告警，可帮助仓库识别后量子密码迁移任务。",
-            "howTo": "在启用 GitHub Code Scanning 的仓库中打开 AI Scan 公测入口，运行扫描并按弱加密或PQC迁移告警逐项检查；先确认组织和仓库是否已开启该功能，再修复或记录例外。",
-            "impact": "学生可在课程或开源项目中发现过时算法、生成迁移清单并学习密码演进；修复前应查阅算法兼容性和项目威胁模型，不能仅凭告警盲目替换。",
-            "free": "官方称为公测；定价、地区、配额、仓库类型资格和公测期限官方未说明。",
-            "category": "GitHub 安全更新",
-            "source": {
-              "name": "GitHub 官方更新日志",
-              "published": "2026-12-18",
-              "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "ChatGPT Free 可长期使用基础网页与应用功能",
-            "summary": "OpenAI 官方定价页列出 ChatGPT Free 等级，并将 Plus、Pro、Business、Enterprise作为付费或组织套餐单独列出。",
-            "howTo": "访问 chatgpt.com 或官方应用，在未付费套餐中注册或登录使用；进入设置中的套餐页面确认当前等级和可用模型。",
-            "impact": "适合日常问答、英语改写、阅读摘要和作业构思；如果任务需要更大配额或特定模型，应先核对套餐限制。",
-            "free": "官方提供明确的 Free 等级；精确配额、地区、重置周期、可用模型和年龄资格官方未说明。",
-            "category": "long-term free web/app access",
-            "source": {
-              "name": "OpenAI ChatGPT官方定价页",
-              "published": "官方未说明",
-              "url": "https://openai.com/chatgpt/pricing/"
-            }
-          },
-          {
-            "event": "GitHub Copilot Free 每月补全与有限代理入口",
-            "summary": "GitHub Copilot Free 标价为 $0，并提供每月 2,000 次补全、有限聊天与代理使用以及 Copilot Fusion Standard。",
-            "howTo": "登录 GitHub 后选择 Copilot Free，在 VS Code、CLI 或 github.com 等支持入口使用；在账户用量页面查看剩余额度。",
-            "impact": "适合课程项目代码补全、调试和代码解释；生成补丁仍需人工审查。",
-            "free": "官方明确为 $0、每月 2,000 次补全且无需信用卡；地区、聊天与代理配额和重置细节官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "GitHub Copilot 官方套餐页",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API Free 等级与实时限额",
-            "summary": "Gemini API 的免费等级按模型限制 RPM、TPM和RPD；配额与项目使用情况可在 Google AI Studio查看。",
-            "howTo": "在 Google AI Studio 创建项目和 API key，在 Rate limits 页面核对具体模型限额，再按官方文档调用 Gemini API。",
-            "impact": "适合摘要、翻译和小型课程原型；应在代码中处理429限流并确认当前模型配额。",
-            "free": "官方提供 Free 等级；精确 RPM、TPM、RPD、地区资格和模型配额由 AI Studio实时限额或官方文档显示，官方未给统一固定数值。",
-            "category": "new-user API credits",
-            "source": {
-              "name": "Google Gemini API 官方文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          },
-          {
-            "event": "Hugging Face 免费 Hub 与 ZeroGPU",
-            "summary": "Hugging Face 官方定价页列出公开 Hub 仓库、免费CPU/ZeroGPU Spaces 和基础共享计算入口。",
-            "howTo": "注册 Hugging Face 账号，在 Spaces 创建公开应用或运行带 ZeroGPU 标签的项目，并按官方硬件和使用限制选择资源。",
-            "impact": "适合复现开源模型、制作课程演示和共享数据集；可先免费验证，再决定是否升级或购买硬件。",
-            "free": "官方列出 ZeroGPU 为 $0；精确配额、排队、会话时长和地区官方未统一说明。",
-            "category": "daily/monthly replenishing free generations or calls",
-            "source": {
-              "name": "Hugging Face 官方定价页",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 为经审核学生汇集开发工具、云资源、学习课程和合作伙伴权益。",
-            "howTo": "登录 GitHub Education 提交学校与学生身份，经审核后在 Pack 页面逐项领取合作伙伴优惠或课程资源。",
-            "impact": "适合课程项目、作品集、云部署和竞赛准备；可集中管理版本控制、开发环境与学习资源。",
-            "free": "官方面向经审核的学生；地区、学校资格、每项额度、有效期和审核要求官方未统一说明。",
-            "category": "verified student / education benefit",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "DeepSeek-V3.2 可下载并采用MIT许可",
-            "summary": "DeepSeek 官方 Hugging Face 模型卡提供 DeepSeek-V3.2 权重与 MIT License。",
-            "howTo": "访问 deepseek-ai/DeepSeek-V3.2 模型卡下载权重或使用兼容推理库加载；部署前阅读许可证和模型卡中的硬件要求。",
-            "impact": "适合本地推理、课程原型、检索增强生成和模型对比；应先评估显存、上下文和推理成本。",
-            "free": "官方提供可下载权重和MIT License；托管推理配额、地区、商用细节、硬件成本官方未统一说明。",
-            "category": "downloadable open model weights with clear license",
-            "source": {
-              "name": "DeepSeek 官方 Hugging Face 模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-            "source": "The Guardian",
-            "published": "2026-12-20",
-            "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-            "readingTime": 8,
-            "topic": "environment and climate history",
-            "summary": "文章以塔斯马尼亚古松树重建过去两千年夏季温度为主线，展示自然档案如何帮助判断2026年的高温是否远超现代背景。报道先说明环年代学证据能把生长记录与气候变迁对应，再把当代观测与千年尺度数据比较，并强调澳大利亚可能已有逾十万年未出现与近期相近的热度。文章未止于证明变暖，更说明古气候证据的科学价值：它能区分短期异常与长期基线，也能揭示现代气温变化的速度；结论是当代高温是罕见且需要更严格气候背景解释的现象。",
-            "reason": [
-              "主题涉及气候变化、古气候证据与环境治理，贴合考研英语科技与环境议题。",
-              "文章由研究方法、证据比较和科学结论递进，适合训练“证据—结论”的论证结构。",
-              "阅读理解可考查古树年轮含义、历史基线、时间尺度、比较对象和置信度。",
-              "词汇覆盖 archive、proxy、baseline、attribution、paleoclimate 等学术表达。",
-              "写作可借鉴用跨时间尺度证据说明当前问题，避免把一次异常直接等同于趋势。"
-            ],
-            "vocabulary": [
-              {
-                "word": "archive",
-                "phonetic": "/ˈɑːkaɪv/",
-                "part": "n.",
-                "translation": "档案；记录"
-              },
-              {
-                "word": "proxy",
-                "phonetic": "/ˈprɒksi/",
-                "part": "n.",
-                "translation": "替代指标；代理变量"
-              },
-              {
-                "word": "baseline",
-                "phonetic": "/ˈbeɪslaɪn/",
-                "part": "n.",
-                "translation": "基线；参照水平"
-              },
-              {
-                "word": "reveal",
-                "phonetic": "/rɪˈviːl/",
-                "part": "v.",
-                "translation": "揭示；表明"
-              },
-              {
-                "word": "attribution",
-                "phonetic": "/ˌætrɪˈbjuːʃən/",
-                "part": "n.",
-                "translation": "归因；归属"
-              },
-              {
-                "word": "ancient",
-                "phonetic": "/ˈeɪnʃənt/",
-                "part": "adj.",
-                "translation": "古老的；远古的"
-              },
-              {
-                "word": "climate",
-                "phonetic": "/ˈklaɪmət/",
-                "part": "n.",
-                "translation": "气候"
-              },
-              {
-                "word": "warmth",
-                "phonetic": "/wɔːmθ/",
-                "part": "n.",
-                "translation": "温暖；高温"
-              },
-              {
-                "word": "compare",
-                "phonetic": "/kəmˈpeə(r)/",
-                "part": "v.",
-                "translation": "比较；对照"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures.",
-                "analysis": [
-                  "主干是 Scientists use pines to reveal temperatures。",
-                  "Scientists是施事主语，use引出研究方法。",
-                  "to reveal 引导目的状语，说明古树的功能是揭示温度记录。",
-                  "2,000 years限定证据覆盖的时间长度。",
-                  "句子适合概括古气候研究中的资料来源和目的。"
-                ],
-                "translation": "科学家利用塔斯马尼亚松树揭示过去两千年的温度变化。"
-              },
-              {
-                "original": "It could be more than 100,000 years since the country was this warm.",
-                "analysis": [
-                  "主干是 It could be more than 100,000 years since...。",
-                  "could表示谨慎推测而非绝定结论。",
-                  "since引导时间状语从句，表示高温发生的起点。",
-                  "country指代报道中的澳大利亚。",
-                  "句式适合表达历史罕见程度及研究的不确定性。"
-                ],
-                "translation": "澳大利亚可能已有超过十万年没有如此温暖。"
-              },
-              {
-                "original": "Ancient trees offer clues.",
-                "analysis": [
-                  "主干是 Ancient trees offer clues。",
-                  "Ancient修饰trees，强调时间跨度和自然档案价值。",
-                  "offer比provide更口语化，表示提供间接证据。",
-                  "clues暗示证据需要推断，而非直接观测。",
-                  "该短句可用于转折或提炼研究主题。"
-                ],
-                "translation": "古老的树木提供了线索。"
-              }
-            ]
-          },
-          {
-            "title": "High fuel costs are eating into city budgets, which has a domino effect",
-            "source": "NPR",
-            "published": "2026-12-19",
-            "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-            "readingTime": 9,
-            "topic": "economics and public finance",
-            "summary": "文章报道燃油价格下降并未使美国城市摆脱预算压力：虽然油价从此前更高水平回落，许多市政车队仍因燃料支出超预算而挤压其他公共服务资金。报道以俄克拉荷马城为例，说明原本预算为450万美元、实际可能接近700万美元的燃料支出如何迫使官员重新安排采购和项目资金；休斯敦等城市虽在推动电动车队，但多数车辆短期内仍依赖燃油，转型成本不能立即抵消财政压力。文章强调油价波动不仅影响私人出行，也通过公共采购、车辆结构和预算优先级形成连锁效应。",
-            "reason": [
-              "主题涉及市政财政、能源成本和公共服务预算，贴合考研英语经济与社会议题。",
-              "文章采用现象、具体数据、个案、替代方案和连锁影响的递进结构。",
-              "阅读理解可考查油价与预算的关系、财政年份数字、电动化限制和机会成本。",
-              "词汇覆盖 municipal、fleet、budget、domino effect、transition 等实用表达。",
-              "写作可借鉴用具体数字和地方个案说明宏观成本如何传导到公共服务。"
-            ],
-            "vocabulary": [
-              {
-                "word": "municipal",
-                "phonetic": "/mjuːˈnɪsɪpəl/",
-                "part": "adj.",
-                "translation": "市政的；地方政府的"
-              },
-              {
-                "word": "fleet",
-                "phonetic": "/fliːt/",
-                "part": "n.",
-                "translation": "（车辆等）车队；机群"
-              },
-              {
-                "word": "budget",
-                "phonetic": "/ˈbʌdʒɪt/",
-                "part": "n.",
-                "translation": "预算；预算安排"
-              },
-              {
-                "word": "domino effect",
-                "phonetic": "/ˈdɒmɪnəu ɪˈfekt/",
-                "part": "n.",
-                "translation": "多米诺效应；连锁反应"
-              },
-              {
-                "word": "fuel",
-                "phonetic": "/ˈfjʊəl/",
-                "part": "n.",
-                "translation": "燃料；燃油"
-              },
-              {
-                "word": "transition",
-                "phonetic": "/trænˈzɪʃən/",
-                "part": "n./v.",
-                "translation": "过渡；转变"
-              },
-              {
-                "word": "priority",
-                "phonetic": "/praɪˈɒrəti/",
-                "part": "n.",
-                "translation": "优先事项；优先权"
-              },
-              {
-                "word": "fiscal year",
-                "phonetic": "/ˈfɪskəl jɪə(r)/",
-                "part": "n.",
-                "translation": "财政年度"
-              },
-              {
-                "word": "track",
-                "phonetic": "/træk/",
-                "part": "v.",
-                "translation": "追踪；预计走向"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Gas prices are down, but cities are blowing through their fuel budgets.",
-                "analysis": [
-                  "主干是 Gas prices are down和 cities are blowing through their budgets。",
-                  "but连接油价下降与财政支出超预算的反差。",
-                  "blowing through是非正式动词短语，强调支出迅速消耗预算。",
-                  "their fuel budgets明确支出对象和责任主体。",
-                  "句子体现表面改善与实际压力并存的转折逻辑。"
-                ],
-                "translation": "油价在下降，但城市正在迅速耗尽燃料预算。"
-              },
-              {
-                "original": "This is hurting their ability to fund other priorities.",
-                "analysis": [
-                  "主干是 This is hurting their ability。",
-                  "This回指燃料支出超预算这一具体结果。",
-                  "动名词短语fund other priorities作ability的补足。",
-                  "present progressive强调持续影响，而非一次性后果。",
-                  "句子清楚呈现机会成本与公共服务挤压。"
-                ],
-                "translation": "这正在削弱它们为其他优先事项提供资金的能力。"
-              },
-              {
-                "original": "Chris Daniels said the city originally set a fuel budget of $4.5 million.",
-                "analysis": [
-                  "主干是 Chris Daniels said the city set a fuel budget。",
-                  "said引出间接陈述，体现记者引用官员信息。",
-                  "originally表示预算规划的初始状态。",
-                  "$4.5 million用具体数字使公共预算问题可量化。",
-                  "句式适合将抽象财政压力落到地方个案数据。"
-                ],
-                "translation": "克里斯·丹尼尔斯说，该市原先设定的燃料预算为450万美元。"
               }
             ]
           }
