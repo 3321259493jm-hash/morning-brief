@@ -1,6 +1,477 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-27T10:22:57+08:00",
+  "updatedAt": "2026-12-28T10:46:46+08:00",
   "issues": [
+    {
+      "date": "2026-12-28",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 Claude 5.6 模型发布、OpenAI Voyager 与金融工作流更新；学生应以官方地区、账号和实时配额为准。",
+        "updates": [
+          {
+            "event": "Claude Opus 5.6 与 Sonnet 5.6 发布",
+            "summary": "Anthropic 于2026年12月21日发布 Opus 5.6 和 Sonnet 5.6：前者强调复杂编码、分析、视觉与高风险任务的更强检查能力，后者成为 claude.ai Free 的默认模型，并据官方说明提高了高负载工作的可靠性与回答可读性。",
+            "howTo": "登录 claude.ai；Free 用户可直接在模型选择或默认会话中使用 Sonnet 5.6，付费用户可按页面选项调用 Opus 5.6 与 Sonnet 5.6，Claude Code 和 API 用户可在模型列表中选择对应模型名。",
+            "impact": "学生可用 Sonnet 5.6整理长文档、复盘代码和制作报告，用 Opus 5.6处理更复杂的编码、图表分析或前端可视化；高风险与安全敏感任务仍应保留人工审核。",
+            "free": "官方未说明 Sonnet 5.6 在各地区的免费额度、模型可见性或到期日期；页面只说明 Sonnet 5.6 是 claude.ai Free 的新默认模型，并称限时用量上限从2026年12月21日至2027年1月3日面向符合条件的付费计划提高至最高2倍。",
+            "category": "Claude 模型与能力更新",
+            "source": {
+              "name": "Anthropic 官方公告",
+              "published": "2026-12-21",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          },
+          {
+            "event": "OpenAI 推出 Voyager 合作计划与 GPT-Ada",
+            "summary": "OpenAI 于2026年12月21日推出 Voyager，将对企业和研究机构开放前沿能力；首批能力以 GPT-Ada 为代表，官方展示了芯片设计、软件优化、动画和机器人等复杂任务中的协作成果。",
+            "howTo": "面向组织的申请者可通过官方早期接入入口提交申请；个人用户可先在 OpenAI 新闻页核对 GPT-Ada 是否已开放为公开产品，若未开放则只能阅读公开案例，不应假定可直接调用。",
+            "impact": "学生可借公开案例学习如何给复杂任务写规范、拆分步骤、进行仿真验证和人工复核，尤其适合计算机、硬件、自动化与创意制作课程；公开案例不代表学生账号已可直接使用同一模型。",
+            "free": "官方未说明 Voyager 或 GPT-Ada的个人免费额度、地区、申请资格、使用期限或配额；该页面明确面向公司与研究组织，个人需以正式页面公示为准。",
+            "category": "OpenAI 前沿能力与合作更新",
+            "source": {
+              "name": "OpenAI 官方新闻",
+              "published": "2026-12-21",
+              "url": "https://openai.com/index/voyager/"
+            }
+          },
+          {
+            "event": "ChatGPT for Financial Services 获得金融搜索与数据更新",
+            "summary": "OpenAI 于2026年12月22日更新 ChatGPT for Financial Services，结合 GPT-6.3 Astra，新增公司筛选、邮件摘要、Office跨应用续接、财报实时片段与更多金融数据集。",
+            "howTo": "现有 ChatGPT Enterprise 金融机构客户可通过账户团队申请使用；管理员应先设置应用、数据源、角色权限与留存规则，再让研究或分析人员在经授权的数据范围内完成筛选和核验。",
+            "impact": "经管和金融学生可用公开市场信息练习公司筛选、财报阅读、估值假设与跨文档引用，但官方说明中的功能面向金融机构；个人无法据此推断普通 ChatGPT 已获得相同数据权限。",
+            "free": "官方未说明个人免费版是否包含这些金融工具、地区资格或额外配额；页面称面向金融机构，现有 Enterprise 客户可向账户团队申请，新客户需联系销售。",
+            "category": "ChatGPT 企业与专业工作流更新",
+            "source": {
+              "name": "OpenAI 官方新闻",
+              "published": "2026-12-22",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "ChatGPT Free 长期免费入口",
+            "summary": "OpenAI 官方定价页列出0美元/月的 Free，网页、iOS和Android均有入口，并提供文本、有限上传、图像、语音、深度研究和Codex等受限功能。",
+            "howTo": "访问 chatgpt.com 或官方 App，注册或登录后选择Free；上传前确认隐私设置，并在需要时查看实时提示的用量、模型与工具限制。",
+            "impact": "适合英文改写、阅读提纲、代码解释、题目复盘和小型原型，尤其适合不希望长期付费的学生。",
+            "free": "官方标注$0/月；精确地域资格、各功能配额和截止日期官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "OpenAI 官方定价",
+              "published": "官方未说明",
+              "url": "https://chatgpt.com/pricing/"
+            }
+          },
+          {
+            "event": "Claude Free 免费账号",
+            "summary": "Anthropic Claude Free 可在网页、桌面和移动端使用，官方列出有限的每5小时和每周用量，以及网页搜索、文件、代码、Artifacts和记忆等功能。",
+            "howTo": "访问 claude.ai/login?plan=free登录或注册，先建立项目或上传公开资料，再查看界面中的实时用量提示；耗尽时可切换低负载任务或等待额度恢复。",
+            "impact": "适合论文提纲、英文润色、代码审查、资料整理和快速研究；高负载或长文档任务可能先触发账户的动态用量上限。",
+            "free": "官方标注0美元；使用受每5小时和每周的动态用量限制约束，精确配额、地区和到期日官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Anthropic Claude 官方定价",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月补全与聊天入口",
+            "summary": "GitHub 官方为个人Copilot Free计划提供每月2,000次代码补全，并列出Haiku 4.5、GPT-5 mini等模型和Copilot Fusion Standard入口，无需信用卡。",
+            "howTo": "登录GitHub Copilot页面选择Free，再在VS Code、Visual Studio、JetBrains、Xcode、Neovim或Eclipse等官方支持平台登录同一账号。",
+            "impact": "适合课程项目、代码补全、测试草稿和终端或编辑器内提问；代理、聊天及补全是否消耗额度以账户实时提示为准。",
+            "free": "官方标注0美元/月、每月2,000次补全；地区资格、其他聊天或代理额度和截止日期官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Hugging Face 免费公开Hub与免费算力入口",
+            "summary": "Hugging Face 官方提供公开模型、数据集、仓库和Spaces等免费Hub功能，并列出CPU Basic、ZeroGPU等免费或按需硬件入口。",
+            "howTo": "注册huggingface.co账号，在Spaces筛选CPU Basic或ZeroGPU项目运行；下载模型和数据集前检查官方许可证，启动项目时先阅读依赖和硬件说明。",
+            "impact": "适合课程原型、模型复现、数据集分享、论文演示和小型应用；排队、显存、运行时与许可证仍需逐项目核验。",
+            "free": "官方列出CPU Basic为免费、ZeroGPU为免费；精确队列配额、地区和运行期限官方未说明。",
+            "category": "长期免费工具与算力",
+            "source": {
+              "name": "Hugging Face 官方定价",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "Gemini Notebook 免费研究与多格式学习入口",
+            "summary": "Google 官方页面把NotebookLM升级为Gemini Notebook，可上传或连接资料，以来源为依据生成摘要、音频概览、思维导图、测验、闪卡、视频概览和幻灯片。",
+            "howTo": "打开 notebook.google.com，用Google账号创建笔记本并上传公开文档或链接，在提问时要求逐条引用来源，再生成摘要、测验或音频概览辅助复习。",
+            "impact": "适合考研英语文章精读、文献综述、课程笔记整理和口语复述；生成结果仍需与原文逐句核对，尤其是数字和因果关系。",
+            "free": "官方未明确列出单独价格、配额、地区资格或免费时限；页面说明可跨网页和移动端使用，个人资料未用于训练除非反馈分享。",
+            "category": "长期免费学习工具",
+            "source": {
+              "name": "Google Gemini Notebook 官方主页",
+              "published": "官方未说明",
+              "url": "https://notebook.google/"
+            }
+          },
+          {
+            "event": "GitHub Education 学生开发资源",
+            "summary": "GitHub Education 面向合格的年龄13岁以上在读学生提供GitHub Pro、每月3,000分钟Actions、180小时Codespaces、2 GB Packages与20 GB Codespaces存储，以及Student Developer Pack。",
+            "howTo": "登录github.com教育学生页面提交学校邮箱或有日期的在读证明完成认证，通过后领取GitHub Pro和Pack中的对应资源。",
+            "impact": "适合课程仓库、自动化测试、云端开发、开源协作和编程证书准备；每项合作福利可能有独立资格和领取规则。",
+            "free": "官方列出GitHub Pro、3,000 Actions分钟、180 Codespaces小时、2 GB Packages和20 GB Codespaces存储；具体续期、地区、剩余合作福利和到期日官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方学生页",
+              "published": "官方未说明",
+              "url": "https://github.com/education/students"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+            "source": "The Guardian",
+            "published": "2026-12-26",
+            "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+            "readingTime": "10分钟",
+            "topic": "economics and society",
+            "summary": "文章以尼日利亚警员Sunday因薪酬与生活成本倒挂而筹划副业切入，说明Bola Tinubu的燃油补贴取消、汇率贬值等改革虽被投资者视为经济稳定措施，却直接提高普通家庭的燃油、食品和电力支出。报道随后把个体压力放入选举背景：安全恶化、腐败争议、基础设施短缺和对国有权力的不满可能转化为投票行为，但低参与率和城市、乡村中的政治冷漠仍会削弱问责。作者没有把经济痛苦简单等同于选举胜负，而是通过警员、学生、商贩、州政府和反对党人物的不同处境，呈现改革受益者与承受者之间的分层。结论是，若政府不能把宏观稳定转化为可感知的生活改善，经济不满将持续侵蚀执政合法性，但精确的选举走向仍取决于组织动员与选民参与。",
+            "reason": [
+              "主题关联经济改革、生活成本、民主参与与公共政策，是考研英语经济与社会热点。",
+              "文章采用个人案例、政策背景、数据与多方人物言论的递进结构。",
+              "可练习主旨概括、态度题、例证作用、原因与结果以及作者立场判断。",
+              "词汇涵盖cost-of-living crisis、devalued、deteriorating security等抽象表达。",
+              "写作可借鉴用普通个体、宏观政策和选举场景共同论证改革成效。"
+            ],
+            "vocabulary": [
+              {
+                "word": "cost-of-living crisis",
+                "phonetic": "/kɒst əv ˈlɪvɪŋ ˈkraɪsɪs/",
+                "part": "n.",
+                "translation": "生活成本危机"
+              },
+              {
+                "word": "devalued",
+                "phonetic": "/diːˈvæljuːd/",
+                "part": "adj.",
+                "translation": "贬值的"
+              },
+              {
+                "word": "moniker",
+                "phonetic": "/ˈmɒnɪkə/",
+                "part": "n.",
+                "translation": "绰号"
+              },
+              {
+                "word": "deteriorating",
+                "phonetic": "/dɪˈtɪəriəreɪtɪŋ/",
+                "part": "adj.",
+                "translation": "恶化的"
+              },
+              {
+                "word": "apathy",
+                "phonetic": "/ˈæpəθi/",
+                "part": "n.",
+                "translation": "冷漠"
+              },
+              {
+                "word": "purchasing power",
+                "phonetic": "/ˈpɜːtʃəsɪŋ paʊə/",
+                "part": "n.",
+                "translation": "购买力"
+              },
+              {
+                "word": "grated",
+                "phonetic": "/ˈɡreɪtɪd/",
+                "part": "v.",
+                "translation": "使人烦躁；引起不满"
+              },
+              {
+                "word": "contingent",
+                "phonetic": "/kənˈtɪndʒənt/",
+                "part": "adj.",
+                "translation": "取决于；视情况而定的"
+              },
+              {
+                "word": "clamour",
+                "phonetic": "/ˈklæmə/",
+                "part": "v.",
+                "translation": "强烈要求"
+              },
+              {
+                "word": "legitimacy",
+                "phonetic": "/lɪˈdʒɪtɪməsi/",
+                "part": "n.",
+                "translation": "合法性"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Within 18 months Tinubu had earned the moniker T-Pain.",
+                "analysis": [
+                  "主干是Tinubu had earned the moniker T-Pain。",
+                  "Within 18 months限定政策实施后绰号形成的时间。",
+                  "moniker表示公众赋予的绰号。",
+                  "have earned强调政策与公众反应之间的因果。",
+                  "该句通过历史称谓强调经济不满已固化为政治情绪。"
+                ],
+                "translation": "在十八个月内，Tinubu便得到了“T-Pain”的绰号。"
+              },
+              {
+                "original": "Many in the opposition hope everyday citizens can turn their anger into votes.",
+                "analysis": [
+                  "主干是Many hope citizens can turn anger into votes。",
+                  "in the opposition是地点/身份短语作后置修饰。",
+                  "can turn ... into ...是一个因果式表达。",
+                  "anger是抽象名词，votes是具体政治结果。",
+                  "句子体现报道对选民行动能否改变选举的审慎推测。"
+                ],
+                "translation": "许多反对派人士希望普通公民能把怒火转化为选票。"
+              },
+              {
+                "original": "Whether we vote or we don’t vote, he’s still going to win.",
+                "analysis": [
+                  "whether ... or ...构成让步关系。",
+                  "主语we指普通选民，he指Tinubu。",
+                  "still going to win表达一种确定的悲观预期。",
+                  "该引语采用口语化句式增强人物真实感。",
+                  "这一让步句揭示政治冷漠与制度无力感的关系。"
+                ],
+                "translation": "不管我们投票还是不投票，他还是会赢。"
+              }
+            ]
+          },
+          {
+            "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren’t prepared",
+            "source": "NPR",
+            "published": "2026-12-27",
+            "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+            "readingTime": "9分钟",
+            "topic": "health and society",
+            "summary": "文章从Montana一名痴呆患者出现幻觉、自杀念头和攻击行为写起，指出痴呆不仅损害记忆，还可能引发精神与行为危机，而美国部分医疗系统缺少能同时处理器质性疾病与精神问题的机构。报道在家庭个案之外援引危机响应队、医院、州立精神病院和养老机构，说明患者常在急诊治疗后因无处安置而再次出院、复发，形成循环。作者还比较了Montana取消单纯痴呆住院强制送诊、Wisconsin建立专门稳定单元的政策差异，论证医疗能力并非仅取决于病床，而取决于跨部门责任和长期照护。结论是，老龄化社会需要在危机发生前建立记忆照护、家庭支持、精神科和地方政策之间的衔接。",
+            "reason": [
+              "主题涉及老龄化、精神健康与公共医疗资源，贴合考研英语健康和社会治理语境。",
+              "文章以个案开头，再通过专家、机构、政策差异和替代方案展开因果论证。",
+              "可练习主旨概括、原因分析、观点态度、政策对比和细节定位。",
+              "词汇包括hallucinations、psychiatric crisis、involuntary commitment等高频学术表达。",
+              "写作可借鉴用家庭叙事、数据缺口和地方政策共同论证公共体系缺口。"
+            ],
+            "vocabulary": [
+              {
+                "word": "hallucinations",
+                "phonetic": "/həˌluːsɪˈneɪʃənz/",
+                "part": "n.",
+                "translation": "幻觉"
+              },
+              {
+                "word": "psychiatric crisis",
+                "phonetic": "/saɪkiˈætrɪk ˈkraɪsɪs/",
+                "part": "n.",
+                "translation": "精神危机"
+              },
+              {
+                "word": "delusional thoughts",
+                "phonetic": "/dɪˈluːʒənəl θɔːts/",
+                "part": "n.",
+                "translation": "妄想性思维"
+              },
+              {
+                "word": "inpatient",
+                "phonetic": "/ˈɪnpeɪʃənt/",
+                "part": "n.",
+                "translation": "住院患者"
+              },
+              {
+                "word": "involuntary commitment",
+                "phonetic": "/ɪnˈvɒləntəri kəˈmɪtmənt/",
+                "part": "n.",
+                "translation": "非自愿收治"
+              },
+              {
+                "word": "aging population",
+                "phonetic": "/ˈeɪdʒɪŋ ˌpɒpjəˈleɪʃən/",
+                "part": "n.",
+                "translation": "老龄化人口"
+              },
+              {
+                "word": "memory care",
+                "phonetic": "/ˈmeməri keə/",
+                "part": "n.",
+                "translation": "记忆照护"
+              },
+              {
+                "word": "fall between the cracks",
+                "phonetic": "/fɔːl bɪˈtwiːn ðə kræks/",
+                "part": "phr.",
+                "translation": "被制度漏掉"
+              },
+              {
+                "word": "stabilization unit",
+                "phonetic": "/ˌsteɪbəlaɪˈzeɪʃən ˈjuːnɪt/",
+                "part": "n.",
+                "translation": "稳定护理单元"
+              },
+              {
+                "word": "discharge",
+                "phonetic": "/dɪsˈtʃɑːdʒ/",
+                "part": "v.",
+                "translation": "让患者出院"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others.",
+                "analysis": [
+                  "主干是Dementia causes memory problems, but can also include symptoms。",
+                  "but连接两个并列分句，构成语义的补充与转折。",
+                  "that endanger the patient or others是修饰symptoms的定语从句。",
+                  "句子把痴呆的认知症状扩展为行为与安全风险。",
+                  "逻辑核心是“记忆问题并非唯一风险”。"
+                ],
+                "translation": "痴呆会导致记忆问题，但也可能包括危及患者本人或他人的精神症状。"
+              },
+              {
+                "original": "The problem isn’t isolated to rural areas.",
+                "analysis": [
+                  "主干是The problem isn’t isolated to rural areas。",
+                  "isolate to表明问题局限在特定地区。",
+                  "否定结构强调同类问题具有更广泛适用性。",
+                  "它承接前文个案并引入城市与农村的跨地域对比。",
+                  "句子用于驳斥把危机仅归因于乡村资源不足。"
+                ],
+                "translation": "这一问题并不限于农村地区。"
+              },
+              {
+                "original": "If crisis teams don’t respond, the situation can escalate, said Lowe.",
+                "analysis": [
+                  "主干倒装为Lowe said前置插入。",
+                  "If引导条件状语从句。",
+                  "don’t respond与can escalate构成条件—结果关系。",
+                  "escalate表达危机从可控走向恶化。",
+                  "said Lowe使专家判断更具来源性。"
+                ],
+                "translation": "Lowe表示，如果危机应对团队不作出响应，情况可能会进一步恶化。"
+              }
+            ]
+          },
+          {
+            "title": "Serbia’s student-led movement declares victory in presidential election",
+            "source": "BBC",
+            "published": "2026-12-27",
+            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+            "readingTime": "8分钟",
+            "topic": "society and politics",
+            "summary": "文章报道塞尔维亚Student List候选人Radomir Saičić依据初步结果赢得总统选举，并以约83.7%至86.6%的票数与约33.2%的投票率形成对比。报道将胜利置于2024年铁路站灾难引发的抗议、前政府下台、Student List赢得议会选举以及随后爆炸事故调查等连续事件中，说明学生运动正从街头问责走向制度治理。与此同时，文章指出总统职权主要是礼仪性和提名总理、统帅武装力量，选举胜利还要面对议会批准、事故调查与地缘政治不确定性。作者采用中立、克制的报道结构：先给出票数，再交代竞选背景和反对者，最后指出新政府必须解决透明调查与民主制度巩固问题。结论是运动已获得强大民意授权，但能否把抗议动能转化为稳定治理仍有待检验。",
+            "reason": [
+              "主题涉及青年运动、民主政治与事故问责，贴合考研英语社会治理与政治制度。",
+              "文章采用票数概述、人物与事件背景、制度职责、后续挑战的总分结构。",
+              "可练习数字细节、主旨概括、转折关系、人物观点与因果推理题。",
+              "词汇覆盖ceremonial、preliminary results、political dominance等考试常见表达。",
+              "写作可借鉴用一场运动从危机抗议、选举胜利到制度治理的历时结构。"
+            ],
+            "vocabulary": [
+              {
+                "word": "preliminary results",
+                "phonetic": "/prɪˈlɪmɪnəri rɪˈzʌlts/",
+                "part": "n.",
+                "translation": "初步结果"
+              },
+              {
+                "word": "turnout",
+                "phonetic": "/ˈtɜːnaʊt/",
+                "part": "n.",
+                "translation": "投票率"
+              },
+              {
+                "word": "ceremonial role",
+                "phonetic": "/ˌserɪˈməʊniəl rəʊl/",
+                "part": "n.",
+                "translation": "礼仪性职务"
+              },
+              {
+                "word": "political dominance",
+                "phonetic": "/pəˈlɪtɪkəl ˈdɒmɪnəns/",
+                "part": "n.",
+                "translation": "政治主导地位"
+              },
+              {
+                "word": "candidate",
+                "phonetic": "/ˈkændɪdət/",
+                "part": "n.",
+                "translation": "候选人"
+              },
+              {
+                "word": "overshadowed",
+                "phonetic": "/ˌəʊvəˈʃædəʊd/",
+                "part": "adj.",
+                "translation": "被遮蔽的"
+              },
+              {
+                "word": "geopolitical uncertainty",
+                "phonetic": "/ˌdʒiːəʊpəˈlɪtɪkəl ʌnˈsɜːtənti/",
+                "part": "n.",
+                "translation": "地缘政治不确定性"
+              },
+              {
+                "word": "accountability",
+                "phonetic": "/əˌkaʊntəˈbɪləti/",
+                "part": "n.",
+                "translation": "问责"
+              },
+              {
+                "word": "transparent investigation",
+                "phonetic": "/trænˈspærənt ɪnˈvestɪˈɡeɪʃən/",
+                "part": "n.",
+                "translation": "透明调查"
+              },
+              {
+                "word": "democratic path",
+                "phonetic": "/ˌdeməˈkrætɪk pɑːθ/",
+                "part": "n.",
+                "translation": "民主道路"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Sunday’s vote was held to decide who would replace long-time nationalist leader Aleksandar Vučić.",
+                "analysis": [
+                  "主干是Sunday’s vote was held。",
+                  "不定式to decide说明举行选举的目的。",
+                  "who would replace是宾语从句，who作主语。",
+                  "long-time nationalist leader是对Vučić的身份修饰。",
+                  "句子建立选举与政治更替之间的直接关系。"
+                ],
+                "translation": "周日举行的投票旨在决定由谁接替长期执政的民族主义领导人Aleksandar Vučić。"
+              },
+              {
+                "original": "The student movement that toppled Vučić began as a wave of protests demanding accountability.",
+                "analysis": [
+                  "主干是The student movement began as a wave of protests。",
+                  "that toppled Vučić是修饰student movement的定语从句。",
+                  "demanding accountability是现在分词作后置定语。",
+                  "began as强调运动起源与当前胜利之间的转变。",
+                  "句子体现问责诉求如何演变为政治运动。"
+                ],
+                "translation": "推翻Vučić的学生运动最初是一波要求问责的抗议浪潮。"
+              },
+              {
+                "original": "If the tragedy is confirmed, Serbia’s new leaders will be plunged into a period of geopolitical uncertainty.",
+                "analysis": [
+                  "If引导真实条件状语从句。",
+                  "the tragedy指前文的爆炸事故及其可能原因。",
+                  "be plunged into是被动短语，强调突然陷入不确定状态。",
+                  "主从句形成事故核查与政治风险的因果关系。",
+                  "period of geopolitical uncertainty是文章的后续挑战。"
+                ],
+                "translation": "如果这场悲剧被证实并非意外，塞尔维亚的新领导人将直接陷入地缘政治不确定时期。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-27",
       "status": "ready",
@@ -2256,364 +2727,6 @@ window.BRIEFING_DATA = {
                   "逻辑上把文物上升为建筑、教育和审美史的综合证据。"
                 ],
                 "translation": "这幅马赛克是一项极其重要的发现，丰富了人们对该建筑的艺术、建筑和教育功能的认识。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦 GitHub Copilot 的代码质量、指标和云端自定义能力；英文阅读关注原住民知识保护与跨境毒品技术。",
-        "updates": [
-          {
-            "event": "GitHub Copilot 在云端支持 dotfiles 同步",
-            "summary": "GitHub 更新了 Copilot 在云端的自定义能力，可将开发环境偏好通过 dotfiles 同步到 Copilot 工作环境。",
-            "howTo": "在 GitHub Copilot 支持的云端环境中配置你的 dotfiles 仓库，并在官方说明中确认同步方式；连接 GitHub 后检查编辑器、Shell 和其他开发偏好是否按预期载入。",
-            "impact": "学生在 Codespaces、云端代理或不同设备间做项目时可减少重复配置，也更容易复现课程和竞赛环境。",
-            "free": "官方未说明免费套餐、地区限制、配额或可用期限；官方未说明。",
-            "category": "GitHub Copilot 开发者更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-17",
-              "url": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
-            }
-          },
-          {
-            "event": "GitHub MCP Server 新增代码质量发现工具",
-            "summary": "GitHub MCP Server 增加 list_code_quality_findings 工具，可让 AI agent 直接读取并分流仓库中的代码质量发现，减少手工查找告警的步骤。",
-            "howTo": "在支持 MCP 的客户端中接入 GitHub MCP Server，调用 list_code_quality_findings 读取仓库发现，再用 agent 帮助归类、复现或生成修复建议。",
-            "impact": "学生可把复杂作业仓库中的告警整理成任务清单；仍需人工核对修复建议，避免 agent 擅自修改依赖或测试逻辑。",
-            "free": "官方未说明免费额度、账号套餐、地区限制或配额；官方未说明。",
-            "category": "GitHub Copilot / MCP 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-17",
-              "url": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
-            }
-          },
-          {
-            "event": "Copilot 使用指标 API 可查看应用版本",
-            "summary": "GitHub 为每位用户的 Copilot 使用指标报告新增最新应用版本字段，组织可看到 Copilot 客户端的版本分布。",
-            "howTo": "对已获授权的 Copilot 使用指标报告或其 API 响应进行检查，按用户和应用版本筛选数据，并与支持、兼容性或排障记录关联。",
-            "impact": "学生组织或实验室管理员可分析不同编辑器版本是否影响体验，但个人信息和指标使用应遵守组织数据政策。",
-            "free": "官方未说明报告或 API 的免费资格、地区限制或配额；官方未说明。",
-            "category": "GitHub Copilot 管理更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-17",
-              "url": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free 每月 2,000 次补全",
-            "summary": "GitHub 官方提供 Copilot Free套餐，包含每月 2,000 次代码补全和入门级模型；补全与下一个编辑建议不消耗 AI Credits。",
-            "howTo": "登录 GitHub，在 Copilot 定价页选择 Free并按向导安装支持的编辑器扩展；在设置中查看月度重置与配额。",
-            "impact": "适合先做小型课程作业、代码补全和入门项目；若超过月度补全额度或使用 agent、云端功能，官方说明需等待重置或支付额外用量。",
-            "free": "2,000 次代码补全/月；入门级模型；地区、账号资格和是否需信用卡官方未说明。",
-            "category": "长期免费 / 开发工具",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API 免费层按模型和项目限流",
-            "summary": "Google AI for Developers 为 Gemini API 免费层提供可查询的请求、令牌和工具限额；配额按项目、模型、地区和使用层级变化。",
-            "howTo": "在 AI Studio创建项目并生成 API Key，在官方限额页查看当前模型的 RPM、TPM 或 RPD；配额重置时间以页面记录为准。",
-            "impact": "适合论文检索整理、资料问答和小型原型，建议先设置低并发并监控 429 限流，不要把免费配额当作生产量。",
-            "free": "提供 Free层，但具体 RPM、TPM、RPD、地区和每日重置以 AI Studio 当前配额为准；官方未统一说明固定额度。",
-            "category": "新用户 API 免费额度",
-            "source": {
-              "name": "Google Gemini API 官方文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          },
-          {
-            "event": "Hugging Face 免费账号每月包含推理额度",
-            "summary": "Hugging Face 官网列出免费账号每月可获得 2 美元的 Inference Providers额度，并提供免费 CPU运行空间等资源。",
-            "howTo": "注册 Hugging Face账号，在 Inference Providers或 Spaces中选择支持免费额度的模型或应用；用量在账单或额度页面确认。",
-            "impact": "学生可无本地显卡运行小规模文本、图像或模型演示；额度耗尽后是否继续或降速以官方实时状态为准。",
-            "free": "Free：每月 2 美元 Inference Providers额度；地区、兑换条件和重置细节官方未说明。",
-            "category": "免费推理与模型平台",
-            "source": {
-              "name": "Hugging Face 官方定价",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/pricing"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack 免费工具集",
-            "summary": "经认证的学生可申请 GitHub Student Developer Pack，获得合作伙伴开发工具、GitHub工具和学习资源；具体权益随合作方页面更新。",
-            "howTo": "在 GitHub Education页面提交在读证明并等待审核，通过后在 Student Developer Pack中逐项领取；每项仍需核对合作方资格和期限。",
-            "impact": "适合课程项目、部署练习和开源贡献，可减少域名、云资源、软件或认证成本，但每项条款都应单独核查。",
-            "free": "官方面向学生；单项额度、地区、期限和资格以各合作方页面及当前 Pack为准。",
-            "category": "学生教育福利",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "Microsoft Copilot 网页可直接免费使用",
-            "summary": "Microsoft 官方提供 Copilot 网页入口，可登录或在支持地区直接进行聊天、搜索和生成任务。",
-            "howTo": "访问 copilot.microsoft.com，登录 Microsoft账号或直接开始聊天；在可用国家和地区选择对应语言，并在设置中核验对话和隐私选项。",
-            "impact": "学生可用于中英文提纲、资料归纳和日常写作练习；不应替代一手文献核查，也应避免上传敏感课程数据。",
-            "free": "官方未说明固定免费额度、地区限制、账号要求或每日配额；官方未说明。",
-            "category": "长期免费网页工具",
-            "source": {
-              "name": "Microsoft Copilot 官方页面",
-              "published": "官方未说明",
-              "url": "https://copilot.microsoft.com/"
-            }
-          },
-          {
-            "event": "DeepSeek-V3.2 模型权重采用 MIT License",
-            "summary": "DeepSeek 官方在 Hugging Face 发布 DeepSeek-V3.2模型权重及仓库说明，并标明 MIT License，可下载用于学习和兼容许可的再开发。",
-            "howTo": "打开 Hugging Face模型卡，阅读模型用途、许可证和运行说明；若本地显存不足，可先在兼容推理平台测试，再按许可证部署。",
-            "impact": "适合本地文本生成、代码实验和课程论文原型；部署硬件、推理成本和第三方托管收费由具体环境决定，官方未统一说明。",
-            "free": "模型权重和MIT License可下载；硬件、托管、地区和推理配额官方未说明。",
-            "category": "开源模型权重",
-            "source": {
-              "name": "Hugging Face DeepSeek 官方模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Kenya's Ogiek people accuse scientists of 'robbery' over study on self-medicating elephants",
-            "source": "The Guardian",
-            "published": "2026-12-20",
-            "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-            "readingTime": "8分钟",
-            "topic": "environment",
-            "summary": "本文报道肯尼亚奥吉克族指责科研人员在未充分征得当地社区同意的情况下，公开了关于埃尔贡山大象利用药用植物自愈的传统知识。文章先交代一项2026年9月发表的研究如何记录大象啃食或搜索植物、土壤及盐分的行为；随后呈现奥吉克人认为科研成果把公开的传统知识商业化和去脉络化的反对意见。报道还提到社区对免费优先被采用以及利益分配、物种保护和原住民研究治理的争论。结论并非否定动物行为研究，而是指出科学发表、知识产权和地方知情权之间需要建立更透明、更公平的协作机制。",
-            "reason": [
-              "主题涉及环境保护、原住民权利和科学伦理，适合考查社会治理与可持续发展类议题。",
-              "文章采用现象导入、研究证据、社区反应、科学解释和政策问题的递进结构，适合练习议论文主旨与因果推断。",
-              "可能考查主旨概括、作者态度、证据支持、人物立场及指代关系；作者把社区异议置于科学发现之外，易形成对立观点题。",
-              "重点词汇集中在consent、traditional knowledge、biopiracy、accountability等抽象表达，可用于研读抽象名词和被动语态。",
-              "可用于写“科研是否应尊重原住民数据主权”的英语作文，论证可包含知情同意、利益共享、共同发表和保护利用相结合。"
-            ],
-            "vocabulary": [
-              {
-                "word": "Indigenous",
-                "phonetic": "/ɪnˈdɪdʒənəs/",
-                "part": "adj.",
-                "translation": "原住的；土著的"
-              },
-              {
-                "word": "traditional knowledge",
-                "phonetic": "/trəˈdɪʃənəl ˈnɒlɪdʒ/",
-                "part": "phrase",
-                "translation": "传统知识"
-              },
-              {
-                "word": "consent",
-                "phonetic": "/kənˈsent/",
-                "part": "n.",
-                "translation": "同意；知情同意"
-              },
-              {
-                "word": "allegation",
-                "phonetic": "/ˌælɪˈgeɪʃən/",
-                "part": "n.",
-                "translation": "指控；说法"
-              },
-              {
-                "word": "biopiracy",
-                "phonetic": "/ˌbaɪoʊˈpaɪrəsi/",
-                "part": "n.",
-                "translation": "生物剽窃；未经授权利用生物资源或知识"
-              },
-              {
-                "word": "accountability",
-                "phonetic": "/əˌkaʊntəˈbɪləti/",
-                "part": "n.",
-                "translation": "问责；责任机制"
-              },
-              {
-                "word": "commercialisation",
-                "phonetic": "/kəˌmɜːʃəlaɪˈzeɪʃən/",
-                "part": "n.",
-                "translation": "商业化"
-              },
-              {
-                "word": "governance",
-                "phonetic": "/ˈgʌvənəns/",
-                "part": "n.",
-                "translation": "治理；管理机制"
-              },
-              {
-                "word": "safeguard",
-                "phonetic": "/ˈseɪfgɑːd/",
-                "part": "n./v.",
-                "translation": "保护措施；保障"
-              },
-              {
-                "word": "publication",
-                "phonetic": "/ˌpʌblɪˈkeɪʃən/",
-                "part": "n.",
-                "translation": "发表；出版物"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "A study documented how elephants on Mount Elgon, Kenya, were thought to use medicinal plants to treat ailments.",
-                "analysis": [
-                  "句子主干是 A study documented how elephants ... were thought to use medicinal plants。",
-                  "how引导宾语从句，说明研究所记录的行为方式。",
-                  "were thought to use是被动加不定式，弱化作者对机制的绝对判断。",
-                  "on Mount Elgon和to treat ailments分别限定地点和目的。",
-                  "逻辑上先建立科学发现，再引出后续社区权益争议。"
-                ],
-                "translation": "一项研究记录了肯尼亚埃尔贡山上的大象被认为如何使用药用植物治疗病症。"
-              },
-              {
-                "original": "The Indigenous Ogiek people say it involves the publication of traditional knowledge without consent.",
-                "analysis": [
-                  "主干是 The Indigenous Ogiek people say。",
-                  "it指向前文提到的科研成果公开或利用方式。",
-                  "involves the publication of ... 是核心宾语内容。",
-                  "without consent是条件缺失，强调知情同意问题。",
-                  "逻辑上把科学行为转化为社区可识别的权利和治理争议。"
-                ],
-                "translation": "奥吉克原住民表示，这涉及未经同意便发表传统知识。"
-              },
-              {
-                "original": "The dispute raises questions about accountability and fair benefit-sharing.",
-                "analysis": [
-                  "主干是 The dispute raises questions。",
-                  "about accountability and fair benefit-sharing并列说明争议的两个核心维度。",
-                  "raises questions rather than provides answers体现报道的开放结论。",
-                  "fair benefit-sharing是政策和研究治理中的复合术语。",
-                  "逻辑上由个案上升为制度性问题：谁负责、谁获益。"
-                ],
-                "translation": "这场争端提出了问责制和公平利益共享的问题。"
-              }
-            ]
-          },
-          {
-            "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-            "source": "BBC News",
-            "published": "2026-12-21",
-            "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-            "readingTime": "9分钟",
-            "topic": "health",
-            "summary": "BBC报道印度旁遮普邦的毒品走私正从地面方式转向无人机投送，跨境包裹可绕过传统地形拦截，并加重长期存在的海洛因成瘾危机。文章以边境村庄的现场取证为切入，引用执法机构和专家数据说明无人机拦截量、毒品缴获量及技术成本的变化。报道进一步展示青少年过量死亡、家庭恐惧和执法资源不足，把技术便利与社会代价并置。结论不是简单归咎于一种工具，而是强调跨境治理、边境执法、毒品治疗和社区支持必须同时推进。",
-            "reason": [
-              "主题融合公共卫生、跨境犯罪和新技术社会影响，符合考研英语社会与健康议题。",
-              "文章从现场案例进入，再以数字、专家意见、历史和政策分析展开，适合练习举例、对比和因果结构。",
-              "可能考查主旨、细节、态度、数字含义及作者为何采用现场叙事等常见题型。",
-              "词汇涉及drug trafficking、interception、recovery、degradation等，可练习名词化和被动句式。",
-              "可用于写科技在边境管理中的双重作用，论点可围绕技术升级、执法能力、社会治疗和国际合作展开。"
-            ],
-            "vocabulary": [
-              {
-                "word": "consignment",
-                "phonetic": "/kənˈsaɪnmənt/",
-                "part": "n.",
-                "translation": "一批货物；运送物"
-              },
-              {
-                "word": "interception",
-                "phonetic": "/ˌɪntəˈsepʃən/",
-                "part": "n.",
-                "translation": "拦截；截获"
-              },
-              {
-                "word": "smugglers",
-                "phonetic": "/ˈsmʌgləz/",
-                "part": "n.",
-                "translation": "走私者"
-              },
-              {
-                "word": "narcotics",
-                "phonetic": "/nɑːˈkɒtɪks/",
-                "part": "n.",
-                "translation": "麻醉药；违禁药物"
-              },
-              {
-                "word": "trafficking",
-                "phonetic": "/ˈtræfɪkɪŋ/",
-                "part": "n.",
-                "translation": "非法贩运"
-              },
-              {
-                "word": "transit point",
-                "phonetic": "/ˈtrænzɪt pɔɪnt/",
-                "part": "n.",
-                "translation": "中转地"
-              },
-              {
-                "word": "surge",
-                "phonetic": "/sɜːdʒ/",
-                "part": "v./n.",
-                "translation": "激增；高涨"
-              },
-              {
-                "word": "intercept",
-                "phonetic": "/ˌɪntəˈsept/",
-                "part": "v.",
-                "translation": "拦截；截住"
-              },
-              {
-                "word": "escalating",
-                "phonetic": "/ˈeskəleɪtɪŋ/",
-                "part": "adj.",
-                "translation": "不断升级的"
-              },
-              {
-                "word": "crisis",
-                "phonetic": "/ˈkraɪsɪs/",
-                "part": "n.",
-                "translation": "危机"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Smugglers in Pakistan had flown a drone over the border fence, dropping a package into an Indian field.",
-                "analysis": [
-                  "主干是 Smugglers had flown a drone。",
-                  "in Pakistan是地点状语，限定操控者所在范围。",
-                  "over the border fence是由介词短语构成的方式与地点修饰。",
-                  "dropping a package into an Indian field是现在分词独立结构，补充随后的动作。",
-                  "逻辑上呈现无人机投送毒品的具体过程。"
-                ],
-                "translation": "巴基斯坦的走私者让无人机飞越边境围栏，并将包裹投放到印度的一块田地里。"
-              },
-              {
-                "original": "The rise of drone smuggling across the India-Pakistan border is deepening it.",
-                "analysis": [
-                  "主干是 The rise is deepening it。",
-                  "drone smuggling是名词化表达，概括跨境走私方式。",
-                  "across the India-Pakistan border限定走私发生的地理范围。",
-                  "it指代前文的旁遮普邦长期毒品危机。",
-                  "逻辑关系是新型运输方式放大既有公共健康问题。"
-                ],
-                "translation": "印度—巴基斯坦边境无人机走私的增加正在加深这场危机。"
-              },
-              {
-                "original": "Drones have become cheaper, easier to operate, more user-friendly, more autonomous.",
-                "analysis": [
-                  "主干是 Drones have become。",
-                  "cheaper、easier、more user-friendly和more autonomous构成四项并列表语。",
-                  "四项形容词递进刻画无人机普及和技术门槛下降。",
-                  "时态为现在完成时，强调变化持续到当前。",
-                  "逻辑上解释为什么无人机走私难以遏制并持续存在。"
-                ],
-                "translation": "无人机变得更便宜、更易操作、更友好、也更具自主性。"
               }
             ]
           }
