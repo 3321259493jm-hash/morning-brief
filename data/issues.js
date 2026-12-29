@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-28T10:46:46+08:00",
+  "updatedAt": "2026-12-29T12:36:00+08:00",
   "issues": [
+    {
+      "date": "2026-12-29",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 Claude 5.6、GPT-6.2 Cyber 与 Voyager 动画工作流；学生应以官方地区、账号、接入资格和实时配额为准。",
+        "updates": [
+          {
+            "event": "Claude Opus 5.6 与 Sonnet 5.6 正式更新能力组合",
+            "summary": "Anthropic 于2026年12月21日发布 Opus 5.6 和 Sonnet 5.6：Opus强调复杂编码、深度分析、视觉与前端工作，Sonnet提升高负载任务可靠性并成为 claude.ai Free 的默认模型；官方同时推出更易编辑的3D构件能力。",
+            "howTo": "登录 claude.ai，在Free中直接使用默认的Sonnet 5.6；付费用户可按页面选择Opus 5.6或Sonnet 5.6；Claude Code、API和Claude Duet用户可在对应模型选择或模型列表中调用。",
+            "impact": "学生可用Sonnet整理长文档、复盘代码和制作报告，用Opus处理复杂编码、图表和3D构件；涉及安全敏感任务时仍应人工检查。",
+            "free": "官方未说明各地区的免费额度、地区资格、到期日或Sonnet在API中的价格；声明Sonnet为claude.ai Free的新默认模型，并称12月21日至2027年1月3日面向符合条件的付费计划将用量上限提高至最高2倍。",
+            "category": "Claude 模型与能力更新",
+            "source": {
+              "name": "Anthropic 官方公告",
+              "published": "2026-12-21",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          },
+          {
+            "event": "OpenAI 发布 GPT-6.2 Cyber 与面向防御的 Daybreak 接入",
+            "summary": "OpenAI 于2026年12月21日推出 GPT-6.2 Cyber，强化漏洞发现、补丁生成和二进制分析能力，并通过Daybreak向合格客户开放；官方同时列出用于网络防御任务的多个模型接入层级。",
+            "howTo": "组织可通过OpenAI Daybreak申请页面提交资格申请；获批的Daybreak Red客户可尝试GPT-6.2 Cyber或GPT-6.3 Astra，Blue客户可申请测试列入列表的更大样本模型。个人学生通常不能直接假定已有访问权。",
+            "impact": "网络安全、软件工程和计算机课程学生可用公开案例学习漏洞报告、补丁验证和回归测试流程；只有授权环境下才能进行测试，不能据此开展未授权漏洞利用或攻击。",
+            "free": "官方未说明个人免费额度、地区资格、申请条件、使用期限或配额；页面明确面向合格组织客户，收费或免费状态需以申请获批结果为准。",
+            "category": "OpenAI 网络安全与接入更新",
+            "source": {
+              "name": "OpenAI 官方公告",
+              "published": "2026-12-21",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+            }
+          },
+          {
+            "event": "OpenAI 展示 GPT-Ada 生成可编辑的完整动画世界",
+            "summary": "OpenAI 于2026年12月23日展示GPT-Ada通过代码控制角色、场景、灯光、摄影机和物理仿真，生成可独立编辑的动画片段；该能力来自面向合格公司的Voyager研究计划。",
+            "howTo": "普通用户可先阅读公开案例和示例代码，理解角色、服装、相机与物理场景如何拆分；若组织符合Voyager资格，可通过OpenAI官方申请入口争取早期接入，不应假定ChatGPT个人账号已开放。",
+            "impact": "动画、设计、游戏和计算机可视化课程可借公开案例练习镜头分镜、布光、物理仿真和模块化修改；仍需人工审核版权、模型输出和复杂场景的可视一致性。",
+            "free": "官方未说明个人免费额度、地区资格、接入期限或配额；页面称仅向选定公司和研究机构提供较早接入。",
+            "category": "OpenAI 创意与生成式工作流",
+            "source": {
+              "name": "OpenAI 官方案例",
+              "published": "2026-12-23",
+              "url": "https://openai.com/index/animating-worlds/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "ChatGPT Free 长期免费入口",
+            "summary": "OpenAI官方定价页列出0美元/月的Free，可在网页、iOS和Android使用，包含文本、有限上传、图像、语音、深度研究和Codex等受限功能。",
+            "howTo": "访问chatgpt.com或官方App注册后选择Free；使用前查看实时用量提示，并在上传私人资料前确认隐私设置。",
+            "impact": "适合英文改写、阅读提纲、代码解释、题目复盘和小型原型，适合不希望长期付费的学生。",
+            "free": "官方标注$0/月；精确地域资格、各功能配额、到期日和未说明功能官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "OpenAI 官方定价",
+              "published": "官方未说明",
+              "url": "https://chatgpt.com/pricing/"
+            }
+          },
+          {
+            "event": "Claude Free 长期免费账号",
+            "summary": "Anthropic官方定价页列出$0的Claude Free，可在网页、桌面和移动端使用，包含每5小时和每周动态用量、网页搜索、文件、代码和Artifacts等功能。",
+            "howTo": "访问claude.ai/login?plan=free登录或注册，建立项目或上传公开资料；触达实时用量上限时等待周期恢复或切换低负载任务。",
+            "impact": "适合论文提纲、英文润色、代码审查、资料整理和快速研究；大文档和高负载任务更容易先触发动态上限。",
+            "free": "官方标注$0；受每5小时和每周动态用量限制约束，精确配额、地区资格和截止日期官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Anthropic Claude 官方定价",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月补全与聊天入口",
+            "summary": "GitHub官方Free计划提供每月2,000次代码补全和有限聊天、代理用量，无需信用卡，并列出Haiku 4.5、GPT-5 mini等模型入口。",
+            "howTo": "登录GitHub Copilot页面选择Free，再在VS Code、Visual Studio、JetBrains、Xcode、Neovim或Eclipse等官方支持平台登录同一账号。",
+            "impact": "适合课程项目、代码补全、测试草稿和编辑器内提问；代理与聊天是否消耗额度以账户实时提示为准。",
+            "free": "官方标注$0/月、每月2,000次补全；地区资格、聊天和代理配额、截止日期官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Hugging Face Hub 与免费社区算力入口",
+            "summary": "Hugging Face官方定价页列出公开模型、数据集、仓库和Spaces等免费Hub功能，并提供CPU Basic等免费基础算力入口及按资源计费的可选能力。",
+            "howTo": "注册账号，在Models、Datasets或Spaces中筛选公开项目；启动CPU Basic或其他项目前检查许可证、依赖和实时硬件限制。",
+            "impact": "适合课程原型、模型复现、数据集分享、论文演示和小型Web应用；排队、显存、运行时和许可证需逐项目核验。",
+            "free": "官方列出免费Hub和免费CPU Basic；精确额度、队列配额、地区资格和运行期限官方未说明。",
+            "category": "长期免费工具与算力",
+            "source": {
+              "name": "Hugging Face 官方定价",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "Gemini Notebook 资料整理与学习入口",
+            "summary": "Google官方Gemini Notebook页面提供以上传资料为依据的研究、摘要、音频概览、思维导图、测验、闪卡、视频概览和幻灯片生成。",
+            "howTo": "打开notebook.google.com，用Google账号创建笔记本并上传公开文档或链接；提问时要求逐条引用来源，再生成摘要、测验或音频概览复习。",
+            "impact": "适合考研英语精读、文献综述、课程笔记整理和口语复述；数字、因果和引文仍需逐条与原文核对。",
+            "free": "官方未说明价格、配额、地区资格或免费时限；页面说明可跨网页和移动端使用。",
+            "category": "长期免费学习工具",
+            "source": {
+              "name": "Google Gemini Notebook 官方主页",
+              "published": "官方未说明",
+              "url": "https://notebook.google/"
+            }
+          },
+          {
+            "event": "GitHub Education 学生开发资源",
+            "summary": "GitHub Education面向合格的年龄13岁以上在读学生提供免费GitHub Pro、每月3,000分钟Actions、180小时Codespaces、2 GB Packages存储、20 GB Codespaces存储和Student Developer Pack。",
+            "howTo": "登录GitHub Education学生页面提交学校邮箱或有日期的在读证明完成认证，通过后领取GitHub Pro、开发资源和合作福利。",
+            "impact": "适合课程仓库、自动化测试、云端开发、开源协作和编程证书准备；每项合作福利可能有独立资格、地区和领取规则。",
+            "free": "官方列出上述GitHub权益；验证资格、续期、地区和合作福利到期日官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方学生页",
+              "published": "官方未说明",
+              "url": "https://github.com/education/students"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+            "source": "The Guardian",
+            "published": "2026-12-28",
+            "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+            "readingTime": "11分钟",
+            "topic": "economics and society",
+            "summary": "文章围绕新书《Prisoners of Empire》提出的核心论点展开：殖民统治并未在政治独立后彻底结束，而是通过债务体系、贸易结构和国际经济关系继续转化为前殖民国家的影响力。作者以殖民原材料出口结构、债务负担、英国和共同wealth国家的政策讨论为证据，区分债务重组与真正的历史赔偿，并援引沃尔特·罗德尼等学者与加勒比共同体的立场，说明经济结构会把过去的不平等延伸到当下。报道并未把所有现状简单归因于殖民，而是强调制度被历史塑造、失败叙事可能掩盖结构性原因的论证；结论指向一个判断：若政策只处理最贫困国家的债务而不承认和纠正由殖民遗产造成的不平衡，就可能继续复制原有格局。",
+            "reason": [
+              "主题是经济不平等、殖民遗产、债务与国际关系，符合考研英语社会与经济议题。",
+              "文章先提出论点，再通过新书、专家观点、国际组织立场和反驳性问题展开。",
+              "可训练主旨概括、作者态度、证据支持、因果关系和观点—例证题。",
+              "词汇涉及entrapment、subjugate、reparatory justice、legacy等抽象表达。",
+              "写作可借鉴“结构性原因—具体证据—政策区分—结论”的分层论证。"
+            ],
+            "vocabulary": [
+              {
+                "word": "perpetuate",
+                "phonetic": "/pəˈpetʃueɪt/",
+                "part": "v.",
+                "translation": "使持续；使永久化"
+              },
+              {
+                "word": "subjugate",
+                "phonetic": "/ˈsʌbdʒuɡeɪt/",
+                "part": "v.",
+                "translation": "征服；使臣服"
+              },
+              {
+                "word": "reparatory justice",
+                "phonetic": "/rɪˈpærətəri ˈdʒʌstɪs/",
+                "part": "n.",
+                "translation": "赔偿性正义"
+              },
+              {
+                "word": "unsustainable",
+                "phonetic": "/ˌʌnsəˈsteɪnəbl/",
+                "part": "adj.",
+                "translation": "不可持续的"
+              },
+              {
+                "word": "fiscal entrapment",
+                "phonetic": "/ˈfɪskəl ɪnˈtræpmənt/",
+                "part": "n.",
+                "translation": "财政困局；财政陷阱"
+              },
+              {
+                "word": "legacy",
+                "phonetic": "/ˈleɡəsi/",
+                "part": "n.",
+                "translation": "遗产；历史影响"
+              },
+              {
+                "word": "intrinsic",
+                "phonetic": "/ɪnˈtrɪnsɪk/",
+                "part": "adj.",
+                "translation": "内在的；固有的"
+              },
+              {
+                "word": "barrage",
+                "phonetic": "/ˈbærɑːʒ/",
+                "part": "n.",
+                "translation": "大量连续的攻击或信息"
+              },
+              {
+                "word": "chattel enslavement",
+                "phonetic": "/ˈtʃætl ɪnˈsleɪvmənt/",
+                "part": "n.",
+                "translation": "奴役制下的人身奴役"
+              },
+              {
+                "word": "discourse",
+                "phonetic": "/ˈdɪskɔːrs/",
+                "part": "n.",
+                "translation": "话语；论述体系"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Colonialism did not end with independence but has been perpetuated through international debt and economic relationships.",
+                "analysis": [
+                  "句子主干是Colonialism did not end with independence but has been perpetuated through...。",
+                  "did not end与has been perpetuated形成过去到现在的对比。",
+                  "through...列出殖民影响延续的制度渠道。",
+                  "被动结构弱化施动者，突出结构性机制。",
+                  "not...but构成否定—转折关系，是文章的核心论点。"
+                ],
+                "translation": "殖民主义并没有随着独立而结束，而是通过国际债务和经济关系得以延续。"
+              },
+              {
+                "original": "Debt restructuring cannot replace reparative justice, which may exclude poorer members despite substantial debt burdens.",
+                "analysis": [
+                  "主干是Debt restructuring cannot replace reparative justice。",
+                  "which引导非限制性定语从句，补充政策限制。",
+                  "despite引入让步关系，强调即使负债严重也可能得不到救济。",
+                  "cannot replace表达一种政策边界。",
+                  "句子把经济处理与道德—政治纠正区分开。"
+                ],
+                "translation": "债务重组不能取代赔偿性正义，后者可能使负债严重的较贫困成员被排除在外。"
+              },
+              {
+                "original": "Countries do not just appear out of nowhere; they are constructed over time, and the structures of the past are passed on.",
+                "analysis": [
+                  "分号连接两个并列分句，形成递进论证。",
+                  "not just appear out of nowhere否定单线因果解释。",
+                  "are constructed over time强调制度形成的历史过程。",
+                  "and后分句说明历史结构如何延续到当下。",
+                  "该句以被动语态突出国家与制度的建构性。"
+                ],
+                "translation": "国家并不是凭空出现的；它们是在漫长时间中被构建出来的，过去的结构会被传递下来。"
+              }
+            ]
+          },
+          {
+            "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+            "source": "NPR / KFF Health News",
+            "published": "2026-12-28",
+            "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+            "readingTime": "12分钟",
+            "topic": "health and society",
+            "summary": "报道以科罗拉多州移民患者因担心ICE介入而拒绝就医为切入，说明移民执法政策如何压缩患者的获得医疗机会，并把压力从患者转移到医生。文章引用一项JAMA Internal Medicine研究中的38位医生访谈，介绍远程医疗、调整治疗方案和取消手术准备等应对方式，同时用“道德伤害”概念解释医生明知应提供何种治疗却因外部政策无法实现时的心理困境。报道没有把问题简化为个人压力，而是把执法政策、医疗隐私、制度资源和医生职业伦理联系起来。结论是，即使患者最终获得治疗，执法恐惧也会破坏连续性、延误预防和加重医患双方的心理负担。",
+            "reason": [
+              "主题涉及医疗公平、移民、执法压力和职业伦理，属于社会与健康热点。",
+              "文章采用个案、政策变化、研究证据和医生评价的递进结构。",
+              "可练习主旨概括、例证作用、原因推断、态度题和因果链分析。",
+              "词汇包含moral injury、rescind、impediment、continuity、distress等抽象表达。",
+              "写作可借鉴用个人经历、定量或访谈证据与制度分析共同论证医疗公平。"
+            ],
+            "vocabulary": [
+              {
+                "word": "moral injury",
+                "phonetic": "/ˈmɒrəl ˈɪndʒəri/",
+                "part": "n.",
+                "translation": "道德伤害；价值观与现实冲突造成的心理创伤"
+              },
+              {
+                "word": "rescind",
+                "phonetic": "/rɪˈsɪnd/",
+                "part": "v.",
+                "translation": "撤销；废除"
+              },
+              {
+                "word": "impediment",
+                "phonetic": "/ɪmˈpedɪmənt/",
+                "part": "n.",
+                "translation": "阻碍；障碍"
+              },
+              {
+                "word": "continuity",
+                "phonetic": "/ˌkɒntɪˈnjuːəti/",
+                "part": "n.",
+                "translation": "连续性；持续性"
+              },
+              {
+                "word": "deportation",
+                "phonetic": "/ˌdiːpɔːˈteɪʃən/",
+                "part": "n.",
+                "translation": "驱逐出境；递解出境"
+              },
+              {
+                "word": "distress",
+                "phonetic": "/dɪˈstres/",
+                "part": "n./v.",
+                "translation": "痛苦；使苦恼"
+              },
+              {
+                "word": "precarious",
+                "phonetic": "/prɪˈkeəriəs/",
+                "part": "adj.",
+                "translation": "不稳定的；危险的"
+              },
+              {
+                "word": "workforce",
+                "phonetic": "/ˈwɜːkfɔːrs/",
+                "part": "n.",
+                "translation": "劳动力；工作人员队伍"
+              },
+              {
+                "word": "burden",
+                "phonetic": "/ˈbɜːdən/",
+                "part": "n.",
+                "translation": "负担；重担"
+              },
+              {
+                "word": "intervene",
+                "phonetic": "/ˌɪntəˈviːn/",
+                "part": "v.",
+                "translation": "介入；干预"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "She saw depression and anxiety start to spike in some patient populations that had to think about this all the time.",
+                "analysis": [
+                  "主干是She saw depression and anxiety start to spike。",
+                  "start to spike是“开始急剧上升”的动态表达。",
+                  "in some patient populations限定受影响人群范围。",
+                  "that引导定语从句说明持续恐惧的原因。",
+                  "this指代执法恐惧，形成典型的心理—政策因果链。"
+                ],
+                "translation": "她看到，一些不得不时刻考虑这一问题的患者群体中，抑郁和焦虑开始激增。"
+              },
+              {
+                "original": "It is this sense that you cannot provide the care that you know the patient needs because of outside forces.",
+                "analysis": [
+                  "主干是It is this sense that...。",
+                  "that从句解释“道德伤害”的具体心理感受。",
+                  "cannot provide与know the patient needs形成能力与责任的冲突。",
+                  "the care ... that引导定语从句，强调医生确知的必要治疗。",
+                  "because of outside forces将困境归因于政策等外部制度力量。"
+                ],
+                "translation": "正是这种感觉：因为外部力量的存在，你无法提供自己明知患者需要的照护。"
+              },
+              {
+                "original": "The policy change can hamper or change medical care and affect doctors’ understanding of their ability to keep patients safe and healthy.",
+                "analysis": [
+                  "主干是The policy change can hamper or change medical care。",
+                  "or change与hamper并列，表明影响方式包括阻碍和改变。",
+                  "and affect引出第二个影响对象：医生对自身能力的判断。",
+                  "their ability to keep patients safe and healthy是名词化的职业目标。",
+                  "句子把政策影响从治疗流程扩展到医护职业感受。"
+                ],
+                "translation": "政策变化可能阻碍或改变医疗服务，并影响医生对自身保护患者安全与健康能力的认知。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-28",
       "status": "ready",
@@ -2369,364 +2727,6 @@ window.BRIEFING_DATA = {
                   "主语He指代Burnham，保留人物评价与其立场。"
                 ],
                 "translation": "他承认，一些家长给孩子智能手机是为了随时知道他们身处何处。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦 Claude 与 Gemini 模型进 Copilot，以及 GPT-Ada 的受控试用；英文阅读关注环境治理与古代文化遗产。",
-        "updates": [
-          {
-            "event": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 正式开放",
-            "summary": "Anthropic 发布的 Claude Opus 5.6 和 Sonnet 5.6 已进入 GitHub Copilot 模型选择器；两者强调复杂 Agent 编码、长任务、知识工作和视觉工作能力，Sonnet 5.6 面向日常高频任务。",
-            "howTo": "在 GitHub Copilot 的模型选择器中查找 Claude Opus 5.6 或 Sonnet 5.6，可用于 VS Code、Visual Studio、Copilot CLI、云端 Agent、github.com、移动端、JetBrains、Xcode 和 Eclipse；若尚未显示，请等待逐步灰度或联系组织管理员确认策略。",
-            "impact": "学生可用 Sonnet 5.6 做代码审查和项目迭代，用 Opus 5.6处理跨文件重构或多步骤任务，但应保留人工测试与数据审查。",
-            "free": "Opus 5.6仅限 Copilot Pro+、Max、Business 和 Enterprise；Sonnet 5.6限 Pro、Pro+、Max、Business 和 Enterprise。具体额度、按请求计费和地区以官方定价及组织策略为准；官方未说明。",
-            "category": "GitHub Copilot / Claude 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-21",
-              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-            }
-          },
-          {
-            "event": "GPT-Ada 进入 GitHub Copilot 私有预览",
-            "summary": "OpenAI 的 GPT-Ada 已向少量组织开放私有预览，目标是处理复杂、长周期编码工作；它可质疑初始方案、探索替代方案并跨大型代码库协调多个 Agent。",
-            "howTo": "仅 Copilot 组织中的受邀用户可在模型选择器中选择 GPT-Ada；管理员需通过 Copilot 模型策略启用。组织可联系 GitHub 客户团队申请评估，是否获得访问取决于容量与用例。",
-            "impact": "适合课程或实验室测试大型仓库中的多步排障，但私有预览不保证个人可用，也不应在未获授权时把敏感仓库交给它。",
-            "free": "仅面向选定的 Copilot Business 和 Enterprise组织；具体配额、地区、费用和期限官方未说明。",
-            "category": "GitHub Copilot / OpenAI 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-21",
-              "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
-            }
-          },
-          {
-            "event": "Gemini Helium 正式进入 GitHub Copilot",
-            "summary": "Google 的 Gemini Helium 已一般可用，可通过工具调用完成多步骤开发任务，适合在 Copilot 应用、CLI 和 VS Code 中处理有明确工具交互的工作流。",
-            "howTo": "在 Copilot Pro、Pro+、Max、Business 或 Enterprise的模型选择器中选择 Gemini Helium；支持逐步灰度，未看到模型时可稍后再试或让组织管理员核查策略。",
-            "impact": "学生可用于生成、运行和修正多步骤编码任务，例如补全测试、调用仓库工具和分解修复路径；仍需审查外部操作和生成结果。",
-            "free": "限指定付费或企业计划，并按 provider list pricing 的用量计费；年付 premium request 套餐不包括该模型，地区、配额和 Credit用量官方未说明。",
-            "category": "GitHub Copilot / Gemini 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-18",
-              "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "Claude Sonnet 5.6 成为 Free 计划默认模型",
-            "summary": "Claude 官方宣布 Sonnet 5.6 成为 claude.ai Free计划的新默认模型，同时2026年12月21日至2026年1月3日向符合资格的付费计划最多提供2倍用量。",
-            "howTo": "登录 claude.ai 直接使用；付费用户可在12月21日至1月3日的活动期间核对账户中的用量上限，是否符合“eligible paid plans”以官方页面显示为准。",
-            "impact": "学生可在日常阅读、写作和编程任务中直接试用默认模型；活动上限和地区口径需以账户页面与官方说明为准。",
-            "free": "Free账号可使用 Sonnet 5.6；付费计划活动期为12月21日至1月3日，最高提升至2倍。地区、准确配额和“eligible paid plans”的资格官方未说明。",
-            "category": "长期免费网页工具 / 限时用量提升",
-            "source": {
-              "name": "Anthropic 官方公告",
-              "published": "2026-12-21",
-              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-            }
-          },
-          {
-            "event": "GitHub Copilot Free 每月 2,000次补全",
-            "summary": "GitHub Copilot Free提供每月2,000次代码补全和访问基础模型，不要求信用卡；官方定价页另列学生与付费计划差异。",
-            "howTo": "在 GitHub 注册 Copilot Free，安装支持的编辑器或通过官网进入Copilot；在 Copilot设置中查看补全用量与计费状态。",
-            "impact": "适合课程作业和小型项目的代码补全与基础问答；补全额度之外的 Agent 和高级模型可能按计费或套餐规则处理。",
-            "free": "Free：每月2,000次补全；无需信用卡；地区、账号资格、模型可用性和重置细节官方未统一说明。",
-            "category": "长期免费 / 开发工具",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API Free层按项目动态限流",
-            "summary": "Gemini API的Free层可在AI Studio中生成并调用API Key；官方实时文档按项目、模型、地区和使用层级提供RPM、TPM和RPD等限流。",
-            "howTo": "打开 Google AI Studio创建项目并查看当前模型限额；在代码中按官方 REST 或 SDK格式调用，触发429时降低并发并遵守重置时间。",
-            "impact": "适合文献摘要、翻译、问答原型和小规模图像任务；项目级配额和地区差异使额度不能仅凭旧表估算。",
-            "free": "提供Free层，具体RPM、TPM、RPD及重置以AI Studio当前限额为准；官方未说明固定免费额度。",
-            "category": "API免费层",
-            "source": {
-              "name": "Google Gemini API 官方限额文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education面向在读学生提供Student Developer Pack，可领取GitHub及合作伙伴资源；具体合作权益由当前Experiences和合作方页面决定。",
-            "howTo": "在GitHub Education提交在读证明并通过审核，然后访问Student Developer Pack逐项领取；每项仍需阅读合作方资格、期限和使用说明。",
-            "impact": "适合课程项目、部署练习、开源协作和学习开发工具，但不能假设所有合作方权益都长期有效或覆盖所有地区。",
-            "free": "资格面向学生；单项额度、地区、期限、信用卡要求和续期官方未统一说明。",
-            "category": "学生教育福利",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "DeepSeek-V3.2 模型权重可下载",
-            "summary": "DeepSeek官方在Hugging Face发布DeepSeek-V3.2模型仓库；模型卡标注MIT License，文件包括权重、配置和运行说明，可用于合规的研究与再开发。",
-            "howTo": "在Hugging Face打开DeepSeek-V3.2模型卡并阅读License与依赖；按仓库说明下载或在兼容平台运行，商业或再分发使用仍需核对MIT条款及第三方依赖。",
-            "impact": "适合本地推理、课程原型、模型微调实验和离线研究；硬件、托管、推理配额和下载流量由运行环境决定。",
-            "free": "模型权重与MIT License可下载；账号资格、地区、下载配额、硬件成本和推理费用官方未说明。",
-            "category": "开源模型权重",
-            "source": {
-              "name": "Hugging Face DeepSeek官方模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
-            }
-          },
-          {
-            "event": "Microsoft Copilot 网页与移动入口",
-            "summary": "Microsoft Copilot提供网页、桌面和移动入口，可进行聊天、搜索、资料整理和内容创作；官方页面也提供Windows、Mac及移动应用入口。",
-            "howTo": "访问copilot.com并登录或按页面提示开始；选择Chat、Search或Create，或在支持设备上下载官方应用；不在聊天中上传未获授权的课程或个人资料。",
-            "impact": "适合中英文提纲、资料归纳和日常写作练习；生成内容仍需核对来源、事实和隐私设置。",
-            "free": "官方未说明固定免费额度、地区限制、账号要求、配额或付费功能边界。",
-            "category": "长期免费网页工具",
-            "source": {
-              "name": "Microsoft Copilot 官方应用页",
-              "published": "官方未说明",
-              "url": "https://copilot.microsoft.com/"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
-            "source": "The Guardian",
-            "published": "2026-12-21",
-            "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
-            "readingTime": "8分钟",
-            "topic": "environment",
-            "summary": "文章报道沉没于1953年的SS Jacob Luckenbach轮船因近期风暴和潮汐再次泄漏燃油，近500只海鸟在加州蒙特雷至索诺马海岸被救起。作者先交代沉船、漏油和救援规模，再引用野生动物专家说明羽毛失去防水与隔热能力后，鸟类会丧失飞行、游泳、觅食和保持体温的能力。报道接着追溯沉船长期渗漏、2002年部分燃油清除和封闭措施，说明即使封堵后，强潮和船体移动仍会释放残油。结论强调环境事故不是一次性事件：救援速度、跨机构调查和对老旧沉船的长期监测应同时推进。",
-            "reason": [
-              "主题属于环境突发事故与公共治理，适合考查人类活动、自然灾害和生态恢复的关系。",
-              "文章按事故规模、救援行动、污染机制、历史原因和防控建议递进，是典型说明与议论混合结构。",
-              "可练习主旨概括、数字细节、原因推断、专家引用作用和作者态度题，需区分事实与专家评价。",
-              "词汇集中在wreck、seepage、compromise、insulating、periodic等抽象表达，可练习名词化、被动语态和因果衔接。",
-              "可用于写自然灾害与基础设施维护的作文，论证可包含预防投入、长期监测、快速救援和机构协作。"
-            ],
-            "vocabulary": [
-              {
-                "word": "discharge",
-                "phonetic": "/dɪsˈtʃɑːdʒ/",
-                "part": "v./n.",
-                "translation": "排出；释放；泄漏"
-              },
-              {
-                "word": "seabird",
-                "phonetic": "/ˈsiːbɜːd/",
-                "part": "n.",
-                "translation": "海鸟"
-              },
-              {
-                "word": "freighter",
-                "phonetic": "/ˈfreɪtə/",
-                "part": "n.",
-                "translation": "货船；货轮"
-              },
-              {
-                "word": "compromise",
-                "phonetic": "/ˈkɒmprəmaɪz/",
-                "part": "v.",
-                "translation": "损害；削弱；妥协"
-              },
-              {
-                "word": "waterproofing",
-                "phonetic": "/ˈwɔːtəpruːfɪŋ/",
-                "part": "n.",
-                "translation": "防水能力"
-              },
-              {
-                "word": "insulating",
-                "phonetic": "/ˈɪnsjuleɪtɪŋ/",
-                "part": "adj.",
-                "translation": "隔热的；绝缘的"
-              },
-              {
-                "word": "forage",
-                "phonetic": "/ˈfɒrɪdʒ/",
-                "part": "v.",
-                "translation": "觅食"
-              },
-              {
-                "word": "seepage",
-                "phonetic": "/ˈsiːpɪdʒ/",
-                "part": "n.",
-                "translation": "渗漏；渗流"
-              },
-              {
-                "word": "residual",
-                "phonetic": "/rɪˈzɪdjuəl/",
-                "part": "adj.",
-                "translation": "残余的；剩余的"
-              },
-              {
-                "word": "coordination",
-                "phonetic": "/kəʊˌɔːdɪˈneɪʃən/",
-                "part": "n.",
-                "translation": "协调；协作"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Recent storms in California have triggered the SS Jacob Luckenbach, which was loaded with 457,000 gallons of fuel when it sank following a collision, to discharge large amounts of oil.",
-                "analysis": [
-                  "句子主干是 storms have triggered the ship to discharge oil。",
-                  "which引导非限制性定语从句，补充沉船载油量和沉没原因。",
-                  "triggered ... to是使役结构，强调外部天气因素激发污染。",
-                  "457,000 gallons是具体量化证据，增强事故严重程度。",
-                  "逻辑上把自然事件、历史沉船和当下泄漏连接起来。"
-                ],
-                "translation": "加州近期的风暴促使SS Jacob Luckenbach号释放大量燃油；该船沉没时载有457,000加仑燃油，沉没原因是碰撞。"
-              },
-              {
-                "original": "Oil can be particularly harmful to seabirds because it compromises the waterproofing and insulating properties of their feathers.",
-                "analysis": [
-                  "主干是 Oil can be harmful to seabirds。",
-                  "because引导直接原因，解释污染危害的生物学机制。",
-                  "compromises是核心谓语，表达羽毛功能被削弱。",
-                  "the waterproofing and insulating properties并列，突出防水和保温两个作用。",
-                  "逻辑上由原因到结果：羽毛失效会影响生存。"
-                ],
-                "translation": "油对海鸟尤其有害，因为它会损害羽毛的防水与隔热特性。"
-              },
-              {
-                "original": "Periodic storms and movements of the vessel will release residual oil from the wreckage of the vessel.",
-                "analysis": [
-                  "主干是 storms and movements will release oil。",
-                  "Periodic修饰storms，强调未来仍可能重复发生。",
-                  "residual oil限定释放物为沉船中残余燃油。",
-                  "from the wreckage of the vessel说明污染来源和空间关系。",
-                  "句子由个案上升到长期风险，预示持续监测需求。"
-                ],
-                "translation": "周期性的风暴和船体移动会从沉船残骸中释放残余燃油。"
-              }
-            ]
-          },
-          {
-            "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-            "source": "BBC News",
-            "published": "2026-12-22",
-            "url": "https://www.bbc.com/news/articles/c9j3356xl2rno",
-            "readingTime": "7分钟",
-            "topic": "culture",
-            "summary": "BBC报道希腊米埃扎皇家体育馆遗址出土一幅可追溯至公元前4世纪的150平方米马赛克，考古地点被认为是亚里士多德教授亚历山大大王的古代学校。文章先由文物发现和文化部长评价展开，再介绍作品中的花卉、天使形生物及几何布局，同时说明土壤和硬壳的清理仍在进行。报道还通过百科资料补充亚里士多德受腓力二世委托担任王子教师，以及亚历山大帝国的历史规模。结论显示，出土文物既提供古代教育与审美的物证，也让公共理解能够把哲学、建筑和帝国史联系起来。",
-            "reason": [
-              "主题涉及文化遗产、古代教育与历史记忆，适合考查文化传承和公共教育议题。",
-              "文章采用发现、设计描述、考古进展、历史背景和意义评价的递进结构。",
-              "可练习主旨概括、证据支持、人物关系、数字细节及“widely believed”的可信度问题。",
-              "词汇涉及archaeology、excavation、Classical、elaborate、empire等，可用于古典文化和学术写作。",
-              "可用于写“遗址发掘如何丰富历史理解”的英语作文，论证可包含证据、教育、旅游和保护。"
-            ],
-            "vocabulary": [
-              {
-                "word": "mosaic",
-                "phonetic": "/məˈzeɪɪk/",
-                "part": "n.",
-                "translation": "马赛克；镶嵌画"
-              },
-              {
-                "word": "excavation",
-                "phonetic": "/ˌekskəˈveɪʃən/",
-                "part": "n.",
-                "translation": "挖掘；发掘现场"
-              },
-              {
-                "word": "elaborate",
-                "phonetic": "/ɪˈlæbərət/",
-                "part": "adj.",
-                "translation": "精心制作的；复杂的"
-              },
-              {
-                "word": "Classical era",
-                "phonetic": "/ˈklæsɪkəl ˈɪərə/",
-                "part": "phrase",
-                "translation": "古典时代"
-              },
-              {
-                "word": "tutelage",
-                "phonetic": "/ˈtuːtəlɪdʒ/",
-                "part": "n.",
-                "translation": "指导；师从"
-              },
-              {
-                "word": "enrich",
-                "phonetic": "/ɪnˈrɪtʃ/",
-                "part": "v.",
-                "translation": "丰富；充实"
-              },
-              {
-                "word": "aesthetic",
-                "phonetic": "/iːsˈθetɪk/",
-                "part": "n./adj.",
-                "translation": "审美；美学的"
-              },
-              {
-                "word": "empire",
-                "phonetic": "/ˈempaɪə/",
-                "part": "n.",
-                "translation": "帝国"
-              },
-              {
-                "word": "archaeology",
-                "phonetic": "/ˌɑːkiˈɒlədʒi/",
-                "part": "n.",
-                "translation": "考古学"
-              },
-              {
-                "word": "preserve",
-                "phonetic": "/prɪˈzɜːv/",
-                "part": "v.",
-                "translation": "保存；保护"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "A mosaic dating back to the 4th Century BC has been discovered at the site of an ancient school in northern Greece.",
-                "analysis": [
-                  "主干是 A mosaic has been discovered。",
-                  "dating back to the 4th Century BC是分词后置定语，说明文物年代。",
-                  "at the site of an ancient school在地点上限定发现位置。",
-                  "in northern Greece进一步限定地域范围。",
-                  "句子以被动语态引入发现事件，突出文物而非发掘者。"
-                ],
-                "translation": "希腊北部一座古代学校遗址发现了一幅可追溯至公元前4世纪的马赛克。"
-              },
-              {
-                "original": "The mosaic features an entire paradise garden with everything subject to the laws and harmonies of sacred geometry.",
-                "analysis": [
-                  "主干是 The mosaic features an entire paradise garden。",
-                  "with引导伴随状语，补充花园图案中的秩序。",
-                  "subject to表示受制于、遵循特定规则。",
-                  "laws and harmonies并列强调几何美学原则。",
-                  "逻辑上从作品主题过渡到对图案结构的解释。"
-                ],
-                "translation": "这幅马赛克呈现了一个完整的天堂花园，所有元素都服从神圣几何的规律与和谐。"
-              },
-              {
-                "original": "The mosaic is an extremely important find that enriches our knowledge of the art, architecture and educational function of the building.",
-                "analysis": [
-                  "主干是 The mosaic is an extremely important find。",
-                  "that引导定语从句，说明发现的价值。",
-                  "enriches our knowledge是核心谓语，表达认知增益。",
-                  "art, architecture and educational function并列三方面价值。",
-                  "逻辑上把文物上升为建筑、教育和审美史的综合证据。"
-                ],
-                "translation": "这幅马赛克是一项极其重要的发现，丰富了人们对该建筑的艺术、建筑和教育功能的认识。"
               }
             ]
           }
