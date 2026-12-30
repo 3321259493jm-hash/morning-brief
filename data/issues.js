@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-29T12:36:00+08:00",
+  "updatedAt": "2026-12-30T11:22:19+08:00",
   "issues": [
+    {
+      "date": "2026-12-30",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 Claude宪法更新、Gemini Helium与密钥加密防护；结论以官方公告为准，配额和地区资格以实时页面为准。",
+        "updates": [
+          {
+            "event": "Anthropic 更新 Claude宪法并公开多智能体协作规范",
+            "summary": "Anthropic 于2026年12月20日发布Claude宪法v2，重组为“角色与品格”框架，并明确自主多智能体协作、拒绝违规行为、向人工求助等规则；官方称这主要提升文档清晰度和安全训练指导，不意味着日常行为发生显著变化。",
+            "howTo": "访问Anthropic宪法页面阅读v2原文；使用Claude时，可在涉及多Agent、长任务或敏感领域的提示中要求模型遵守边界、记录依据并主动寻求人类确认。",
+            "impact": "学生可据此审查论文助理、编程Agent或小组协作流程中的越权、虚构和自我开发行为，并把自动化任务拆成可人工复核的步骤。",
+            "free": "宪法文本以CC0 1.0公开；官方未说明Claude是否因此新增免费额度、地区资格、配额或可用期限。",
+            "category": "Claude 研究与安全治理",
+            "source": {
+              "name": "Anthropic 官方公告",
+              "published": "2026-12-20",
+              "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+            }
+          },
+          {
+            "event": "Google 发布 Gemini Helium高吞吐模型",
+            "summary": "Google于2026年12月18日发布Gemini Helium，面向高频工作流、并行子Agent和复杂日常任务；官方称默认思考设置下可在保持Helium顶级智力分数时减少40%以上输出Token，并在实时编码测试中减少开发者取消或回退。",
+            "howTo": "在Google AI Studio、Gemini API、Gemini App、Google Antigravity或已获权的企业入口选择Helium；适合批量代码改动、并行研究、SQL/API任务和多步工作流。",
+            "impact": "学生可用它拆分作业仓库中的调试、文献检索和文件整理任务，但仍应逐项核对引用、测试结果和安全性。",
+            "free": "官方API定价为每百万输入Token 1.50美元、每百万输出Token 7.50美元；免费或订阅配额、地区资格、截止日期官方未说明。",
+            "category": "Gemini 模型与Agent能力",
+            "source": {
+              "name": "Google 官方博客",
+              "published": "2026-12-18",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            }
+          },
+          {
+            "event": "Google DeepMind 为 Gemini 加强密码分析防护",
+            "summary": "Google DeepMind于2026年12月27日宣布，正在向最新Gemini模型Carbon和Neon滚出密码分析限制，用于阻止削弱广泛使用密码方案安全性的请求；防御性移植、算法教育、数学证明和安全审查仍被允许。",
+            "howTo": "在Gemini中可继续练习教材密码学、生成和检查数学证明、将代码移植到后量子密码库；不要据此尝试削弱真实密码方案、绕过密码限制或开展未授权操作。",
+            "impact": "信息安全、密码学和软件工程学生可用Gemini复习后量子迁移、密码库调用和安全审查流程，同时保留人工验证和合规边界。",
+            "free": "官方未说明使用此防护的免费额度、地区资格、配额或到期日；页面称滚出范围覆盖最新Carbon和Neon模型。",
+            "category": "Gemini 安全与合规更新",
+            "source": {
+              "name": "Google DeepMind 官方博客",
+              "published": "2026-12-27",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "ChatGPT Free 长期免费入口",
+            "summary": "OpenAI官方定价页列出$0/月的Free，提供网页、iOS和Android入口，以及无限文本聊天和受限上传、图像、语音、深度研究、记忆与Codex能力。",
+            "howTo": "打开chatgpt.com或官方App注册账号并选择Free；上传前核对实时用量提示和隐私设置。",
+            "impact": "适合英文改写、阅读提纲、代码解释和课程复盘；高负载任务可先用小范围批次测试。",
+            "free": "官方标注$0/月；文本聊天受滥用防护约束，上传、图像、语音、深度研究等配额、地区资格和到期日官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "OpenAI 官方定价",
+              "published": "官方未说明",
+              "url": "https://chatgpt.com/pricing/"
+            }
+          },
+          {
+            "event": "Claude Free 长期免费账号",
+            "summary": "Anthropic官方定价页列出$0的Claude Free，可在网页、桌面和移动端使用，并提供每5小时和每周动态用量、网页搜索、文件、代码运行和Artifacts。",
+            "howTo": "登录claude.ai并选择Free；可把公开资料上传或粘贴到对话，并按实时用量提示控制长任务。",
+            "impact": "适合论文提纲、代码审查、英文润色和资料整理；大文档或高负载任务可能更快触发动态上限。",
+            "free": "官方标注$0；精确配额、地区资格和到期日官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Anthropic Claude 官方定价",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月补全入口",
+            "summary": "GitHub官方定价页列出$0的Copilot Free，每月提供2,000次代码补全，并可访问Haiku 4.5、GPT-5 mini等模型及Copilot Fusion Standard。",
+            "howTo": "登录GitHub Copilot页面选择Free，再在VS Code、Visual Studio、JetBrains、Xcode、Neovim或Eclipse等官方支持平台登录。",
+            "impact": "适合课程项目、补全、测试草稿和编辑器内提问；可把配额用于关键代码段，而不是高频批量生成。",
+            "free": "官方标注$0且无需信用卡；补全配额为每月2,000次，聊天和区域资格等其他配额官方未说明。",
+            "category": "长期免费开发工具",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Hugging Face Hub 免费公开协作与实验入口",
+            "summary": "Hugging Face官方定价页列出免费账号可访问公共仓库、模型、数据集、Spaces等Hub功能，并提供可选付费存储和算力。",
+            "howTo": "注册账号后在Models、Datasets或Spaces筛选公开项目；启动前检查许可证、依赖、硬件和实时配额。",
+            "impact": "适合复现论文、分享课程作品、部署小型演示和比较开源模型；若需要受保护数据，应先核对仓库隐私和许可证。",
+            "free": "Hub公开功能官方未标示到期日；精确免费算力配额、地区资格、队列和截止日期官方未说明。",
+            "category": "长期免费开源工具与算力",
+            "source": {
+              "name": "Hugging Face 官方定价",
+              "published": "官方未说明",
+              "url": "https://huggingface.co/pricing"
+            }
+          },
+          {
+            "event": "GitHub Education 学生免费开发资源",
+            "summary": "GitHub Education面向合格学生提供免费GitHub Pro、每月3,000分钟Actions、180小时Codespaces、2 GB Packages存储、20 GB Codespaces存储和Student Developer Pack。",
+            "howTo": "登录GitHub Education学生页面提交在读证明或学校邮箱完成年龄和学籍验证，通过后领取资源。",
+            "impact": "适合课程仓库、自动化测试、云端开发和开源协作；可在验证有效期内使用，每项合作福利仍需单独核验。",
+            "free": "官方列出上述额度；学生资格、地区、续期和合作福利截止日期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方学生页",
+              "published": "官方未说明",
+              "url": "https://github.com/education/students"
+            }
+          },
+          {
+            "event": "Gemini Notebook 免费研究与学习入口",
+            "summary": "Google官方Gemini Notebook提供以用户资料为依据的研究、摘要、音频概览、思维导图、测验、闪卡、视频概览、幻灯片和数据表等学习工具。",
+            "howTo": "访问notebook.google.com并用Google账号创建笔记本，上传公开文档或链接后要求逐条引用来源，再生成测验或音频概览复习。",
+            "impact": "适合考研英语精读、文献综述、课程笔记和口语复述；结论仍需逐条与原文核对。",
+            "free": "官方未说明价格、配额、地区资格或到期日；公开页面可直接尝试。",
+            "category": "长期免费学习工具",
+            "source": {
+              "name": "Google Gemini Notebook 官方主页",
+              "published": "官方未说明",
+              "url": "https://notebook.google/"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "What is happening to UK prices?",
+            "source": "BBC",
+            "published": "2026-12-16",
+            "url": "https://www.bbc.com/news/articles/c17rgd8e9gjo",
+            "readingTime": "10分钟",
+            "topic": "economics",
+            "summary": "文章从英国2026年11月通胀率回到3.6%切入，解释英国通胀衡量、物价与利率之间的联系，并区分整体通胀、核心通胀、食品和能源价格的不同影响。报道指出，通胀虽低于2022年的峰值，但价格并未回落，只是涨幅放缓；汽油、柴油下降部分抵消食品和服装上涨。文章再通过能源冲击、利率政策和家庭借贷分析结论：通胀仍高于央行目标，利率继续影响抵押贷款、储蓄、企业投资和就业，政策处于抑制需求与避免经济损伤之间的平衡。",
+            "reason": [
+              "主题是通胀、物价、利率和家庭经济，贴近考研英语经济议题。",
+              "文章先给数据，再用定义、原因、政策影响和例证层层展开。",
+              "可训练数据概括、政策因果、主旨判断、作者态度和图表转述题。",
+              "词汇覆盖inflation、basket、core CPI、volatility等抽象经济表达。",
+              "写作可借鉴“现象—指标—机制—政策权衡—结论”的段落结构。"
+            ],
+            "vocabulary": [
+              {
+                "word": "inflation",
+                "phonetic": "/ɪnˈfleɪʃən/",
+                "part": "n.",
+                "translation": "通货膨胀；物价上涨"
+              },
+              {
+                "word": "consumer prices",
+                "phonetic": "/kənˈsjuːmə praɪsɪz/",
+                "part": "n.",
+                "translation": "消费者物价"
+              },
+              {
+                "word": "basket of goods",
+                "phonetic": "/ˈbæskɪt əv ɡʊdz/",
+                "part": "n.",
+                "translation": "一篮子商品（统计商品组合）"
+              },
+              {
+                "word": "core CPI",
+                "phonetic": "/kɔːr siː piː aɪ/",
+                "part": "n.",
+                "translation": "剔除波动项后的核心消费者价格指数"
+              },
+              {
+                "word": "volatile",
+                "phonetic": "/ˈvɒlətaɪl/",
+                "part": "adj.",
+                "translation": "易变的；不稳定的"
+              },
+              {
+                "word": "mortgage repayments",
+                "phonetic": "/ˈmɔːɡɪdʒ rɪˈpeɪmənts/",
+                "part": "n.",
+                "translation": "抵押贷款还款"
+              },
+              {
+                "word": "borrowing costs",
+                "phonetic": "/ˈbɒrəʊɪŋ kɔːsts/",
+                "part": "n.",
+                "translation": "借贷成本"
+              },
+              {
+                "word": "demand",
+                "phonetic": "/dɪˈmɑːnd/",
+                "part": "n.",
+                "translation": "需求"
+              },
+              {
+                "word": "surge",
+                "phonetic": "/sɜːdʒ/",
+                "part": "n./v.",
+                "translation": "激增；猛涨"
+              },
+              {
+                "word": "balancing act",
+                "phonetic": "/ˈbælənsɪŋ ækt/",
+                "part": "n.",
+                "translation": "难以平衡的政策或行动"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Prices in the UK rose by 3.6% in the year to November, the highest rate of inflation in nearly a year and above the Bank of England's 2% target.",
+                "analysis": [
+                  "句子主干是Prices rose by 3.6%。",
+                  "介词短语in the year to November限定统计区间。",
+                  "the highest...和above...是并列补充，强调涨幅和政策偏差。",
+                  "该句通过具体数据与目标值形成对比。",
+                  "核心修辞是用数字建立文章开篇的问题意识。"
+                ],
+                "translation": "截至11月的过去一年里，英国物价上涨了3.6%，这是近一年来的最高通胀率，且高于英格兰银行的2%目标。"
+              },
+              {
+                "original": "Putting rates up makes borrowing more expensive, giving people and businesses less money to spend, reducing demand for goods and slowing price rises.",
+                "analysis": [
+                  "主干是Putting rates up makes borrowing more expensive。",
+                  "现在分词giving引出直接结果，形成过程性补充。",
+                  "reducing和slowing并列说明对需求和物价的连续影响。",
+                  "这是以政策手段为起点的因果链。",
+                  "句中less...和slowing体现政策的传导逻辑。"
+                ],
+                "translation": "提高利率会使借贷更加昂贵，让个人和企业可支配资金减少，从而降低商品需求并减缓物价上涨。"
+              },
+              {
+                "original": "Inflation remaining steady in November was mostly due to the fall in petrol and diesel prices during the month.",
+                "analysis": [
+                  "主语是动名词结构Inflation remaining steady in November。",
+                  "was mostly due to引出主要原因。",
+                  "介词短语during the month限定下降发生的时间。",
+                  "句子把表面稳定与结构性构成区分开。",
+                  "mostly表示部分归因，避免绝对判断。"
+                ],
+                "translation": "11月通胀保持稳定主要归因于汽油和柴油价格在当月下降。"
+              }
+            ]
+          },
+          {
+            "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+            "source": "The Guardian",
+            "published": "2026-12-24",
+            "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+            "readingTime": "12分钟",
+            "topic": "environment and economy",
+            "summary": "文章以华盛顿州Leavenworth镇为例，展示一个依赖冬季雪景和巴伐利亚旅游形象的地方经济如何受到气候变暖冲击。报道先说明该镇因铁路改线和木材产业衰落而重塑为旅游城市，随后以居民访谈、滑雪场缺雪、人工造雪受温湿度限制和跨季旅游变化为证据，说明天气的不确定性正在削弱季节性收入。文章不只列举气候现象，还讨论适应成本、旅游品牌与地方韧性的关系，并指出技术只能部分弥补自然条件变化。结论是，即使城市成功用文化和旅游重塑经济，气候变化仍会改写其前提，需要更长期的经济与环境规划。",
+            "reason": [
+              "主题涉及气候变暖、地方经济、旅游和就业，适合社会与环境议题写作。",
+              "文章采用历史成因—商业依赖—气温变化—适应成本的递进结构。",
+              "可练习主旨概括、例证作用、原因分析、趋势判断和态度题。",
+              "词汇包括alpine、reinvent、identity、artificial snow、adaptation等。",
+              "写作可借鉴用一个具体社区串联全球气候与地方经济影响。"
+            ],
+            "vocabulary": [
+              {
+                "word": "quintessential",
+                "phonetic": "/ˌkwɪntɪˈsenʃəl/",
+                "part": "adj.",
+                "translation": "典型的；最完美的"
+              },
+              {
+                "word": "reinvent",
+                "phonetic": "/ˌriːɪnˈvent/",
+                "part": "v.",
+                "translation": "重塑；彻底改变"
+              },
+              {
+                "word": "on the verge",
+                "phonetic": "/ɒn ðə vɜːdʒ/",
+                "part": "phr.",
+                "translation": "濒临；接近于"
+              },
+              {
+                "word": "tourist magnet",
+                "phonetic": "/ˈtʊərɪst ˈmægnət/",
+                "part": "n.",
+                "translation": "旅游胜地；吸引游客的地方"
+              },
+              {
+                "word": "flaky",
+                "phonetic": "/ˈfleɪki/",
+                "part": "adj.",
+                "translation": "不稳定的；出现状况的"
+              },
+              {
+                "word": "artificial snow",
+                "phonetic": "/ˌɑːtɪˈfɪʃəl snəʊ/",
+                "part": "n.",
+                "translation": "人工雪"
+              },
+              {
+                "word": "adaptation",
+                "phonetic": "/ˌædəpˈteɪʃən/",
+                "part": "n.",
+                "translation": "适应；适应措施"
+              },
+              {
+                "word": "resilience",
+                "phonetic": "/rɪˈzɪliəns/",
+                "part": "n.",
+                "translation": "韧性；恢复能力"
+              },
+              {
+                "word": "uncertainty",
+                "phonetic": "/ʌnˈsɜːtənti/",
+                "part": "n.",
+                "translation": "不确定性"
+              },
+              {
+                "word": "cooperate",
+                "phonetic": "/kəʊˈɒpəreɪt/",
+                "part": "v.",
+                "translation": "配合；协作"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Leavenworth has built its entire identity, and its economy, around delivering that exact winter fantasy.",
+                "analysis": [
+                  "句子主干是Leavenworth has built identity and economy around...。",
+                  "entire identity和its economy形成并列宾语。",
+                  "around delivering that exact winter fantasy表明经济依赖的核心方式。",
+                  "its entire identity的夸张强调品牌与现实高度绑定。",
+                  "句子为后文气候冲击埋下因果前提。"
+                ],
+                "translation": "Leavenworth将其完整身份和经济都建立在呈现这种冬季幻想之上。"
+              },
+              {
+                "original": "Lately, however, the weather inside that snow globe has been decidedly flaky.",
+                "analysis": [
+                  "Lately限定变化发生在近期。",
+                  "however引入与前文的转折。",
+                  "inside that snow globe用隐喻延续雪景意象。",
+                  "has been decidedly flaky是系表结构，强调天气不稳定。",
+                  "转折句概括气候变化对旅游品牌的直接冲击。"
+                ],
+                "translation": "然而近来，这个雪景球里的天气明显变得不稳定。"
+              },
+              {
+                "original": "Even technology has its limits when temperatures refuse to cooperate.",
+                "analysis": [
+                  "主干是technology has its limits。",
+                  "Even加强让步，说明即使技术介入仍有边界。",
+                  "when引导时间条件从句。",
+                  "temperatures refuse拟人化，强调自然条件的约束。",
+                  "句子形成技术乐观与气候现实之间的张力。"
+                ],
+                "translation": "即使温度拒绝配合，技术也有其局限。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-29",
       "status": "ready",
@@ -2256,477 +2614,6 @@ window.BRIEFING_DATA = {
                   "可用于论述关键技术为何具有战略与经济双重意义。"
                 ],
                 "translation": "半导体处于美中科技竞争的中心。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦 Claude 5.6、GPT-Ada 私有预览和 GPT-Live 全双工视频；所有免费额度、地区与资格仍以官方页面实时口径为准。",
-        "updates": [
-          {
-            "event": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 上线",
-            "summary": "Anthropic 的 Claude Opus 5.6 与 Sonnet 5.6 进入 GitHub Copilot 模型选择器；官方定位分别为复杂 Agent 编码、长任务和高频日常工作。",
-            "howTo": "在受支持 Copilot 计划的模型选择器中选择 Claude Opus 5.6 或 Sonnet 5.6；可在 VS Code、Copilot CLI、github.com 等支持表面使用，未显示时请检查组织策略和灰度状态。",
-            "impact": "学生可用 Sonnet 5.6处理日常代码审查、文档和小型项目，用 Opus 5.6尝试跨文件重构或多步排障；提交前仍需运行测试并复核敏感信息。",
-            "free": "官方说明 Opus 5.6面向 Copilot Pro+、Max、Business 和 Enterprise，Sonnet 5.6面向 Pro、Pro+、Max、Business 和 Enterprise；具体额度、地区和计费官方未统一说明。",
-            "category": "Claude / GitHub Copilot 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-21",
-              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-            }
-          },
-          {
-            "event": "OpenAI GPT-Ada 开启 GitHub Copilot 私有预览",
-            "summary": "OpenAI 的 GPT-Ada 向少量 Copilot Business 和 Enterprise组织开放私有预览，目标是处理复杂、长周期编码任务，并协调多个 Agent。",
-            "howTo": "仅受邀组织可在 Copilot 模型选择器中选择 GPT-Ada；管理员需启用相应模型策略，组织可通过 GitHub 客户渠道申请评估。",
-            "impact": "适合课程或实验室项目中的大型仓库排障、跨文件重构和多步验证；私人预览不保证个人可用，也不应上传未获授权的代码或密钥。",
-            "free": "仅面向选定的 Copilot Business 和 Enterprise组织；配额、地区、费用、期限和申请资格官方未说明。",
-            "category": "OpenAI / GitHub Copilot 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-21",
-              "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
-            }
-          },
-          {
-            "event": "OpenAI GPT-Live-1.2 支持全双工视频",
-            "summary": "OpenAI 将 GPT-Live-1.2 在 ChatGPT 与 API 中扩展为能同时听取语音、观看共享画面并实时回应的全双工视频体验。",
-            "howTo": "在提供 GPT-Live-1.2 的 ChatGPT 界面开启语音与共享视频，或按 OpenAI API 文档接入兼容实时会话；开始前确认账号套餐、地区和内容权限。",
-            "impact": "学生可实时展示手写推导、编程界面或实验步骤并请模型指出问题；涉及考试资料、个人信息或受版权保护内容时应先检查使用规则。",
-            "free": "官方未说明哪些 ChatGPT或API套餐免费、地区是否开放、并发和时长配额，以及超额计费方式。",
-            "category": "OpenAI 实时多模态更新",
-            "source": {
-              "name": "OpenAI 官方公告",
-              "published": "2026-12-18",
-              "url": "https://openai.com/index/introducing-gpt-live-1-2"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free 每月 2,000 次补全",
-            "summary": "GitHub Copilot Free 提供每月代码补全和基础模型入口，不要求信用卡。",
-            "howTo": "注册 GitHub 后在 Copilot 套餐页选择 Free，并在支持的编辑器或 github.com中查看用量。",
-            "impact": "适合课程作业、小型项目补全、代码解释和基础调试。",
-            "free": "官方明确标注 $0/月、每月 2,000 次补全且无需信用卡；聊天、Agent配额和地区官方未统一说明。",
-            "category": "长期免费网页工具",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API Free 层按项目限流",
-            "summary": "Google AI Studio提供 Gemini API Free层，项目可按模型查看 RPM、TPM和RPD等实时限额。",
-            "howTo": "在 Google AI Studio创建项目和API Key，再按官方 REST 或 SDK 文档调用；遇429时降低并发并遵守重置时间。",
-            "impact": "适合文献摘要、翻译、问答原型和小规模图像任务。",
-            "free": "提供 Free层；具体 RPM、TPM、RPD、地区和重置规则以 AI Studio实时限额为准，官方未给固定总额度。",
-            "category": "API 免费层",
-            "source": {
-              "name": "Google Gemini API 官方限额文档",
-              "published": "官方未说明",
-              "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education面向在读学生提供Student Developer Pack，可领取GitHub和合作伙伴资源。",
-            "howTo": "在 GitHub Education提交在读证明并通过审核，随后逐项领取Pack中的权益并阅读合作方条件。",
-            "impact": "适合课程项目、部署练习、开源协作和开发工具试用。",
-            "free": "资格面向学生；单项额度、地区、期限、信用卡要求和续期官方未统一说明。",
-            "category": "学生教育福利",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "DeepSeek-V3.2 模型权重可下载",
-            "summary": "DeepSeek官方在Hugging Face发布DeepSeek-V3.2模型仓库，模型卡标注MIT License。",
-            "howTo": "打开官方模型卡阅读许可、依赖和运行说明，再按仓库步骤下载权重或在兼容平台运行。",
-            "impact": "适合本地推理、课程原型、模型微调实验和离线研究。",
-            "free": "权重和MIT License可下载；账号资格、地区、下载配额、硬件成本和推理费用官方未说明。",
-            "category": "开源模型权重",
-            "source": {
-              "name": "Hugging Face DeepSeek 官方模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
-            }
-          },
-          {
-            "event": "Microsoft Copilot 网页与移动入口",
-            "summary": "Microsoft Copilot提供网页、桌面和移动入口，可进行聊天、搜索和内容整理。",
-            "howTo": "访问 copilot.microsoft.com或下载官方应用并登录，选择聊天、搜索或创作功能。",
-            "impact": "适合中英文提纲、资料归纳、写作练习和日常问答。",
-            "free": "官方未说明固定免费额度、账号要求、地区限制、配额和付费功能边界。",
-            "category": "长期免费网页工具",
-            "source": {
-              "name": "Microsoft Copilot 官方应用页",
-              "published": "官方未说明",
-              "url": "https://copilot.microsoft.com/"
-            }
-          },
-          {
-            "event": "OpenAI ChatGPT 金融服务试用与模型页面",
-            "summary": "OpenAI 官方页面展示 ChatGPT 金融服务的 GPT-6.3 Astra能力，包括金融推理、搜索和公司筛选工具。",
-            "howTo": "访问官方产品页核对是否在所在ChatGPT入口或企业方案中提供，再按页面指引申请或试用。",
-            "impact": "适合经济、金融或商业课题的案例资料整理和公司对比；仍需核对实时财务数据和来源。",
-            "free": "官方未说明免费使用、个人账号资格、地区、配额、试用期限或企业收费。",
-            "category": "限时或地区限定试用",
-            "source": {
-              "name": "OpenAI 官方产品公告",
-              "published": "2026-12-22",
-              "url": "https://openai.com/index/chatgpt-financial-services-updates"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Chile charges Anglo American executives over copper mine river spill",
-            "source": "The Guardian",
-            "published": "2026-12-23",
-            "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-            "readingTime": "8分钟",
-            "topic": "environment and business",
-            "summary": "文章报道智利当局对Anglo American Sur及其高管启动环境刑事调查，并以一次矿井排放污染Santiago Mapocho河为核心事件。报道先交代公司面临停产和危机公关，再呈现公司对安第斯积雪与突变融雪的解释；随后说明河流污染、行政停产和高管赴智利谈判构成复杂的责任链。文章并未直接把雪融解释定性为唯一原因，而是把企业解释放在监管调查与居民公共利益的背景中审视，主旨在于企业事故责任既取决于技术排放数据，也取决于透明披露、政府处置和社区赔偿。",
-            "reason": [
-              "主题属于环境治理、企业责任与跨国商业，贴合考研英语中“经济发展与环境代价”的议题。",
-              "文章先陈述指控，再呈现企业解释、行政措施与公关回应，适合考查立场、证据和因果层次。",
-              "可练习主旨概括、公司责任推断、企业解释可信度、法律与环境政策等细节题。",
-              "词汇涉及spill、executive、discharge、alleged、pollution、comprehensive等，可训练名词化和被动语态。",
-              "写作可借鉴“先陈述事件，再平衡双方解释，最后强调透明监管”的论证结构。"
-            ],
-            "vocabulary": [
-              {
-                "word": "executive",
-                "phonetic": "/ɪgˈzekjətɪv/",
-                "part": "n.",
-                "translation": "高管；主管"
-              },
-              {
-                "word": "alleged",
-                "phonetic": "/əˈledʒd/",
-                "part": "adj.",
-                "translation": "据称的；被指控的"
-              },
-              {
-                "word": "comprehensive",
-                "phonetic": "/ˌkɒmprɪˈhensɪv/",
-                "part": "adj.",
-                "translation": "全面的；综合的"
-              },
-              {
-                "word": "pollution",
-                "phonetic": "/pəˈluːʃn/",
-                "part": "n.",
-                "translation": "污染"
-              },
-              {
-                "word": "discharge",
-                "phonetic": "/ˈdɪstʃɑːdʒ/",
-                "part": "n./v.",
-                "translation": "排放；排出"
-              },
-              {
-                "word": "crisis",
-                "phonetic": "/ˈkraɪsɪs/",
-                "part": "n.",
-                "translation": "危机"
-              },
-              {
-                "word": "regulation",
-                "phonetic": "/ˌregjuˈleɪʃn/",
-                "part": "n.",
-                "translation": "监管；规章"
-              },
-              {
-                "word": "accountability",
-                "phonetic": "/əˌkaʊntəˈbɪləti/",
-                "part": "n.",
-                "translation": "问责制；责任"
-              },
-              {
-                "word": "transparency",
-                "phonetic": "/trænsˈpærənsi/",
-                "part": "n.",
-                "translation": "透明度"
-              },
-              {
-                "word": "remedy",
-                "phonetic": "/ˈremədi/",
-                "part": "n./v.",
-                "translation": "补救；补救措施"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Authorities in Chile say they have launched a comprehensive legal offensive against Anglo American Sur and its executives for alleged environmental crimes.",
-                "analysis": [
-                  "主干是 authorities say they have launched an offensive。",
-                  "comprehensive修饰legal offensive，强调行动范围和强度。",
-                  "against引出起诉对象：公司及其高管。",
-                  "for alleged environmental crimes表明指控尚需由调查和法律程序确认。",
-                  "句子以官方行动为核心，突出新闻的责任争议。"
-                ],
-                "translation": "智利当局表示，他们已对Anglo American Sur及其高管展开全面的法律行动，指控其涉嫌环境犯罪。"
-              },
-              {
-                "original": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw.",
-                "analysis": [
-                  "主干是 Anglo American has blamed the river pollution on...。",
-                  "on引出公司归因的对象。",
-                  "an unusual build-up of snow是环境原因主语成分。",
-                  "followed by a sudden thaw是过去分词短语修饰积雪后续过程。",
-                  "句子体现企业解释，但未证明该解释具有充分因果性。"
-                ],
-                "translation": "Anglo American将河流污染归因于安第斯地区异常积雪，随后又突然融化。"
-              },
-              {
-                "original": "The British firm’s head Duncan Wanblad arrived Tuesday in Chile for talks with the government over the crisis.",
-                "analysis": [
-                  "主干是 Duncan Wanblad arrived in Chile for talks。",
-                  "The British firm’s head是人物身份说明。",
-                  "for talks with the government明确危机协商对象。",
-                  "over the crisis限定商讨事项和语境。",
-                  "句子表明企业已从被调查方转为主动参与危机处置。"
-                ],
-                "translation": "这家英国公司的负责人邓肯·万布拉德星期二抵达智利，与政府就危机展开讨论。"
-              }
-            ]
-          },
-          {
-            "title": "CDC releases a measles-response plan, but it's short on specifics",
-            "source": "NPR",
-            "published": "2026-12-22",
-            "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-            "readingTime": "9分钟",
-            "topic": "health",
-            "summary": "NPR报道美国疾控中心公布阻止麻疹持续传播的框架，但没有说明具体实施步骤、资金、负责人、时间表或衡量指标。文章交代美国刚失去消除持续性麻疹传播的状态，并指出麻疹此后已有近两年持续上升；随后介绍计划以准备、社区信任、疫苗接种、监测和境外传播防控为总体方向。专家被引为批评来源，强调“承认问题”与“形成可执行计划”之间存在明显差距。结论并非否定计划框架，而是指出公共卫生政策只有明确责任主体、预算、期限和绩效指标后才能形成可检查的行动。",
-            "reason": [
-              "主题属于公共健康、疫苗政策与政府执行力，适合考研英语健康及公共治理类阅读。",
-              "文章采用政策公布、背景数据、专家评价和执行建议的递进结构。",
-              "可考查主旨、政策缺口、专家态度、数据时效及未来实施细节等问题。",
-              "词汇涉及outlines、specifics、preparedness、bolster、transmission、accountability等。",
-              "写作可借鉴在政策框架与具体执行之间划分界限，避免把口号当作成果。"
-            ],
-            "vocabulary": [
-              {
-                "word": "outlines",
-                "phonetic": "/ˈaʊtlaɪnz/",
-                "part": "n./v.",
-                "translation": "概要；概述"
-              },
-              {
-                "word": "continual",
-                "phonetic": "/kənˈtɪnjuəl/",
-                "part": "adj.",
-                "translation": "持续的；频繁的"
-              },
-              {
-                "word": "preparedness",
-                "phonetic": "/prɪˈpeədnəs/",
-                "part": "n.",
-                "translation": "应对准备；防备状态"
-              },
-              {
-                "word": "bolster",
-                "phonetic": "/ˈbəʊlstə(r)/",
-                "part": "v.",
-                "translation": "加强；支撑"
-              },
-              {
-                "word": "transmission",
-                "phonetic": "/trænzˈmɪʃn/",
-                "part": "n.",
-                "translation": "传播；传输"
-              },
-              {
-                "word": "vaccine",
-                "phonetic": "/ˈvæksiːn/",
-                "part": "n.",
-                "translation": "疫苗"
-              },
-              {
-                "word": "elimination",
-                "phonetic": "/ɪˌlɪməˈneɪʃn/",
-                "part": "n.",
-                "translation": "消除；根除"
-              },
-              {
-                "word": "implementation",
-                "phonetic": "/ˌɪmplɪmenˈteɪʃn/",
-                "part": "n.",
-                "translation": "实施；执行"
-              },
-              {
-                "word": "metric",
-                "phonetic": "/ˈmetrɪk/",
-                "part": "n.",
-                "translation": "衡量指标"
-              },
-              {
-                "word": "accountability",
-                "phonetic": "/əˌkaʊntəˈbɪləti/",
-                "part": "n.",
-                "translation": "问责制；责任制"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Federal health officials on Tuesday released the outlines of a plan to stop the continual spread of measles in the U.S., but provided little information on specific next steps or whether there will be additional money to fund more work.",
-                "analysis": [
-                  "主句是 officials released the outlines。",
-                  "to stop the continual spread是不定式，说明计划目标。",
-                  "but provided little information形成转折，凸显内容缺口。",
-                  "specific next steps、additional money是并列对象，说明执行和预算均不清。",
-                  "句子同时陈述计划和批评，是标题中on specifics的正文依据。"
-                ],
-                "translation": "联邦卫生官员于星期二公布了阻止麻疹在美国持续传播的计划概要，但几乎没有说明具体下一步或是否会增加资金。"
-              },
-              {
-                "original": "The CDC's plan comes a month after the country lost its status as a nation that had eliminated ongoing measles transmission.",
-                "analysis": [
-                  "主干是 the plan comes a month after...。",
-                  "a month after引入时间先后关系。",
-                  "the country lost...交代政策背景和疫情恶化。",
-                  "that had eliminated ongoing measles transmission是定语从句，说明此前状态。",
-                  "句子把新计划置于公共卫生地位变化之后，增强紧迫感。"
-                ],
-                "translation": "疾控中心的计划发布于美国失去其消除持续性麻疹传播国家地位一个月之后。"
-              },
-              {
-                "original": "The information released Tuesday offers an overarching future strategy focused on preparedness and response, winning trust from communities, bolstering vaccination efforts, improving tracking and taking steps to help stop outbreaks outside the U.S.",
-                "analysis": [
-                  "主干是 the information offers a strategy。",
-                  "focused on引出五个并列方向。",
-                  "winning trust、bolster、improve、stop分别是语义上不同的行动目标。",
-                  "outside the U.S.把防控范围从国内扩展到国际。",
-                  "句子是宏观概述，解释为什么标题批评的是具体度而非方向。"
-                ],
-                "translation": "星期二公布的信息提出了宏观长期策略，重点包括准备和应对、赢得社区信任、加强疫苗接种、改进监测以及采取措施阻止美国境外的疫情。"
-              }
-            ]
-          },
-          {
-            "title": "PM says smartphones for young children like giving them cigarettes",
-            "source": "BBC News",
-            "published": "2026-12-22",
-            "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo",
-            "readingTime": "7分钟",
-            "topic": "education and society",
-            "summary": "BBC报道英国前首相Andy Burnham提出，向小学阶段儿童提供智能手机近似于“给他们买一包香烟”，并支持政府就禁止或劝阻低龄儿童使用智能手机进行咨询。文章引用Ofcom统计说明部分低龄儿童已拥有手机，并指出接近所有儿童所用手机都是智能手机；作者又引用政客和学校领导的观点，在“借手机定位安全”和“引发校外伤害效应”之间展示争议。报道还指出新指导将仅适用于英格兰，并将与未成年人社交媒体禁令衔接。其结构重点是用类比吸引注意，再用数据、相反理由和政策范围限制来呈现一项教育与家庭议题。",
-            "reason": [
-              "主题属于青少年教育、家庭治理和数字生活，贴合考研英语常考的社会行为与政策议题。",
-              "文章先用争议性类比，再提供数据、反方理由和政策适用范围，是典型新闻论证结构。",
-              "可练习主旨概括、数据推断、作者中立性、政策适用范围及政策利弊题。",
-              "词汇涉及guidance、developmental、mental health、harmful effects和ban等。",
-              "写作可借鉴用数据限定夸张类比，并区分政策建议与已颁布法规。"
-            ],
-            "vocabulary": [
-              {
-                "word": "guidance",
-                "phonetic": "/ˈgaɪdns/",
-                "part": "n.",
-                "translation": "指导；引导"
-              },
-              {
-                "word": "primary school-aged",
-                "phonetic": "/ˈpraɪməri skuːl eɪdʒd/",
-                "part": "adj.",
-                "translation": "适龄小学阶段的"
-              },
-              {
-                "word": "developmental",
-                "phonetic": "/dɪˌveləpˈmentl/",
-                "part": "adj.",
-                "translation": "发展的；与发育有关的"
-              },
-              {
-                "word": "harmful",
-                "phonetic": "/ˈhɑːmfəl/",
-                "part": "adj.",
-                "translation": "有害的"
-              },
-              {
-                "word": "ban",
-                "phonetic": "/bæn/",
-                "part": "n./v.",
-                "translation": "禁止；禁令"
-              },
-              {
-                "word": "consult",
-                "phonetic": "/kənˈsʌlt/",
-                "part": "v.",
-                "translation": "咨询；征询意见"
-              },
-              {
-                "word": "acknowledge",
-                "phonetic": "/əkˈnɒlɪdʒ/",
-                "part": "v.",
-                "translation": "承认；认可"
-              },
-              {
-                "word": "track",
-                "phonetic": "/træk/",
-                "part": "v./n.",
-                "translation": "跟踪；追踪"
-              },
-              {
-                "word": "applicable",
-                "phonetic": "/əˈplɪkəbl/",
-                "part": "adj.",
-                "translation": "适用的；可应用的"
-              },
-              {
-                "word": "oversight",
-                "phonetic": "/ˈəʊvəsaɪt/",
-                "part": "n.",
-                "translation": "监督；疏忽（此处为监督）"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Giving a primary school-aged child a smartphone is like buying them a pack of cigarettes, Prime Minister Andy Burnham has said.",
-                "analysis": [
-                  "主干是 Giving a child a smartphone is like buying cigarettes。",
-                  "Giving a primary school-aged child a smartphone是动名词主语。",
-                  "like引导类比，强调风险和不必要性。",
-                  "Prime Minister Andy Burnham has said是被动式插入表明引语来源。",
-                  "句子使用强烈修辞，随后应结合数据和反方观点判断其证据强度。"
-                ],
-                "translation": "首相安迪·伯纳姆表示，把智能手机交给小学年龄的孩子，就像给他们买了一包香烟。"
-              },
-              {
-                "original": "According to Ofcom, 56% of 10-year-olds have a phone, rising to 83% for 11-year-olds.",
-                "analysis": [
-                  "句子主干是 56% of 10-year-olds have a phone。",
-                  "According to Ofcom是出处标记。",
-                  "rising to 83%为现在分词短语补充年龄变化。",
-                  "两个数字形成对比，说明低龄用户覆盖率随年龄快速提高。",
-                  "句子提供定量证据，防止只凭个人印象讨论。"
-                ],
-                "translation": "据Ofcom统计，56%的10岁儿童拥有一部手机，这一比例在11岁儿童中升至83%。"
-              },
-              {
-                "original": "He acknowledged that some parents gave their children smartphones in order to keep track of where they were.",
-                "analysis": [
-                  "主干是 He acknowledged that...。",
-                  "that引导宾语从句，呈现家长的实际动机。",
-                  "in order to keep track of where they were说明定位和安全目的。",
-                  "句子承认支持方理由，体现报道的平衡结构。",
-                  "主语He指代Burnham，保留人物评价与其立场。"
-                ],
-                "translation": "他承认，一些家长给孩子智能手机是为了随时知道他们身处何处。"
               }
             ]
           }
