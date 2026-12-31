@@ -1,6 +1,364 @@
 window.BRIEFING_DATA = {
-  "updatedAt": "2026-12-30T11:22:19+08:00",
+  "updatedAt": "2026-12-31T11:31:47+08:00",
   "issues": [
+    {
+      "date": "2026-12-31",
+      "status": "ready",
+      "ai": {
+        "intro": "今日聚焦 Gemini后训练与安全Agent、GM车载OnStar助手，以及Anthropic对前沿AI研究的训练与预训练限制；配额、地区和到期日均以官方实时页面为准。",
+        "updates": [
+          {
+            "event": "Google 报告 Gemini后训练与安全Agent改进",
+            "summary": "Google于2026年12月22日发布Gemini团队访谈：新后训练流程使对多步Agent任务的失配降至千分之一以内，编码任务绕过捷径的比例降至1.2%；官方同时说明，真实场景会叠加沙箱、权限边界、提示注入防护和实时监控。",
+            "howTo": "在Google AI Studio或Gemini App使用Gemini；让模型完成多步研究或编程时，在独立工作区、工具权限和沙箱中运行，并要求最终输出附来源或测试证据。",
+            "impact": "学生可用Gemini拆分文献检索、代码调试和实验复现，但应逐项核对中间步骤；Agent任务应限制外发、文件写入和安装权限。",
+            "free": "官方未说明该后训练改进的免费额度、地区资格、配额或到期日；Google提到的内部评测数据不等同于公开用户配额承诺。",
+            "category": "Gemini 模型与Agent能力",
+            "source": {
+              "name": "Google 官方博客",
+              "published": "2026-12-22",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+            }
+          },
+          {
+            "event": "GM 与 Google Cloud 合作上线 Gemini车载OnStar助手",
+            "summary": "Google于2026年12月22日宣布，通用汽车的新OnStar AI Assistant由Google Cloud Automotive agent in Gemini for customer experience和Gemini前沿模型驱动，可结合车辆状态与自然语言完成更复杂的车内对话和控制。",
+            "howTo": "在已配备新OnStar AI Assistant的支持车辆中通过语音自然询问导航、车辆状态或车内控制；具体车型、交付区域和功能入口以通用汽车或经销商公告为准。",
+            "impact": "学生可了解多模态、上下文感知和车辆工具调用如何在真实场景中组合，但高风险操作仍应设置确认步骤并核对车辆系统反馈。",
+            "free": "官方未说明面向用户的免费使用期限、订阅包含项、地区资格或配额；页面未提供定价或统一开通日期。",
+            "category": "Gemini 汽车与Agent应用",
+            "source": {
+              "name": "Google Cloud 官方博客",
+              "published": "2026-12-22",
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
+            }
+          },
+          {
+            "event": "Anthropic 收紧下一代Opus的AI研究与预训练能力",
+            "summary": "Anthropic于2026年12月18日说明，将阻断对下一代Opus模型进行可显著推进模型能力的预训练研究，并放慢Claude进行LLM研发的速度；训练中的拒绝仍存在，但会叠加高风险阻断作为纵深防御。",
+            "howTo": "使用Claude与API时，可继续将普通编程、论文和软件任务交给模型；涉及AI自我改进、自动化预训练或大规模扩展研究时，先核对Anthropic政策和可用模型能力边界。",
+            "impact": "学生和研究人员可据此规划合规的模型评测、代码实验和论文复现，不应把“更强推理能力”当作绕过安全限制或开展高风险模型训练的许可。",
+            "free": "官方未说明该安全限制是否改变Claude免费额度、API定价、地区资格或配额；页面只说明能力限制会纳入未来模型。",
+            "category": "Claude 安全与研究治理",
+            "source": {
+              "name": "Anthropic 官方公告",
+              "published": "2026-12-18",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            }
+          }
+        ],
+        "deals": [
+          {
+            "event": "ChatGPT Free 长期免费入口",
+            "summary": "OpenAI官方定价页列出$0/月的Free；可在网页、iOS和Android登录使用聊天、受限上传、图像、语音、记忆和部分深度研究功能。",
+            "howTo": "打开chatgpt.com或官方App注册账号并选择Free；上传前核对实时用量提示、隐私设置和模型可用性。",
+            "impact": "适合英文改写、阅读提纲、代码解释和课程复盘；批量或高负载任务可先用小范围测试。",
+            "free": "官方标注$0/月；精确配额、地区资格、文本聊天滥用限制和到期日官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "OpenAI 官方定价",
+              "published": "官方未说明",
+              "url": "https://chatgpt.com/pricing/"
+            }
+          },
+          {
+            "event": "Claude Free 长期免费账号",
+            "summary": "Anthropic官方定价页列出$0的Free；网页、桌面和移动端可使用聊天、动态用量、文件、网页搜索、代码运行和Artifacts等功能。",
+            "howTo": "登录claude.ai并选择Free；上传公开资料或粘贴文本后要求逐条引用，再按实时用量提示控制长任务。",
+            "impact": "适合论文提纲、代码审查、英文润色和资料整理；大文档或高负载任务可能更快触发动态上限。",
+            "free": "官方标注$0；精确配额、地区资格和到期日官方未说明。",
+            "category": "长期免费网页/App",
+            "source": {
+              "name": "Anthropic Claude 官方定价",
+              "published": "官方未说明",
+              "url": "https://claude.com/pricing"
+            }
+          },
+          {
+            "event": "GitHub Copilot Free 每月补全入口",
+            "summary": "GitHub官方定价页列出$0的Copilot Free，每月提供2,000次代码补全，并可访问编辑器内Copilot功能和列出的模型选项。",
+            "howTo": "登录GitHub Copilot页面选择Free，再在VS Code、Visual Studio、JetBrains、Xcode、Neovim或Eclipse等官方支持平台登录。",
+            "impact": "适合课程项目、补全、测试草稿和编辑器内提问；可把配额用于关键代码段，而不是高频批量生成。",
+            "free": "官方标注$0且无需信用卡；补全配额为每月2,000次，聊天配额、地区资格和到期日官方未说明。",
+            "category": "长期免费开发工具",
+            "source": {
+              "name": "GitHub Copilot 官方定价",
+              "published": "官方未说明",
+              "url": "https://github.com/features/copilot/plans"
+            }
+          },
+          {
+            "event": "Google Colab 免费Notebook入口",
+            "summary": "Google Colab官方注册页提供可登录使用的免费浏览器Notebook，适合运行Python、调用GPU/TPU资源和保存课程项目。",
+            "howTo": "打开colab.research.google.com/signup或直接打开Colab，登录Google账号，创建Notebook并在运行时选择可用硬件。",
+            "impact": "适合机器学习作业、数据可视化、论文复现和算法演示；依赖资源分配和实时可用性。",
+            "free": "官方提供免费入口；精确算力配额、地区资格、时限、GPU/TPU可用性和到期日官方未说明。",
+            "category": "长期免费学习与计算工具",
+            "source": {
+              "name": "Google Colab 官方注册页",
+              "published": "官方未说明",
+              "url": "https://colab.research.google.com/signup"
+            }
+          },
+          {
+            "event": "GitHub Education 学生免费开发资源",
+            "summary": "GitHub Education面向合格学生提供GitHub Pro、每月3,000分钟Actions、180小时Codespaces、2 GB Packages存储、20 GB Codespaces存储和Student Developer Pack等资源。",
+            "howTo": "登录GitHub Education学生页面提交在读证明或学校邮箱完成年龄和学籍验证，通过后领取资源并核对合作福利条款。",
+            "impact": "适合课程仓库、自动化测试、云端开发和开源协作；可在验证有效期内使用，每项合作福利仍需单独核验。",
+            "free": "官方列出上述额度；学生资格、地区、续期和合作福利截止日期官方未统一说明。",
+            "category": "学生教育福利",
+            "source": {
+              "name": "GitHub Education 官方学生页",
+              "published": "官方未说明",
+              "url": "https://github.com/education/students"
+            }
+          },
+          {
+            "event": "NotebookLM 免费研究与学习入口",
+            "summary": "Google NotebookLM可基于用户上传或选择的资料生成摘要、音频概览、测验、闪卡、思维导图、幻灯片和数据表，并尽量将回答关联到来源。",
+            "howTo": "访问notebooklm.google并用Google账号创建笔记本，上传公开文档或链接后要求逐条引用来源，再生成测验或音频概览复习。",
+            "impact": "适合考研英语精读、文献综述、课程笔记和口语复述；结论仍需逐条与原文核对。",
+            "free": "官方提供直接入口；精确免费配额、地区资格、账户限制和到期日官方未说明。",
+            "category": "长期免费学习工具",
+            "source": {
+              "name": "Google NotebookLM 官方主页",
+              "published": "官方未说明",
+              "url": "https://notebooklm.google/"
+            }
+          }
+        ]
+      },
+      "english": {
+        "articles": [
+          {
+            "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+            "source": "The Guardian",
+            "published": "2026-12-30",
+            "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+            "readingTime": "约12分钟",
+            "topic": "environment",
+            "summary": "文章从太平洋El Niño引发的洪水、泥石流、干旱和全球气温回升切入，指出人类排放的全球变暖叠加周期性海洋热量释放，正在同时制造东部和西部太平洋的对立灾害：东部国家遭受暴雨和滑坡，西部岛屿则面临缺水与粮食短缺。报道以厄瓜多尔、秘鲁、玻利维亚、加利福尼亚和南太平洋国家为例，展示灾害的层级结构、国际援助和基础设施影响；后半部分转向农业与采矿，把气候冲击与粮食产量、通胀和商品供给相连。结论强调El Niño即使减弱后，其全球影响仍可能持续数月，并警告2027年可能继续刷新极端温度。",
+            "reason": [
+              "主题属于环境与气候风险，贴近考研英语中的社会治理、跨国援助和可持续发展议题。",
+              "文章采用现象—地域证据—援助与经济影响—长期预测的递进结构。",
+              "可训练主旨判断、因果关系、数字细节定位、作者态度及段落例证题。",
+              "词汇覆盖atmospheric river、mudslide、drought、humanitarian relief等学术与媒体表达。",
+              "写作可借鉴“自然现象叠加人为因素—对立性影响—跨区域援助—长期后果”的论证框架。"
+            ],
+            "vocabulary": [
+              {
+                "word": "devastate",
+                "phonetic": "/ˈdevəsteɪt/",
+                "part": "v.",
+                "translation": "使荒废；严重破坏"
+              },
+              {
+                "word": "mudslide",
+                "phonetic": "/ˈmʌdslaɪd/",
+                "part": "n.",
+                "translation": "泥石流；山体滑坡"
+              },
+              {
+                "word": "arid",
+                "phonetic": "/ˈærɪd/",
+                "part": "adj.",
+                "translation": "干旱的；贫瘠的"
+              },
+              {
+                "word": "displace",
+                "phonetic": "/dɪsˈpleɪs/",
+                "part": "v.",
+                "translation": "迫使迁移；取代"
+              },
+              {
+                "word": "humanitarian",
+                "phonetic": "/hjuːˌmænɪˈteəriən/",
+                "part": "adj.",
+                "translation": "人道主义的"
+              },
+              {
+                "word": "parched",
+                "phonetic": "/pɑːtʃt/",
+                "part": "adj.",
+                "translation": "干透的；极度缺水的"
+              },
+              {
+                "word": "shortfall",
+                "phonetic": "/ˈʃɔːtfɔːl/",
+                "part": "n.",
+                "translation": "不足；短缺"
+              },
+              {
+                "word": "disrupted",
+                "phonetic": "/dɪsˈrʌptɪd/",
+                "part": "adj./v.",
+                "translation": "被扰乱的；中断的"
+              },
+              {
+                "word": "respite",
+                "phonetic": "/ˈrespɪt/",
+                "part": "n.",
+                "translation": "暂缓；喘息"
+              },
+              {
+                "word": "persistent",
+                "phonetic": "/pəˈsɪstənt/",
+                "part": "adj.",
+                "translation": "持续的；顽固的"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "The periodic discharge of heat from the world’s biggest ocean is adding to human-driven global heating and inflicting a rising toll on many countries.",
+                "analysis": [
+                  "句子主干是The periodic discharge is adding and inflicting。",
+                  "介词短语from the world’s biggest ocean修饰discharge。",
+                  "现在分词adding和inflicting并列，强调叠加与结果。",
+                  "并列动词将自然周期与人为变暖并置。",
+                  "rising toll是抽象名词化表达，适合概括灾害成本。"
+                ],
+                "translation": "世界最大海洋周期性释放的热量正在叠加人为导致的全球变暖，并给多个国家带来越来越重的损失。"
+              },
+              {
+                "original": "As has been the case with previous El Niño events, the southern and western areas of the Pacific have suffered the opposite problem.",
+                "analysis": [
+                  "句子以As从句建立与既往事件的类比关系。",
+                  "主干是the areas have suffered the opposite problem。",
+                  "介词短语in previous El Niño events限定比较对象。",
+                  "opposite problem体现文章东湿西旱的对照结构。",
+                  "该句可用于宏观分析中的“历史对比—现状延续”表达。"
+                ],
+                "translation": "与以往的厄尔尼诺事件一样，太平洋南部和西部地区遭遇了相反的问题。"
+              },
+              {
+                "original": "Longer-term threats include reduced food production, higher imports and inflation pressures on international markets.",
+                "analysis": [
+                  "主干是threats include three nominal objects。",
+                  "reduced、higher和inflation都是修饰名词的降格表达。",
+                  "三个并列名词短语表现气候冲击的链式经济影响。",
+                  "include明确表述列举而非因果证明。",
+                  "句型适合把环境事件扩展为经济后果。"
+                ],
+                "translation": "更长期的威胁包括粮食产量下降、进口增加以及国际市场上的通胀压力。"
+              }
+            ]
+          },
+          {
+            "title": "How the social safety net has shrunk under Trump",
+            "source": "NPR",
+            "published": "2026-12-30",
+            "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+            "readingTime": "约14分钟",
+            "topic": "society",
+            "summary": "文章以特朗普执政期间美国社会保障网络收缩为主线，比较食品援助、医疗保险和住房补助的政策变化及其实际影响。它说明《大漂亮法案》削减资助、扩大工作要求，近600万人失去食品援助，其中一部分是文书、面谈或材料失误所致；同时指出工作要求对就业提升的证据有限。文章进一步分析新生效或面临法律争议的Medicaid工作要求、无证家庭住房限制和HUD人员削减，既呈现支持者对节省成本与定向救助的理由，也引用州政府混乱、程序性拒绝和无家可归者处境作为反证。结论是减少联邦救助政策会受国会、总统否决权、司法裁决和地方执行能力共同制约。",
+            "reason": [
+              "主题涉及社会福利、贫困、医疗和住房，具有考研英语常见的公共政策议题价值。",
+              "文章采用政策背景—三项领域—支持与反对证据—执行问题—政治约束的完整结构。",
+              "可训练数字细节、政策因果、观点对比、态度推断和法律/行政术语题。",
+              "词汇覆盖work requirement、disenroll、procedural reasons、chilling effect等抽象表达。",
+              "写作可借鉴“政策目标—执行机制—数据证据—群体影响—制度制约”的论证框架。"
+            ],
+            "vocabulary": [
+              {
+                "word": "safety net",
+                "phonetic": "/ˈseɪfti net/",
+                "part": "n.",
+                "translation": "社会保障网；安全屏障"
+              },
+              {
+                "word": "work requirement",
+                "phonetic": "/wɜːk rɪˈkwaɪəmənt/",
+                "part": "n.",
+                "translation": "工作要求；就业条件"
+              },
+              {
+                "word": "disenroll",
+                "phonetic": "/ˌdɪsɪnˈrəʊl/",
+                "part": "v.",
+                "translation": "取消资格；使退出登记"
+              },
+              {
+                "word": "procedural",
+                "phonetic": "/prəˈsiːdʒərəl/",
+                "part": "adj.",
+                "translation": "程序性的"
+              },
+              {
+                "word": "chilling effect",
+                "phonetic": "/ˈtʃɪlɪŋ ɪˈfekt/",
+                "part": "n.",
+                "translation": "寒蝉效应；抑制性影响"
+              },
+              {
+                "word": "eligible",
+                "phonetic": "/ˈelɪdʒəbl/",
+                "part": "adj.",
+                "translation": "符合资格的"
+              },
+              {
+                "word": "self-sufficiency",
+                "phonetic": "/ˌself səˈfɪʃənsi/",
+                "part": "n.",
+                "translation": "自给自足；自立"
+              },
+              {
+                "word": "subsidized",
+                "phonetic": "/ˈsʌbsɪdaɪzd/",
+                "part": "adj.",
+                "translation": "获得补贴的"
+              },
+              {
+                "word": "confusion",
+                "phonetic": "/kənˈfjuːʒən/",
+                "part": "n.",
+                "translation": "混乱；困惑"
+              },
+              {
+                "word": "reallocate",
+                "phonetic": "/ˌriːˈæləkeɪt/",
+                "part": "v.",
+                "translation": "重新分配"
+              }
+            ],
+            "sentences": [
+              {
+                "original": "Affordability tops the agenda for Democrats as they prepare to take charge in Congress.",
+                "analysis": [
+                  "主干是Affordability tops the agenda。",
+                  "for Democrats限定议题对谁具有优先性。",
+                  "as从句交代政治时间和角色变化。",
+                  "tops the agenda是抽象比喻性表达。",
+                  "句子为后文的政策调整和党派博弈铺垫。"
+                ],
+                "translation": "随着民主党准备在国会掌握更多权力，可负担性成为他们的首要议题。"
+              },
+              {
+                "original": "Federal food aid is facing its fastest decline in decades since the passage of President Trump’s signature domestic policy law.",
+                "analysis": [
+                  "主干是Federal food aid is facing its fastest decline。",
+                  "介词短语in decades限定下降速度的历史尺度。",
+                  "since引出政策变化与结果之间的时间关系。",
+                  "signature domestic policy law是对一项核心政策的修饰。",
+                  "该句用最快下降这一夸张但有数据支撑的表达建立争议。"
+                ],
+                "translation": "自特朗普总统的标志性国内政策法案通过以来，联邦食品援助正面临数十年来最快的下降。"
+              },
+              {
+                "original": "There’s little evidence that work requirements boost employment.",
+                "analysis": [
+                  "主干是There is little evidence。",
+                  "that从句说明证据所指的内容。",
+                  "work requirements是政策中较大的名词短语主语。",
+                  "little evidence弱化了政策的就业效果依据。",
+                  "该句体现反驳结构，可用于议论文中的证据评价。"
+                ],
+                "translation": "几乎没有证据表明工作要求能够促进就业。"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-30",
       "status": "ready",
@@ -2256,364 +2614,6 @@ window.BRIEFING_DATA = {
                   "可用于写作中通过简短口语句强化批判。"
                 ],
                 "translation": "实际上没人真正会读这些条款。"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "status": "ready",
-      "ai": {
-        "intro": "今日更新聚焦 GitHub Copilot 的模型扩展、OpenAI 的可编辑动画预览和可核验的免费资源；免费额度、地区与资格以官方实时页面为准。",
-        "updates": [
-          {
-            "event": "Claude Opus 5.6 与 Sonnet 5.6 在 GitHub Copilot 正式开放",
-            "summary": "Anthropic 的 Claude Opus 5.6 和 Sonnet 5.6 已在 GitHub Copilot 中全面开放。Opus 可用于复杂编码任务，Sonnet 适合速度与成本较均衡的日常工作。",
-            "howTo": "在支持的 GitHub Copilot 模型选择器中选择 Claude Opus 5.6 或 Sonnet 5.6；可在 VS Code、Copilot CLI 或 GitHub 兼容入口使用，未显示时检查账号计划和组织策略。",
-            "impact": "学生可用 Sonnet 处理代码解释和小型重构，用 Opus尝试跨文件排障或较复杂的项目任务；所有改动仍需运行测试并人工复核。",
-            "free": "官方确认两款模型已在 Copilot 中全面开放，但未统一说明个人或企业套餐中的免费额度、地区和计费规则；Opus涉及企业合规选项。",
-            "category": "Claude / GitHub Copilot 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-21",
-              "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-            }
-          },
-          {
-            "event": "OpenAI GPT-Ada 进入 GitHub Copilot 私有预览",
-            "summary": "OpenAI 的 GPT-Ada 仅向 GitHub Copilot 的少量获选客户开放私有预览，可在 Copilot 模型选择器中测试。",
-            "howTo": "仅受邀客户可在 Copilot 模型选择器中看到 GPT-Ada；管理员需确认组织策略，普通个人账号不能自行假定已获得访问权。",
-            "impact": "适合课程或实验室项目在获批组织内试做大型仓库分析、跨文件修改和多步验证；不要上传未获授权代码、密钥或考试材料。",
-            "free": "官方明确为limited group private preview，配额、地区、费用、期限和申请资格官方未说明。",
-            "category": "OpenAI / GitHub Copilot 更新",
-            "source": {
-              "name": "GitHub 官方 Changelog",
-              "published": "2026-12-21",
-              "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
-            }
-          },
-          {
-            "event": "OpenAI 展示通过对话生成并精修可编辑动画",
-            "summary": "OpenAI 的“Animating worlds”预览展示 GPT-Ada 如何为动画场景生成环境、角色、灯光、视角和物理效果，并允许通过对话或手工继续精修。",
-            "howTo": "访问 OpenAI 官方文章查看 OpenAI Voyager 研究展示；Voyager 页面说明能力正向少数公司和研究组织提供早期访问，不代表所有用户可立即生成。",
-            "impact": "学生可用类比方法规划视频或课件动画，先写镜头分镜，再用可用创作工具逐步调整角色、光线、动作和声音。",
-            "free": "官方未说明公开可用入口、费用、配额、地区或试用期限；仅获选公司和研究组织获得早期访问。",
-            "category": "OpenAI 创作工具预览",
-            "source": {
-              "name": "OpenAI 官方公告",
-              "published": "2026-12-23",
-              "url": "https://openai.com/index/animating-worlds/"
-            }
-          }
-        ],
-        "deals": [
-          {
-            "event": "GitHub Copilot Free",
-            "summary": "Copilot Free 提供网页与编辑器中的免费代码补全和聊天入口，无需信用卡。",
-            "howTo": "登录 GitHub，在 Copilot 套餐页选择 Free，再在 VS Code 或支持的 GitHub 入口使用；用量可在账户或编辑器中查看。",
-            "impact": "适合课程作业、代码解释、单元测试草稿和小型项目调试。",
-            "free": "官方定价明确标注 $0/月，具体补全、聊天、地区和月度配额以套餐页面实时说明为准。",
-            "category": "长期免费网页/App",
-            "source": {
-              "name": "GitHub Copilot 官方定价",
-              "published": "官方未说明",
-              "url": "https://github.com/features/copilot/plans"
-            }
-          },
-          {
-            "event": "Gemini API Free tier",
-            "summary": "Google AI Studio 为 Gemini API 提供按项目的 Free tier，并公开各模型实时 RPM、TPM 和 RPD 限额。",
-            "howTo": "在 Google AI Studio 创建项目和 API Key，按官方 REST 或 SDK 文档调用；遇 429 时遵守页面上的重置时间和并发限制。",
-            "impact": "适合文献摘要、翻译、问答原型和小规模图像或文本实验。",
-            "free": "有 Free tier，但具体 RPM、TPM、RPD、地区、模型资格和计费边界以 AI Studio 实时限额为准。",
-            "category": "API 免费层",
-            "source": {
-              "name": "Google Gemini API 官方限额文档",
-              "published": "官方未说明",
-              "url": "https://aistudio.google.com/docs/rate-limits"
-            }
-          },
-          {
-            "event": "GitHub Student Developer Pack",
-            "summary": "GitHub Education 面向合格学生提供 Student Developer Pack，可领取开发工具和云资源等合作福利。",
-            "howTo": "在 GitHub Education 提交在读证明并通过审核，逐项领取 Pack 中的权益并阅读合作方条件。",
-            "impact": "适合课程项目、部署练习、开源协作和开发工具试用。",
-            "free": "资格面向学生；每项额度、地区、期限、信用卡要求和续期官方未统一说明。",
-            "category": "学生教育福利",
-            "source": {
-              "name": "GitHub Education 官方页面",
-              "published": "官方未说明",
-              "url": "https://education.github.com/pack"
-            }
-          },
-          {
-            "event": "DeepSeek-V3.2 模型权重",
-            "summary": "DeepSeek 官方 Hugging Face 模型仓库发布 DeepSeek-V3.2 权重，模型卡标注 MIT License。",
-            "howTo": "在官方模型卡阅读许可、依赖和运行说明，再按仓库步骤下载权重或在兼容平台运行。",
-            "impact": "适合本地推理、课程原型、模型微调实验和离线研究。",
-            "free": "权重可下载且标注 MIT License；账号资格、地区、下载配额、硬件成本和推理费用官方未说明。",
-            "category": "开源模型权重",
-            "source": {
-              "name": "Hugging Face DeepSeek 官方模型卡",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
-            }
-          },
-          {
-            "event": "Microsoft Copilot 网页入口",
-            "summary": "Microsoft Copilot 提供官方网页入口，可进行聊天、搜索和内容整理。",
-            "howTo": "访问 copilot.microsoft.com 或官方应用入口登录并选择聊天、搜索或创作功能。",
-            "impact": "适合中英文提纲、资料归纳、写作练习和日常问答。",
-            "free": "官方未说明固定免费额度、账号要求、地区限制、配额和付费功能边界。",
-            "category": "长期免费网页/App",
-            "source": {
-              "name": "Microsoft Copilot 官方页面",
-              "published": "官方未说明",
-              "url": "https://copilot.microsoft.com/"
-            }
-          },
-          {
-            "event": "Hugging Face 免费模型与推理入口",
-            "summary": "Hugging Face 提供公开模型仓库和浏览器侧免费试用入口，部分模型可直接查询或在免费工作流中运行。",
-            "howTo": "打开官方模型卡或 Space，先阅读许可和运行说明，再在浏览器或按官方文档调用。",
-            "impact": "适合模型比较、论文复现、翻译、图像和语音任务原型。",
-            "free": "部分模型和 Space 可免费使用；每日额度、地区、账号资格、付费算力和模型许可以具体官方页面为准，官方未统一说明。",
-            "category": "免费模型与工具入口",
-            "source": {
-              "name": "Hugging Face 官方模型/Space 页面",
-              "published": "官方未说明",
-              "url": "https://huggingface.co/models"
-            }
-          }
-        ]
-      },
-      "english": {
-        "articles": [
-          {
-            "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-            "source": "The Guardian",
-            "published": "2026-12-23",
-            "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-            "readingTime": "8分钟",
-            "topic": "environment and society",
-            "summary": "文章报道玻利维亚的强降雨引发采矿隧道被洪水淹没，救援人员和军方随后试图通过氧气管、抽水泵及通风井营救被困矿工，同时巴拉圭因帕拉圭河持续上涨宣布全国气候灾难。报道先交代搜救进展和失踪矿工人数，再描述道路受阻、桥梁损毁及救援中的高海拔、夜间低能见度等困难，最后把暴雨归因于 El Niño现象及其在拉丁美洲已造成的广泛影响。文章的核心并非只强调自然灾害，也呈现了政府动员、家庭焦虑和跨国气候风险如何共同构成公共危机。",
-            "reason": [
-              "主题属于环境、自然灾害与公共治理，贴合考研英语中“极端气候、应急机制与社会代价”的常见议题。",
-              "报道采用倒金字塔式结构：先给救援核心数据，再叙述救援措施、现场阻碍与灾害影响。",
-              "可练习主旨概括、数字细节、原因推断、救援措施排序及“被动与从属结构”理解。",
-              "vocabulary涵盖torrential、mobilise、subsidence、tunnel、disaster等环境与灾害词汇。",
-              "写作可借鉴“先陈述危机，再列出官方措施和结构性困难，最后上升到气候治理”的论证结构。"
-            ],
-            "vocabulary": [
-              {
-                "word": "torrential",
-                "phonetic": "/təˈrenʃl/",
-                "part": "adj.",
-                "translation": "倾盆的；猛烈的"
-              },
-              {
-                "word": "trigger",
-                "phonetic": "/ˈtrɪgə(r)/",
-                "part": "v.",
-                "translation": "引发；触发"
-              },
-              {
-                "word": "inundate",
-                "phonetic": "/ˈɪnʌndeɪt/",
-                "part": "v.",
-                "translation": "淹没；使泛滥"
-              },
-              {
-                "word": "mobilise",
-                "phonetic": "/ˈməʊbəlaɪz/",
-                "part": "v.",
-                "translation": "动员；调动"
-              },
-              {
-                "word": "visibility",
-                "phonetic": "/ˌvɪzəˈbɪləti/",
-                "part": "n.",
-                "translation": "能见度"
-              },
-              {
-                "word": "ventilation",
-                "phonetic": "/ˌventɪˈleɪʃn/",
-                "part": "n.",
-                "translation": "通风"
-              },
-              {
-                "word": "subside",
-                "phonetic": "/səbˈsaɪd/",
-                "part": "v.",
-                "translation": "平息；下沉"
-              },
-              {
-                "word": "disaster",
-                "phonetic": "/dɪˈzɑːstə(r)/",
-                "part": "n.",
-                "translation": "灾难"
-              },
-              {
-                "word": "relentless",
-                "phonetic": "/rɪˈlentləs/",
-                "part": "adj.",
-                "translation": "持续不减的"
-              },
-              {
-                "word": "phenomenon",
-                "phonetic": "/fəˈnɒmɪnən/",
-                "part": "n.",
-                "translation": "现象"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "Torrential rain on Monday and Tuesday caused a river to overflow, triggering a flash flood that inundated the mine.",
-                "analysis": [
-                  "句子主干是torrential rain caused a river to overflow。",
-                  "triggering a flash flood是现在分词短语作结果状语。",
-                  "that引导定语从句修饰flash flood并说明淹没对象。",
-                  "rain与river、flood、mine构成清晰的因果链。",
-                  "可提取“X caused Y, triggering Z”这一因果写作结构。"
-                ],
-                "translation": "周一和周二的暴雨导致河流决堤，引发山洪淹没了矿井。"
-              },
-              {
-                "original": "Access roads were blocked and bridges reportedly destroyed, complicating the response in difficult terrain.",
-                "analysis": [
-                  "主干为access roads were blocked and bridges were reportedly destroyed。",
-                  "reportedly表示报道所称，体现新闻中谨慎的措辞。",
-                  "complicating the response是分词结构表示伴随或后果。",
-                  "并列动词blocked和destroyed强调基础设施同时受损。",
-                  "可用于论述自然灾害如何放大救援和治理难度。"
-                ],
-                "translation": "通往现场的道路被堵断，桥梁据报道已被毁坏，使原本困难的地形救援更加复杂。"
-              },
-              {
-                "original": "The deputy civil defence minister attributed the torrential rain to the onset of El Niño.",
-                "analysis": [
-                  "主干是minister attributed rain to the onset of El Niño。",
-                  "attributed to用于表达官方对原因的归因。",
-                  "torrential rain是名词短语作宾语。",
-                  "句子仅表示官方归因，未替代完整气候研究结论。",
-                  "可用于写作中区分“报道归因”和“科学实证”。"
-                ],
-                "translation": "副民防部长将倾盆大雨归因于厄尔尼诺现象的到来。"
-              }
-            ]
-          },
-          {
-            "title": "US and China agree to extend trade truce by six months",
-            "source": "BBC",
-            "published": "2026-12-23",
-            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-            "readingTime": "9分钟",
-            "topic": "economics and technology policy",
-            "summary": "BBC报道美国和中国同意将现有贸易休战再延长六个月，减缓升级关税与出口管制的风险。文章说明双方先前已在关税和出口限制上作出阶段性让步，而协议将维持至2027年7月10日左右；美国官员强调对关键产业和国家安全的关切，中国暂未公开回应。报道还指出，此次延期发生在国会通过芯片出口管制、美国考虑是否签署相关立法的背景下，半导体因其对人工智能、军事和经济竞争力的作用而成为核心争议。结论并非简单宣布关系缓和，而是把贸易停顿、技术控制和长期博弈放在同一框架中。",
-            "reason": [
-              "主题涉及国际贸易、技术竞争与国家安全，贴合考研英语对经济和科技政策议题的考查。",
-              "文章先交代协议，再补充双方立场、数字、时限及半导体争议，适合考查结构和论证层次。",
-              "可练习主旨概括、数字题、立场推断、因果关系和关系缓和与结构性冲突并存的理解。",
-              "词汇涉及truce、tariff、export control、retaliation、impair和competitiveness等考试高频表达。",
-              "写作可借鉴“先陈述短期安排，再指出制度条件和风险”的平衡论证。"
-            ],
-            "vocabulary": [
-              {
-                "word": "truce",
-                "phonetic": "/truːs/",
-                "part": "n.",
-                "translation": "休战；暂时停争"
-              },
-              {
-                "word": "disruption",
-                "phonetic": "/dɪsˈrʌpʃn/",
-                "part": "n.",
-                "translation": "扰乱；中断"
-              },
-              {
-                "word": "tariff",
-                "phonetic": "/ˈtærɪf/",
-                "part": "n.",
-                "translation": "关税"
-              },
-              {
-                "word": "export control",
-                "phonetic": "/ˈekspɔːt kənˈtrəʊl/",
-                "part": "n. phrase",
-                "translation": "出口管制"
-              },
-              {
-                "word": "retaliation",
-                "phonetic": "/rɪˌtælɪˈeɪʃn/",
-                "part": "n.",
-                "translation": "报复；反制"
-              },
-              {
-                "word": "impair",
-                "phonetic": "/ɪmˈpeə(r)/",
-                "part": "v.",
-                "translation": "损害；削弱"
-              },
-              {
-                "word": "competitiveness",
-                "phonetic": "/kəmˌpetəˈtɪvənəs/",
-                "part": "n.",
-                "translation": "竞争力"
-              },
-              {
-                "word": "enforcement",
-                "phonetic": "/ɪnˈfɔːsmənt/",
-                "part": "n.",
-                "translation": "执行；实施"
-              },
-              {
-                "word": "safeguard",
-                "phonetic": "/ˈseɪfgɑːd/",
-                "part": "v./n.",
-                "translation": "保护；保障"
-              },
-              {
-                "word": "escalation",
-                "phonetic": "/ˌeskəˈleɪʃn/",
-                "part": "n.",
-                "translation": "升级"
-              }
-            ],
-            "sentences": [
-              {
-                "original": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-                "analysis": [
-                  "句子主干是the move comes as Trump considers restrictions。",
-                  "as引导表示时间或背景的从句。",
-                  "a move criticised by Beijing是名词move的同位语兼后置修饰。",
-                  "句子体现协议延期与芯片管制在时序上的重叠。",
-                  "可用于写作中表达政策处于争议或复杂背景之下。"
-                ],
-                "translation": "这一举措发生之际，特朗普正考虑收紧美国的芯片限制，而这一举措已受到北京批评。"
-              },
-              {
-                "original": "The sides had agreed to a substantial reduction in tariffs and the removal of export controls.",
-                "analysis": [
-                  "主干为the sides had agreed to a reduction and removal。",
-                  "过去完成时说明让步发生在后续延期之前。",
-                  "tariffs和export controls是并列对象。",
-                  "a substantial reduction与the removal形成程度和范围上的递进。",
-                  "可用于概括贸易协议的具体内容和条件。"
-                ],
-                "translation": "双方此前已同意大幅削减关税并取消威胁全球经济增长的出口管制。"
-              },
-              {
-                "original": "Semiconductors are at the centre of the US and China technology race.",
-                "analysis": [
-                  "主干是semiconductors are at the centre of the race。",
-                  "at the centre of是抽象名词化表达，强调核心地位。",
-                  "of the US and China technology race限定竞争双方和领域。",
-                  "句子把芯片与人工智能、军事和经济竞争力相联系。",
-                  "可用于论述关键技术为何具有战略与经济双重意义。"
-                ],
-                "translation": "半导体处于美中科技竞争的中心。"
               }
             ]
           }
